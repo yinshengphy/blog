@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "620e511965dc5161",
+    "title": "乌军袭击俄船只，行动范围扩大至利比亚班加西",
+    "summary": "RFI称乌克兰近期对俄罗斯船只的袭击已从波罗的海、地中海延伸至利比亚班加西港，显示其海上行动范围可能扩大。相关说法尚待乌俄及利比亚方面确认，暂无明确伤亡信息，但事件或提高地区航运风险，并令欧洲对冲突升级和行动外溢更加担忧。",
+    "source": "RFI 法国国际广播",
+    "discoveredAt": "2026-11-28T21:20:46.930603+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261128-%E5%9F%BA%E8%BE%85%E6%97%A0%E6%83%A7%E5%BC%80%E8%BE%9F%E6%96%B0%E6%88%98%E7%BA%BF-%E6%AC%A7%E6%B4%B2%E5%9B%BD%E5%AE%B6%E4%B8%BE%E6%A3%8B%E4%B8%8D%E5%AE%9A"
+  },
+  {
     "fingerprint": "13d6299d4a5278de",
     "title": "俄罗斯堪察加半岛发生6.7级地震 震中距叶利佐沃约62公里",
     "summary": "美国地质调查局测定，UTC时间2026年11月28日13时15分06秒，俄罗斯堪察加边疆区叶利佐沃西北偏北约62公里处发生6.7级地震。震中位于堪察加半岛，附近主要城市包括叶利佐沃和彼得罗巴甫洛夫斯克。目前暂无人员伤亡和海啸预警，需关注后续灾情评估。",
@@ -205,41 +214,5 @@
     "discoveredAt": "2026-11-26T00:03:50.073323+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YNUR3NUhpdlVQTEJjRnJuTUEybFNROXdEeHhtR1FIX244TWZpdFNfYzRzMno2M19GWktDVlZLUEFBOXFiSXUyeHpxTU42aUp0aU9DT1pVRk5oSnlWcXZmNzNKUkxMdw?oc=5"
-  },
-  {
-    "fingerprint": "d8c0a12721189d78",
-    "title": "乌克兰袭击俄罗斯船只致两名利比亚人员死亡",
-    "summary": "美国之音称，乌克兰袭击一艘俄罗斯船只，导致两名利比亚人员死亡。利比亚军方已发出将作出回应的警告，但袭击具体地点、武器类型、船只身份及人员隶属关系尚未得到多方独立确认。若利比亚采取实际行动，事件或推动俄乌冲突进一步外溢。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-11-25T20:24:21.609907+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZjlrS3BWRURCWkI1ZVJFM2x5TmdUS254T0lNWnRwZnR2NEM4a0FDSHh4Ykxvald2cWlRSWlSSDJkOVVsZld6R0xLU051bi1zeHdnaHM2Rm9HYjlMTVZCOGpKdlVaa2U0dURKZ3hZbDUyYlg1d0k2X0pFVjEtWkFXUWdMbmNBbC1JWTZuMFNnM2hnSXJSTXoxNVZmMUZHVEswaVd2allnQVVtQzZRRGtfVG8xeHJ0TjI3WEVFSWh5clZsMXU0ZVZFeU5XcEhNZnprcndfRU1YQkxWQzJ1TFYybUJn0gHkAUFVX3lxTFBka1pvUUVaVWM1Qm5VWVlwQUJnWmlVMENOWEYwM1BsT29OTWNwbGx6ZEcyQmp4N3NZbFZqNFllWEhuU01aUkNrS3EwSl84Vktic0FBMVFTSXllZDRDdTRGR1pvcXFFaXRjZkthNEdCRmNhcmFlUy1sUFRaWkhCd1kwazBlcEY2OUdiLTcwTjUzNDV1bnFVVDRaSUpaRHBIYndSa19jX2ZLMlFUNm14NEl1a1FoNEd0UFgzeF80eTVLYnRGZG1mVTg4QlZTdFJJM21nczIwbXFzRmp2RXVKQ3ZoM3dwRA?oc=5"
-  },
-  {
-    "fingerprint": "e2e3f08c138c6769",
-    "title": "胡塞称沙特主导联军空袭也门荷台达港",
-    "summary": "胡塞武装称沙特主导联军对也门荷台达港实施空袭，但截至目前尚无独立媒体或相关方面发布细节，人员伤亡和设施损失均未确认。荷台达是也门重要港口，事件若获证实，可能进一步升级沙特与胡塞之间的军事对抗，并对红海航运和人道物资运输造成影响。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-11-25T18:46:16.131048+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zbEU1c3FaY25yMjUyUTlPWFB0SFVmMjdBY19XckllWkFNd21tZkt0bzBEb1d0YWdKd0kwSzB2T1VHMXplSXd6NnhSbURxSm04c2lCZzh5OFFaeVdLdlctcnFaSlJPNGtxNUV1MUgtU0VmUQ?oc=5"
-  },
-  {
-    "fingerprint": "8d06577055b22a4f",
-    "title": "印尼西爪哇矿井事故遇难人数升至9人",
-    "summary": "据新华网报道，印度尼西亚西爪哇省一处矿井发生事故，遇难人数已升至9人。当地救援和善后工作正在推进，事故具体发生时间、矿井类型、是否仍有人员被困以及致灾原因暂未完全披露，后续伤亡数字可能继续变化。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-11-25T16:29:40.997207+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV1FDMVRTODRVTmVSYzYyRTlpZ0k1SFRFMDR2YlVfdExtQmtkNTY5eHMyUFo1U2lqWmFmVmJITG1JXzJDUTNCa3N1d1VxM0JpdFltMXM3SHdybVlaNEJkOUp0RU9sRXF1bWQ2WWwwWDNycnVEUWI5NEg2N0RSWDlOOVl4SjI3Zw?oc=5"
-  },
-  {
-    "fingerprint": "11841b522b35409d",
-    "title": "乌克兰称袭击俄萨瓦斯莱卡机场 五架军机受损",
-    "summary": "BBC报道称，乌克兰宣称袭击俄罗斯下诺夫哥罗德州萨瓦斯莱卡机场，击中五架俄军飞机。该基地被认为用于部署可发射高超音速导弹和滑翔炸弹的战机。俄方尚未正式确认损失，人员伤亡及袭击方式仍待核实。",
-    "source": "BBC World News",
-    "discoveredAt": "2026-11-25T15:01:09.763353+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.bbc.co.uk/news/articles/ck9q8xp5r5pgo?at_medium=RSS&at_campaign=rss"
   }
 ]
