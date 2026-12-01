@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "669146b82083f937",
+    "title": "巴西东北部枪击事件已致8人死亡、2人受伤",
+    "summary": "据中国新闻网援引相关消息，巴西东北部发生枪击事件，已造成8人死亡、2人受伤。报道暂未披露具体案发地点、发生时间、嫌疑人身份及作案动机，伤者救治和警方调查进展亦有待官方进一步通报。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-01T13:48:35.496435+00:00",
+    "severity": "一般治安事件",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05QllVdkZjbU9Lc0pTQ2c3VFM3QVBHS0RUQlkzdHVoWFdtMkVCbGVCcGtnVFdxR2F2Snl0MUlndktCNjdYcEU0OUJoZ2MybHh3U2p2a2loVjFaa1VlcW5BVVgtSzlOdS1k?oc=5"
+  },
+  {
     "fingerprint": "6e3bbf8deef1534c",
     "title": "乌克兰基辅市长：俄军空袭已致4人死亡",
     "summary": "乌克兰基辅市长表示，俄军近日对首都基辅发动空袭，已造成至少4人死亡。该消息是此前基辅多次传出爆炸声后的伤亡确认，显示袭击已造成严重人员伤亡。当地有关部门仍在开展搜救和损失统计，更多伤亡及设施受损情况尚待进一步通报。",
@@ -106,14 +115,5 @@
     "discoveredAt": "2026-11-28T21:20:46.930603+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261128-%E5%9F%BA%E8%BE%85%E6%97%A0%E6%83%A7%E5%BC%80%E8%BE%9F%E6%96%B0%E6%88%98%E7%BA%BF-%E6%AC%A7%E6%B4%B2%E5%9B%BD%E5%AE%B6%E4%B8%BE%E6%A3%8B%E4%B8%8D%E5%AE%9A"
-  },
-  {
-    "fingerprint": "13d6299d4a5278de",
-    "title": "俄罗斯堪察加半岛发生6.7级地震 震中距叶利佐沃约62公里",
-    "summary": "美国地质调查局测定，UTC时间2026年11月28日13时15分06秒，俄罗斯堪察加边疆区叶利佐沃西北偏北约62公里处发生6.7级地震。震中位于堪察加半岛，附近主要城市包括叶利佐沃和彼得罗巴甫洛夫斯克。目前暂无人员伤亡和海啸预警，需关注后续灾情评估。",
-    "source": "USGS 地质调查局",
-    "discoveredAt": "2026-11-28T13:27:28.620645+00:00",
-    "severity": "特大自然灾害",
-    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p"
   }
 ]
