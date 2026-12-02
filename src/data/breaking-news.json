@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "cb19050808c769e2",
+    "title": "外媒：一艘俄罗斯货船在埃及附近海域疑遭袭击后沉没",
+    "summary": "据中国新闻网援引外媒报道，一艘俄罗斯货船在埃及附近海域疑遭袭击后沉没，具体位置、船员人数及伤亡情况尚未完全公开。若证实为蓄意袭击，将显著加剧地区航运安全风险，并可能引发俄方安全与外交反应。相关搜救与调查预计已启动，仍需等待官方通报确认。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-02T08:03:34.209094+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pZ3lLUHFVeWswS2J3TmEzSE9Hb0NHSXJPVzJ0SjJwWE44WENTZDE0MHdaVEI2ZTJGZ3h4VTNzNFI5MnotNnlncFhIeDg4V0tsUHNsS1BlRjg3djhocVpOUFhXdmYwQXg4?oc=5"
+  },
+  {
     "fingerprint": "669146b82083f937",
     "title": "巴西东北部枪击事件已致8人死亡、2人受伤",
     "summary": "据中国新闻网援引相关消息，巴西东北部发生枪击事件，已造成8人死亡、2人受伤。报道暂未披露具体案发地点、发生时间、嫌疑人身份及作案动机，伤者救治和警方调查进展亦有待官方进一步通报。",
@@ -88,32 +97,5 @@
     "discoveredAt": "2026-11-29T09:12:54.309660+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
-  },
-  {
-    "fingerprint": "4cb9e0599c34cbf3",
-    "title": "洛杉矶发生地震，机场航班运行受到影响",
-    "summary": "据中华网援引信息，洛杉矶地区发生地震并影响机场航班运行。现有线索未披露地震震级、震源深度及人员伤亡情况，影响范围和机场运行状态仍待美国地质调查局、当地政府及机场方面进一步确认。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-11-29T04:38:55.242137+00:00",
-    "severity": "普通自然灾害",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85TW5HR29KTzAxRHZoVTNvUE9NNTM5UFNpUmlKR1cxcUxySnNoazNaOUZvQjNSa0dNYWQyeDhVZG1XdS1xcFU2X1g1eEt4WHZzYkVta2UwU09DUmw3WXVEUmdyNXhRM2hOMkhDeklqc3A?oc=5"
-  },
-  {
-    "fingerprint": "34cc3916e4719478",
-    "title": "强厄尔尼诺持续暴雨致秘鲁厄瓜多尔洪水泛滥",
-    "summary": "受强厄尔尼诺影响，秘鲁北部与厄瓜多尔沿海地区连续数周遭遇暴雨，周六多条河流溢出河岸，部分居民被困并接受水上救援，多个地区实施疏散、封路。厄瓜多尔此前已有至少34人死亡，未来降雨可能持续，灾情存在扩大风险。",
-    "source": "The Guardian World",
-    "discoveredAt": "2026-11-28T21:58:40.269781+00:00",
-    "severity": "特大自然灾害",
-    "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
-  },
-  {
-    "fingerprint": "620e511965dc5161",
-    "title": "乌军袭击俄船只，行动范围扩大至利比亚班加西",
-    "summary": "RFI称乌克兰近期对俄罗斯船只的袭击已从波罗的海、地中海延伸至利比亚班加西港，显示其海上行动范围可能扩大。相关说法尚待乌俄及利比亚方面确认，暂无明确伤亡信息，但事件或提高地区航运风险，并令欧洲对冲突升级和行动外溢更加担忧。",
-    "source": "RFI 法国国际广播",
-    "discoveredAt": "2026-11-28T21:20:46.930603+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261128-%E5%9F%BA%E8%BE%85%E6%97%A0%E6%83%A7%E5%BC%80%E8%BE%9F%E6%96%B0%E6%88%98%E7%BA%BF-%E6%AC%A7%E6%B4%B2%E5%9B%BD%E5%AE%B6%E4%B8%BE%E6%A3%8B%E4%B8%8D%E5%AE%9A"
   }
 ]
