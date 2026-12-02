@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "f932240a1cb8e4ee",
+    "title": "尼日利亚中部多地遭武装袭击 已致至少52人死亡",
+    "summary": "尼日利亚中部多个地区遭遇武装袭击，已确认至少52人死亡，具体遇袭地点和袭击者身份仍在核实。此次袭击是该地区近期较严重的安全事件，可能加剧当地族群与安全紧张局势，导致居民流离失所，后续需关注官方通报及伤亡变化。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-02T14:08:47.929289+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVU1HRFdyTnNhbFJpWXBiQjlLRUxxdXQxbm5yZmw1dnBoNDdOMHZJVG9uWXFtMjlaVjQ2Z04xQ0cyNzYyc1pMNnNCbEZGNlhTN25JSHY3UW14UmRlWVNNaWFFNGdXNHVjXzZlTC1mUVR0bkZPZUVhczlqb05Rd3p0ZkhTSl9TdTVp?oc=5"
+  },
+  {
     "fingerprint": "1c503157021fb222",
     "title": "美国南加州及墨西哥北部遭遇致命洪水与山体滑坡",
     "summary": "据Al Jazeera English报道，墨西哥下加利福尼亚州蒂华纳及美国南加州部分地区遭强降雨袭击，引发严重洪水和山体滑坡，已造成人员死亡。洪水导致道路被淹、交通中断，部分房屋和基础设施受损，救援正在进行。具体死亡人数和财产损失尚待当地官方通报核实。",
@@ -106,14 +115,5 @@
     "discoveredAt": "2026-11-29T21:14:07.042640+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPa2JRNG5aaTdPaktpNUFCVEZGT3FqZV9SUVU1MW9QN0VNT016VUZSWDVHeUVqVzF0cGZlOW54d1hjRTdEUjcyNw?oc=5"
-  },
-  {
-    "fingerprint": "34745ef608fef840",
-    "title": "沙特领导的联军空袭也门胡塞导弹生产目标",
-    "summary": "半岛电视台报道，沙特领导的联军发布空袭视频，称打击了也门胡塞武装导弹生产的“关键资源”或重要设施。袭击目标、具体地点及损失情况尚待进一步核实，暂未见人员伤亡报告。行动可能影响胡塞武器补给能力，并增加红海航运及地区冲突升级风险。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-11-29T09:12:54.309660+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
   }
 ]
