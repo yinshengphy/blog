@@ -8,34 +8,43 @@ categories: ["TRENDING"]
 
 > 本文展示过去 12 小时内全球热议焦点与多源交叉核验结果。系统每 2 小时滚动更新，自动保留最新动态。
 
-### 🔥 1｜Spotify Wrapped 2026 Audio Twin
-- **核验时间**：`2026-12-03 08:01:52`
-- **为什么热**：Spotify 年度盘点成为全球乐迷和科技圈热点，第三方工具帮助用户寻找“音频双胞胎”进一步推高讨论。
-- **已核实事实**：['Spotify 称 2026 Wrapped 将是用户最个人化的声音记录。', 'BBC 报道本年度流媒体数据反映音乐行业现状。', 'TechCrunch 报道有人制作网站帮助用户找到 Spotify Wrapped Audio Twin。']
-- **影响/关注**：强化流媒体年终盘点的文化效应，并带动关于音乐消费、数据与身份的讨论。
-- **来源**：Spotify、BBC、TechCrunch
+### 🔥 1｜日銀、12月追加利上げの公算
+- **核验时间**：`2026-12-03 10:02:46`
+- **为什么热**：日本央行12月会议可能追加加息，是直接影响日元、日债和全球利率预期的重大经济议题。
+- **已核实事实**：['Yahoo!ニュース标题为「日銀が追加利上げの公算 1.5%に」。', '時事ドットコム报道日银为抑制物价上行，12月会合或加息至1.5%。', 'トウシル指植田総裁講演不仅暗示12月加息，还提到「これからが正念場」。']
+- **影响/关注**：可能引发日元、日本国债、日股及全球套息交易波动。
+- **来源**：Yahoo!ニュース、時事ドットコム、トウシル
 
 ---
 
-### 🔥 2｜Barcelona beat Atletico to restore six-point lead
-- **核验时间**：`2026-12-03 08:01:52`
-- **为什么热**：西甲榜首大战结果引发全球体育媒体关注，巴萨击败马竞后重新拉开积分差距。
-- **已核实事实**：['BBC 标题称巴萨击败马竞，恢复 6 分领先。', 'CNA 报道巴萨 2-1 战胜马竞后以 6 分领先，皇马亦反弹。', '《海峡时报》关注巴萨攻击线与马竞防守的榜首之争。']
-- **影响/关注**：改变西甲争冠格局，可能影响后续赛事关注度和各队赛季走势。
-- **来源**：BBC、CNA、The Straits Times
+### 🔥 2｜野田義治氏死去
+- **核验时间**：`2026-12-03 10:02:46`
+- **为什么热**：曾发掘小池栄子、MEGUMI等艺人的元イエローキャブ社长野田義治去世，引发日本娱乐圈和公众追悼。
+- **已核实事实**：['Yahoo!ニュース标题为「小池栄子らを発掘 野田義治氏死去」。', '日刊スポーツ报道元イエローキャブ社長の野田義治さん急死，佐藤江梨子、MEGUMIらグラビア界けん引。', 'au Webポータル报道野田義治さんが死去 80歳，かとうれいこ、雛形あきこらスターに。']
+- **影响/关注**：引发日本演艺界对平成偶像与写真女星时代的集体回忆，相关艺人追悼可能持续发酵。
+- **来源**：Yahoo!ニュース、日刊スポーツ、au Webポータル
 
 ---
 
-### 🔥 3｜ChatGPT Dots
-- **核验时间**：`2026-12-03 08:01:52`
-- **为什么热**：OpenAI 的主动助手 Dots 开始进入更多用户和主流零售商渠道，成为生成式 AI 商业落地的热点。
-- **已核实事实**：['OpenAI 宣布向更多用户推出 ChatGPT Dots。', '《每日电讯报》称 John Lewis 和 M&S 与 OpenAI 的新购物机器人签约。', 'The Grocer 报道 Tesco 和 M&S 与 OpenAI 合作推出 ChatGPT 的“主动助手” Dots。']
-- **影响/关注**：可能加速零售业采用 AI 助手，改变购物搜索与在线服务入口。
-- **来源**：OpenAI、The Telegraph、The Grocer
+### 🔥 3｜Apple、iPhone Duo屏幕及维修零件短缺
+- **核验时间**：`2026-12-03 10:02:46`
+- **为什么热**：苹果零售店据报面临iPhone Duo屏幕等维修零件短缺，彭博、路透等国际媒体跟进，影响全球消费者售后体验。
+- **已核实事实**：['Bloomberg.com报道Apple faces shortages of iPhone Duo screens and other repair parts amid cracks。', 'Gizmodo报道Apple Store memo reportedly warns of Duo screen shortage。', 'Reuters报道Apple retail stores face iPhone Duo parts shortages, Bloomberg News reports。']
+- **影响/关注**：可能导致苹果用户维修等待时间延长，并引发供应链与品控关注。
+- **来源**：Bloomberg.com、Gizmodo、Reuters
 
 ---
 
-### 🔥 4｜Beauty pageant spotlight: Miss Universe 2026 crown revoked
+### 🔥 4｜三星电子DX营业利润骤降与结构调整
+- **核验时间**：`2026-12-03 10:02:46`
+- **为什么热**：三星电子DX部门被曝营业利润大幅下降、推进万人级缩减与大型M&A等专项报道，在韩国趋势达5000+，涉及核心企业竞争力。
+- **已核实事实**：['Investing.com 한국어标题称삼성전자 DX 영업이익 88% 급감, ‘1만명 감축·대형 M&A’ 벼랑 끝 판갈이。', '동아비즈니스리뷰单独报道삼성전자 DX, ‘경영효율화-대형 M&A’ 투트랙 체질 개선。', '한국경제标题为「이러다 부장 못 달라…삼성 임직원들 주말에도 몰리는 곳」。']
+- **影响/关注**：可能影响三星电子股价与韩国科技产业信心，也可能加速其组织与业务重组。
+- **来源**：한국경제、동아비즈니스리뷰、Investing.com 한국어
+
+---
+
+### 🔥 5｜Beauty pageant spotlight: Miss Universe 2026 crown revoked
 - **核验时间**：`2026-12-03 08:01:52`
 - **为什么热**：韩国媒体集中报道选美话题：韩越混血选手首次入赏，以及 Miss Universe 2026 冠军因群聊争议被剥夺王冠，社会娱乐热度高。
 - **已核实事实**：['《朝鲜日报》报道韩·越南混血选手首次在选美大赛入赏，并表示“我就是我”。', '《中央日报》报道选美冠军王冠被夺，导火索为群聊中的争议对话。', 'News1 报道 Miss Universe 2026 冠军因在群聊中侮辱、嘲弄他人而被剥夺王冠。']
@@ -44,7 +53,34 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 5｜松本人志公开癌症治疗后宣布复出
+### 🔥 6｜ChatGPT Dots
+- **核验时间**：`2026-12-03 08:01:52`
+- **为什么热**：OpenAI 的主动助手 Dots 开始进入更多用户和主流零售商渠道，成为生成式 AI 商业落地的热点。
+- **已核实事实**：['OpenAI 宣布向更多用户推出 ChatGPT Dots。', '《每日电讯报》称 John Lewis 和 M&S 与 OpenAI 的新购物机器人签约。', 'The Grocer 报道 Tesco 和 M&S 与 OpenAI 合作推出 ChatGPT 的“主动助手” Dots。']
+- **影响/关注**：可能加速零售业采用 AI 助手，改变购物搜索与在线服务入口。
+- **来源**：OpenAI、The Telegraph、The Grocer
+
+---
+
+### 🔥 7｜Barcelona beat Atletico to restore six-point lead
+- **核验时间**：`2026-12-03 08:01:52`
+- **为什么热**：西甲榜首大战结果引发全球体育媒体关注，巴萨击败马竞后重新拉开积分差距。
+- **已核实事实**：['BBC 标题称巴萨击败马竞，恢复 6 分领先。', 'CNA 报道巴萨 2-1 战胜马竞后以 6 分领先，皇马亦反弹。', '《海峡时报》关注巴萨攻击线与马竞防守的榜首之争。']
+- **影响/关注**：改变西甲争冠格局，可能影响后续赛事关注度和各队赛季走势。
+- **来源**：BBC、CNA、The Straits Times
+
+---
+
+### 🔥 8｜Spotify Wrapped 2026 Audio Twin
+- **核验时间**：`2026-12-03 08:01:52`
+- **为什么热**：Spotify 年度盘点成为全球乐迷和科技圈热点，第三方工具帮助用户寻找“音频双胞胎”进一步推高讨论。
+- **已核实事实**：['Spotify 称 2026 Wrapped 将是用户最个人化的声音记录。', 'BBC 报道本年度流媒体数据反映音乐行业现状。', 'TechCrunch 报道有人制作网站帮助用户找到 Spotify Wrapped Audio Twin。']
+- **影响/关注**：强化流媒体年终盘点的文化效应，并带动关于音乐消费、数据与身份的讨论。
+- **来源**：Spotify、BBC、TechCrunch
+
+---
+
+### 🔥 9｜松本人志公开癌症治疗后宣布复出
 - **核验时间**：`2026-12-02 22:03:17`
 - **为什么热**：日本国民级搞笑艺人松本人志公开大肠癌手术及再手术经历后宣布复出，其健康状况、艺能界地位和过往风波引发广泛社会讨论。
 - **已核实事实**：松本人志公开患癌后，经历大肠癌切除手术和肠道复位再手术，宣布通过生配信复出；报道还提及他曾在收录后入院、脸色不佳，粉丝对其恢复表达关注。
@@ -53,7 +89,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 6｜Spotify Wrapped 2026年度音乐回顾发布
+### 🔥 10｜Spotify Wrapped 2026年度音乐回顾发布
 - **核验时间**：`2026-12-02 22:03:17`
 - **为什么热**：Spotify年度流媒体数据揭示全球用户听歌习惯，成为社交媒体大规模分享和热议话题，也是观察音乐产业趋势的重要节点。
 - **已核实事实**：2026年Spotify Wrapped已上线；BBC称年度流媒体数据反映出音乐行业状况，媒体公布年度回顾及2026年获奖者。
@@ -62,7 +98,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 7｜美国最高法院受理AR-15式步枪禁令合宪性案件
+### 🔥 11｜美国最高法院受理AR-15式步枪禁令合宪性案件
 - **核验时间**：`2026-12-02 22:03:17`
 - **为什么热**：美国最高法院将审理攻击性武器禁令案件，直接触及第二修正案权利、枪支暴力与公共安全问题，在美国国内高度争议并受到国际关注。
 - **已核实事实**：美国最高法院将考虑AR-15式步枪禁令的合宪性，并受理攻击性武器禁令相关案件；NPR称这是对AR-15式武器禁令的最新法律考验。
@@ -71,45 +107,9 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 8｜联合国报告指控以色列在黎巴嫩冲突中犯下战争罪
+### 🔥 12｜联合国报告指控以色列在黎巴嫩冲突中犯下战争罪
 - **核验时间**：`2026-12-02 22:03:17`
 - **为什么热**：联合国人权报告指控以色列在与真主党冲突中犯下战争罪和反人类罪，CNN、《纽约时报》等国际主流媒体广泛报道，涉及国际法、中东局势和全球外交争议。
 - **已核实事实**：联合国人权办公室报告指控以色列在与真主党的冲突中犯下战争罪和反人类罪；CNN和《纽约时报》报道联合国调查认为以色列在黎巴嫩可能犯下战争罪。
 - **影响/关注**：可能强化国际社会对以色列军事行动的法律与外交压力，影响中东冲突的国际舆论走向。
 - **来源**：OHCHR、CNN、The New York Times
-
----
-
-### 🔥 9｜UK food recalls over undercooking risk
-- **核验时间**：`2026-12-02 20:03:54`
-- **为什么热**：英国超市紧急召回多类食品，涉及大量门店，公共健康担忧推动高搜索。
-- **已核实事实**：Asda issues 'unsafe to eat' warning for ready meals; fish fillets recalled in over 1,000 UK supermarkets due to 'undercooking' risk; Asda recalls frozen sea bream and sole over undercooking risk.
-- **影响/关注**：直接影响消费者食品安全，造成广泛公众提醒和零售端紧急响应。
-- **来源**：Manchester Evening News、The Sun、Grocery Gazette
-
----
-
-### 🔥 10｜UK sanctions Russia's attempt to weaponise space
-- **核验时间**：`2026-12-02 20:03:54`
-- **为什么热**：英国对俄太空能力实施新制裁，显示乌克兰战争背景下对太空安全的高度关注。
-- **已核实事实**：UK targets Kremlin's attempts to weaponise space with new round of sanctions; measures are described as targeting Russia's answer to Starlink satellite system.
-- **影响/关注**：可能扩大对俄制裁范围至太空领域，加剧俄英对抗并影响与乌克兰战争相关的国际协调。
-- **来源**：BBC、GOV.UK、The Kyiv Independent
-
----
-
-### 🔥 11｜Haloti Ngata dies at 42
-- **核验时间**：`2026-12-02 20:03:54`
-- **为什么热**：前NFL明星防守截锋去世，体育圈和球迷广泛哀悼，搜索热度高。
-- **已核实事实**：Haloti Ngata suffered a medical emergency at his Utah home before his death; former Ravens star defensive tackle dies at 42.
-- **影响/关注**：NFL社区和大量球迷关注，引发对运动员突发健康的讨论。
-- **来源**：ESPN、NBC Sports、The New York Times
-
----
-
-### 🔥 12｜Iran crisis and U.S. rejection of a peace deal
-- **核验时间**：`2026-12-02 20:03:54`
-- **为什么热**：涉及持续九个月的战争、美伊博弈与特朗普明确拒绝协议，具有国际安全与市场影响。
-- **已核实事实**：Iran vows to break stalemate in 9-month war; Trump says U.S. no longer needs a deal and is not looking for an Iran peace deal 'in any way, shape, or form'.
-- **影响/关注**：可能加剧中东紧张、影响大国博弈格局，并引发全球安全和能源市场关注。
-- **来源**：CBS News、Forbes、ABC News
