@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "112341e94f2bc621",
+    "title": "联合国强烈谴责苏丹尼亚拉人道主义住宿点遭无人机袭击",
+    "summary": "联合国对苏丹南达尔富尔州首府尼亚拉一处人道主义住宿点遭无人机袭击表示强烈谴责。袭击针对人道主义人员及设施，可能造成人员伤亡和救援行动中断。尼亚拉是苏丹武装冲突热点地区，平民与人道工作者风险持续升高，联合国呼吁冲突各方遵守国际人道法。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-04T01:46:33.294224+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Samo0U1RzVUxrZ2ZjWTRlMHF2cDF4X2tDa2lPQ3BDNjZIMTRpYW9rUEoyVWlnWEp1UW9hMXFfNUdDRGlIV3ZvaHNzaDVORVh1czVGZ1RySQ?oc=5"
+  },
+  {
     "fingerprint": "678a8d545fea50a6",
     "title": "俄军导弹击中基辅北部购物中心 已致4人死亡",
     "summary": "据Al Jazeera English报道，俄罗斯导弹击中乌克兰基辅北部奥博隆区一家购物中心屋顶，造成4人死亡。此次袭击发生在俄军连日对基辅发动致命攻击之后，购物中心建筑受损。事件凸显基辅市区平民设施面临的持续战争威胁。",
@@ -106,32 +115,5 @@
     "discoveredAt": "2026-12-01T10:41:38.350991+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFSm1JM0JjUjJtUy1vVndLUUVpekNhd01CdXJYLVhkN1FvVVVDbXAzM1AtSzIxTHc5LTl1Uy16WGR6N1ZWTHZhQ3RvVGxoTkhVRWlzMnRtaDV2VHc5LS1uQmk0cWM1cjlHSE0yTUtqRkEtRG53TkxtT0xnazRCUms?oc=5"
-  },
-  {
-    "fingerprint": "b95504fe3ea69b66",
-    "title": "伊朗恰巴哈尔与贾斯克据称传出爆炸声",
-    "summary": "据财联社报道，伊朗南部重要港口城市恰巴哈尔和贾斯克据称传出爆炸声。两地均位于阿曼湾沿岸，具有港口、能源和军事战略意义。当前消息仅来自单一报道，尚未获伊朗官方或多家权威媒体证实，爆炸是否与近期霍尔木兹海峡及周边军事紧张局势有关仍无法判断。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-11-30T20:58:14.608613+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBZUHQ4WTlTTlJTbFNGZzJqTDdiYmR1Nm5FOXVnVU1LaUJLdk1HSkJlNzFPUVBNM0huS0hjRlFxQ0tJSDdXdDJDUw?oc=5"
-  },
-  {
-    "fingerprint": "7fe3fd2815c71a51",
-    "title": "伊朗称霍尔木兹海峡两艘油轮触雷爆炸",
-    "summary": "伊朗方面发布消息称，两艘油轮在霍尔木兹海峡触雷爆炸。该海峡是全球重要能源运输通道，若情况属实，可能引发航运风险上升、油价波动及地区安全升级。目前消息主要来自单方表述，尚缺乏船东、沿岸国家或国际航运机构的独立确认。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-11-30T17:26:47.026844+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWENDRm5tVG9rYVhBUVlYakF4SzlhRG9nOERZN0lKRHUtQXlpMmVXRTh4ZU1lYlpIZS1oa3lNLTVBeXhGZHpfOVE3SEt0dGRtMExaZkxTTzhKN2tTakJJWGtTbUZKWG1pY1JzSVlNbWZWaHU1eEMwaUQtUHVLMXFaWEV5ZXJVX2RM?oc=5"
-  },
-  {
-    "fingerprint": "d650c5ee2cab9d43",
-    "title": "墨西哥朱利安·格拉雅莱斯西南发生6.8级地震",
-    "summary": "美国地质调查局发布全球地震速报称，墨西哥朱利安·格拉雅莱斯西南约8公里处于2026年11月30日13时35分59秒（UTC）发生6.8级地震。该震级具备较强破坏潜势，周边地区可能有明显震感，但截至目前尚无人员伤亡、重大设施损毁或海啸信息公布，后续需关注当地政府及多部门核查结果。",
-    "source": "USGS 地质调查局",
-    "discoveredAt": "2026-11-30T13:47:29.651290+00:00",
-    "severity": "特大自然灾害",
-    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/pt26334002"
   }
 ]
