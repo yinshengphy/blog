@@ -8,34 +8,43 @@ categories: ["TRENDING"]
 
 > 本文展示过去 12 小时内全球热议焦点与多源交叉核验结果。系统每 2 小时滚动更新，自动保留最新动态。
 
-### 🔥 1｜香港名媛蔡天凤谋杀案：前夫及前姻亲被判谋杀罪成
-- **核验时间**：`2026-12-04 14:03:03`
-- **为什么热**：案件涉及香港社交名媛命案、金钱与贪婪，BBC、CNA、CNN等主流媒体广泛报道，全球关注度与讨论度高。
-- **已核实事实**：BBC与CNA报道前夫及前姻亲被判谋杀罪成；CNN报道案件涉及年轻爱情、金钱与贪婪。
-- **影响/关注**：引发对贪欲驱动犯罪、家庭暴力及香港司法程序的国际关注，成为社会新闻焦点。
-- **来源**：BBC、CNA、CNN
+### 🔥 1｜NSA Urges Immediate Post-Quantum Cryptography Transition
+- **核验时间**：`2026-12-04 16:03:56`
+- **为什么热**：Google Trends US 显示 10000+ 关注；NSA 敦促立即转向后量子加密，科技与国家安全领域讨论度很高。
+- **已核实事实**：NSA 建议立即过渡到后量子加密以保护国家安全系统；Amazon、Anthropic、Google 等企业因 AI 担忧呼吁升级加密；01 Quantum 称其量子安全产品已就绪。
+- **影响/关注**：可能推动国家和企业加密标准升级，影响国家安全系统、云计算与科技供应链。
+- **来源**：National Security Agency (NSA)、The New York Times、Yahoo Finance
 
 ---
 
-### 🔥 2｜印度剧集《Panchayat》第五季热播，评价与取景地打卡受关注
-- **核验时间**：`2026-12-04 14:03:03`
-- **为什么热**：印度搜索热度极高，观众对剧集质量和真实取景地的讨论形成文化现象。
-- **已核实事实**：NDTV报道影迷前往剧中Phulera的真实取景地参观；Telegraph India认为第五季仍有旧日魅力但魔力开始消退；Scroll.in评论称最弱剧情线在第五季占主导。
-- **影响/关注**：推高该剧文化讨论度和取景地旅游关注，体现印度流媒体内容的高渗透与话题性。
-- **来源**：NDTV、Telegraph India、Scroll.in
+### 🔥 2｜West Bengal Politician Madan Mitra Dies After Birthday Celebration
+- **核验时间**：`2026-12-04 16:03:56`
+- **为什么热**：Google Trends IN 显示 10000+ 关注；西孟加拉邦议员 Madan Mitra 突然去世，区域政治人物离世引发集中关注。
+- **已核实事实**：Madan Mitra 在生日庆祝期间突发重症送医，随后被宣告去世；他生前是西孟加拉邦政治中备受关注的议员。
+- **影响/关注**：西孟加拉政坛出现重要人物空缺，舆论广泛悼念，地区政治关注度上升。
+- **来源**：Anandabazar Patrika、ABP Ananda、Sangbad Pratidin
 
 ---
 
-### 🔥 3｜Villa Vie Odyssey邮轮困于新加坡附近，长期航行梦碎引发关注
-- **核验时间**：`2026-12-04 14:03:03`
-- **为什么热**：滞留在新加坡附近的邮轮事件涉及游客巨额投入与船员长期等待，具有跨国社会新闻属性，多国媒体报道。
-- **已核实事实**：The Straits Times报道无聊船员在滞留邮轮上等待；Travel + Leisure报道一名78岁退休者卖掉大半家产投入20万美元的海上生活梦未能持续；NPR Illinois报道前伊利诺伊州居民是被逐出问题邮轮的数百人之一。
-- **影响/关注**：引发对长期邮轮居住模式、消费者权益及船上人员处境的国际讨论。
-- **来源**：The Straits Times、Travel + Leisure、NPR Illinois
+### 🔥 3｜Hamilton and Leclerc Ferrari Team Orders Debate After Qatar GP
+- **核验时间**：`2026-12-04 16:03:56`
+- **为什么热**：Google Trends GB 显示 2000+ 关注；法拉利内部 Hamilton 与 Leclerc 的赛车规则争议在卡塔尔大奖赛后升温。
+- **已核实事实**：Lewis Hamilton 表示已向法拉利提出关于与 Charles Leclerc 之间的赛车规则计划，以避免 2027 年冲突；他解释了意大利大奖赛碰撞后的法拉利立场和卡塔尔情况。
+- **影响/关注**：可能影响法拉利车队内部管理、车手关系及 2027 年 F1 竞争格局。
+- **来源**：Sky Sports、The Guardian、Formula 1
 
 ---
 
-### 🔥 4｜英国伯纳姆拟取消天主教/犹太教首相指导君主相关禁令
+### 🔥 4｜Bomb Threat Targets Amitabh Bachchan's Mumbai Home
+- **核验时间**：`2026-12-04 16:03:56`
+- **为什么热**：Google Trends IN 显示 200+ 关注；Amitabh Bachchan 住所收到炸弹威胁，并牵涉孟买公共安全，讨论度上升。
+- **已核实事实**：Amitabh Bachchan 收到炸弹威胁；孟买威胁案中一名美国科技专家因涉嫌发送约1500封假邮件被捕。
+- **影响/关注**：引发对孟买公共安全和名人安保的担忧，并推动执法调查。
+- **来源**：AajTak、Hindustan
+
+---
+
+### 🔥 5｜英国伯纳姆拟取消天主教/犹太教首相指导君主相关禁令
 - **核验时间**：`2026-12-04 14:03:03`
 - **为什么热**：涉及英国宪法、政教关系与宗教平等，The Guardian、The Times、The Telegraph等主流媒体均有报道。
 - **已核实事实**：The Guardian报道Burnham将结束天主教和犹太教首相在英格兰教会任命上向君主提供建议的禁令；The Times报道他被问及担任首相后是否仍会保持天主教徒身份；The Telegraph报道其计划终止相关禁令。
@@ -44,7 +53,34 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 5｜OpenAI faces revenue target scrutiny
+### 🔥 6｜Villa Vie Odyssey邮轮困于新加坡附近，长期航行梦碎引发关注
+- **核验时间**：`2026-12-04 14:03:03`
+- **为什么热**：滞留在新加坡附近的邮轮事件涉及游客巨额投入与船员长期等待，具有跨国社会新闻属性，多国媒体报道。
+- **已核实事实**：The Straits Times报道无聊船员在滞留邮轮上等待；Travel + Leisure报道一名78岁退休者卖掉大半家产投入20万美元的海上生活梦未能持续；NPR Illinois报道前伊利诺伊州居民是被逐出问题邮轮的数百人之一。
+- **影响/关注**：引发对长期邮轮居住模式、消费者权益及船上人员处境的国际讨论。
+- **来源**：The Straits Times、Travel + Leisure、NPR Illinois
+
+---
+
+### 🔥 7｜印度剧集《Panchayat》第五季热播，评价与取景地打卡受关注
+- **核验时间**：`2026-12-04 14:03:03`
+- **为什么热**：印度搜索热度极高，观众对剧集质量和真实取景地的讨论形成文化现象。
+- **已核实事实**：NDTV报道影迷前往剧中Phulera的真实取景地参观；Telegraph India认为第五季仍有旧日魅力但魔力开始消退；Scroll.in评论称最弱剧情线在第五季占主导。
+- **影响/关注**：推高该剧文化讨论度和取景地旅游关注，体现印度流媒体内容的高渗透与话题性。
+- **来源**：NDTV、Telegraph India、Scroll.in
+
+---
+
+### 🔥 8｜香港名媛蔡天凤谋杀案：前夫及前姻亲被判谋杀罪成
+- **核验时间**：`2026-12-04 14:03:03`
+- **为什么热**：案件涉及香港社交名媛命案、金钱与贪婪，BBC、CNA、CNN等主流媒体广泛报道，全球关注度与讨论度高。
+- **已核实事实**：BBC与CNA报道前夫及前姻亲被判谋杀罪成；CNN报道案件涉及年轻爱情、金钱与贪婪。
+- **影响/关注**：引发对贪欲驱动犯罪、家庭暴力及香港司法程序的国际关注，成为社会新闻焦点。
+- **来源**：BBC、CNA、CNN
+
+---
+
+### 🔥 9｜OpenAI faces revenue target scrutiny
 - **核验时间**：`2026-12-04 12:03:02`
 - **为什么热**：OpenAI is under the spotlight as reports say it is trailing internal revenue targets and working to reassure investors on monetization and trust.
 - **已核实事实**：WSJ reports OpenAI trails internal targets in a year-end push to increase revenue. Axios reports the CFO says trust and monetization are top of mind for investors.
@@ -53,7 +89,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 6｜NVIDIA CEO Jensen Huang faces US Senate scrutiny over China chip smuggling
+### 🔥 10｜NVIDIA CEO Jensen Huang faces US Senate scrutiny over China chip smuggling
 - **核验时间**：`2026-12-04 12:03:02`
 - **为什么热**：The Nvidia chief's Senate testimony has drawn wide attention for combining AI chip export control concerns with personal admissions.
 - **已核实事实**：Yomiuri reports Huang acknowledged Nvidia semiconductors were indirectly exported to China and said tracking end users is impossible. CNN.co.jp reports he testified on chip smuggling and admitted an affair.
@@ -62,7 +98,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 7｜UK DWP cyberattack disrupts Universal Credit
+### 🔥 11｜UK DWP cyberattack disrupts Universal Credit
 - **核验时间**：`2026-12-04 12:03:02`
 - **为什么热**：A major cyberattack against the UK's Department for Work and Pensions caused days of disruption to a core benefits service.
 - **已核实事实**：BBC reports Universal Credit is back online six days after a cyber attack hit DWP. GOV.UK confirms temporary disruption to some DWP online services.
@@ -71,7 +107,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 8｜Russia-Ukraine war escalates with Kyiv shopping centre strike
+### 🔥 12｜Russia-Ukraine war escalates with Kyiv shopping centre strike
 - **核验时间**：`2026-12-04 12:03:02`
 - **为什么热**：The war is trending globally after a reported Russian missile strike on a Kyiv shopping centre brought the conflict back into civilian spaces.
 - **已核实事实**：Sky News reports Russia hit a Kyiv shopping centre and the mayor says Vladimir Putin is 'talking with missiles'. Other outlets are leading world news coverage with the latest developments.
@@ -80,7 +116,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 9｜日本搞笑组合 Jungle Pocket 成员涉案后 YouTube 频道重启
+### 🔥 13｜日本搞笑组合 Jungle Pocket 成员涉案后 YouTube 频道重启
 - **核验时间**：`2026-12-04 10:04:12`
 - **为什么热**：原成员斉藤慎二因涉嫌横领被文件送检，同时组合时隔两年重启 YouTube，日本娱乐舆论关注度较高。
 - **已核实事实**：Yahoo!ニュース 刊载的 FRIDAY 报道称原 Jungle Pocket 成员斉藤慎二因「バームクーヘンで横領」嫌疑被文件送检；日刊体育称组合时隔两年更新 YouTube 并提及斉藤；ナタリー 报道该频道时隔两年再启动并谈及今后。
@@ -89,7 +125,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 10｜加拿大留学生限制政策引发研究人才引进担忧
+### 🔥 14｜加拿大留学生限制政策引发研究人才引进担忧
 - **核验时间**：`2026-12-04 10:04:12`
 - **为什么热**：加拿大留学生配额收紧被认为影响研究人才引进，且2027年可能进一步削减，教育移民议题升温。
 - **已核实事实**：路透社报道加拿大的留学生限制给研究人才引进带来逆风，卡尼政府面临考验；Vietnam.vn 称2027年加拿大计划进一步削减留学生接收名额。
@@ -98,7 +134,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 11｜日本超算「富岳」遭未授权访问 理研致歉并强化AI对策
+### 🔥 15｜日本超算「富岳」遭未授权访问 理研致歉并强化AI对策
 - **核验时间**：`2026-12-04 10:04:12`
 - **为什么热**：日本国家级超级计算机发生未授权访问，官方公开原因并道歉，科技基础设施安全受关注。
 - **已核实事实**：理研称未授权访问是「个别设定的组合」被利用，并公开说明和致歉；读卖新闻称研究数据未确认泄露，理研拟通过AI等强化对策；产经新闻指出富岳位于神户市理化学研究所计算科学研究中心。
@@ -107,7 +143,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 12｜美国说唱歌手 Blueface 因涉嫌家暴在比弗利山庄被捕
+### 🔥 16｜美国说唱歌手 Blueface 因涉嫌家暴在比弗利山庄被捕
 - **核验时间**：`2026-12-04 10:04:12`
 - **为什么热**：涉及知名说唱歌手的家暴指控及怀孕前女友受伤说法，引发娱乐与社会议题关注。
 - **已核实事实**：NBC Los Angeles 报道 Blueface 在比弗利山庄因涉嫌家暴被捕；Los Angeles Times 报道其怀孕前女友 Chrisean Rock 称遭到背部和腹部击打；FOX 11 Los Angeles 也报道了逮捕消息。
@@ -116,7 +152,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 13｜Emma Watson Honors Harry Potter Director Chris Columbus
+### 🔥 17｜Emma Watson Honors Harry Potter Director Chris Columbus
 - **核验时间**：`2026-12-04 08:02:26`
 - **为什么热**：Emma Watson's rare public appearance and emotional tribute to the original Harry Potter director drew wide global entertainment coverage.
 - **已核实事实**：['Emma Watson made a rare public appearance to honor original Harry Potter director Chris Columbus.', 'Watson became emotional and said she is who she is as an actor because of Columbus.']
@@ -125,7 +161,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 14｜Syrian Naval Chief Killed in Saudi Arabia
+### 🔥 18｜Syrian Naval Chief Killed in Saudi Arabia
 - **核验时间**：`2026-12-04 08:02:26`
 - **为什么热**：The incident links a Houthi-claimed attack to the deaths of Syrian military officers during a Saudi exercise.
 - **已核实事实**：['Syria said its naval chief was killed during a Saudi exercise, while Houthis claimed an attack.', 'A navy commander was among four Syrian officers killed in Saudi Arabia, according to officials.']
@@ -134,7 +170,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 15｜Indonesia Rare Earth Reserves Discovery
+### 🔥 19｜Indonesia Rare Earth Reserves Discovery
 - **核验时间**：`2026-12-04 08:02:26`
 - **为什么热**：A reported $200 billion rare earth discovery could reshape critical mineral supply chains and draw global investment attention.
 - **已核实事实**：['Indonesia has discovered rare earth reserves worth over $200 billion, according to the president.', "President Prabowo said mineral wealth is key to Indonesia's investment potential."]
@@ -143,7 +179,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 16｜Nvidia CEO Jensen Huang Senate Hearing
+### 🔥 20｜Nvidia CEO Jensen Huang Senate Hearing
 - **核验时间**：`2026-12-04 08:02:26`
 - **为什么热**：A high-stakes US Senate hearing put Nvidia and chip smuggling under a rare bipartisan spotlight.
 - **已核实事实**：['Nvidia CEO Jensen Huang acknowledged chip smuggling during a public grilling at the US Senate.', 'Coverage described the hearing as tense and high-stakes, with a rare bipartisan pile-on against Huang.']
