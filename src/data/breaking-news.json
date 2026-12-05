@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "d4d38d3004ba6dbc",
+    "title": "伊朗称5艘油轮在霍尔木兹海峡东部海域爆炸起火",
+    "summary": "伊朗方面称，5艘油轮在霍尔木兹海峡东部海域发生爆炸起火。霍尔木兹海峡是全球最重要的石油运输咽喉之一，若事件涉及袭击或破坏，可能严重扰动国际原油市场与航运安全。目前爆炸原因、人员伤亡及船籍等信息仍在核实，地区安全形势高度紧张。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-05T23:03:36.332620+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CU3pxWGd0bl9mR0JTbkw3aThBY0xyVjNEN2lmMHp0NXRiQkVuTnJCREg1M2RDOGRxREVMN3h4SWcxU19YYjJuenc3UTEyX2twUUxJS1FFNnlWUEUtRzY2R2E0VEdkVVhObEl0ODJPUTJhbktnYmNCc0diMU1kTE0?oc=5"
+  },
+  {
     "fingerprint": "53d65a97751b4d67",
     "title": "俄军导弹再次袭击基辅 已致2人死亡至少11人受伤",
     "summary": "Al Jazeera English报道，俄罗斯对基辅发动新一轮导弹袭击，已造成2人死亡、至少11人受伤。此次袭击发生在基辅连日遭致命打击之后，乌克兰官方尚未发布完整伤亡通报。基辅基础设施与桥梁此前已受损关闭，地区安全形势持续紧张。",
@@ -88,59 +97,5 @@
     "discoveredAt": "2026-12-03T01:44:59.409613+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss"
-  },
-  {
-    "fingerprint": "c25e52a7912b4188",
-    "title": "美国新泽西州发生枪击致多人死亡 枪手已被击毙",
-    "summary": "中国新闻网援引美国方面消息称，新泽西州发生枪击事件，已造成多人死亡，枪手被警方击毙。目前官方尚未公布具体死亡人数、伤者情况及案发地点。该案是美国枪支暴力背景下的又一起严重公共安全事件，当地可能实施区域管控，调查仍在进行。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-02T23:00:52.235125+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CVng2dFpmWEI4Wnc2WnNTd0N0N2Z5Y255VVBhLS1NLWpweDgwbmg5MzdsY0p0Q0ZXZ0RFTFdiaDVXNVBMbl9UMHc0QjU2T3o2RHBLN2tYT2V2OUIyZk5Sd0oxbE1QVDFV?oc=5"
-  },
-  {
-    "fingerprint": "57814ff618cbe173",
-    "title": "乌克兰称俄军无人机袭击德国驻乌使馆 外交设施受损",
-    "summary": "新华网援引乌克兰方面消息称，俄罗斯无人机袭击德国驻乌克兰使馆。事件若属实，意味着俄乌冲突进一步波及外交设施，可能引发德国及北约强烈反应。目前暂无人员伤亡和具体损失细节，德方及俄方尚未正式回应。此前基辅刚遭俄军空袭并致4人死亡，此次使馆遇袭凸显安全形势恶化。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-02T17:45:25.667909+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04SzV2WUhGXzlyZjdHclZCa1o1YWZlUGwyRG1fa0pMT041S3VicFE5SzdGNmIydnFma2t5emdkU01QakFOeWNnWnRWMVZ5UFhZWkY4OWpoZWptdXotSlpSVVlvbW4wOXlqcGdaNWl6QmlnNlhoOUpaWVplbU9XZw?oc=5"
-  },
-  {
-    "fingerprint": "f932240a1cb8e4ee",
-    "title": "尼日利亚中部多地遭武装袭击 已致至少52人死亡",
-    "summary": "尼日利亚中部多个地区遭遇武装袭击，已确认至少52人死亡，具体遇袭地点和袭击者身份仍在核实。此次袭击是该地区近期较严重的安全事件，可能加剧当地族群与安全紧张局势，导致居民流离失所，后续需关注官方通报及伤亡变化。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-02T14:08:47.929289+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVU1HRFdyTnNhbFJpWXBiQjlLRUxxdXQxbm5yZmw1dnBoNDdOMHZJVG9uWXFtMjlaVjQ2Z04xQ0cyNzYyc1pMNnNCbEZGNlhTN25JSHY3UW14UmRlWVNNaWFFNGdXNHVjXzZlTC1mUVR0bkZPZUVhczlqb05Rd3p0ZkhTSl9TdTVp?oc=5"
-  },
-  {
-    "fingerprint": "1c503157021fb222",
-    "title": "美国南加州及墨西哥北部遭遇致命洪水与山体滑坡",
-    "summary": "据Al Jazeera English报道，墨西哥下加利福尼亚州蒂华纳及美国南加州部分地区遭强降雨袭击，引发严重洪水和山体滑坡，已造成人员死亡。洪水导致道路被淹、交通中断，部分房屋和基础设施受损，救援正在进行。具体死亡人数和财产损失尚待当地官方通报核实。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-02T09:06:23.054551+00:00",
-    "severity": "特大自然灾害",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss"
-  },
-  {
-    "fingerprint": "164c4c8f195f9493",
-    "title": "伊朗安扎利港一散货船沉没15人失踪搜救进行中",
-    "summary": "据伊朗媒体报道，一艘散货船在伊朗北部里海沿岸安扎利港附近沉没，船上15人失踪。事故原因尚不清楚，救援和搜救行动已展开。安扎利港是伊朗里海重要港口，事件可能对局部航运造成影响，失踪人员安危与后续搜救进展待官方进一步通报。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-02T08:26:45.712887+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS0dldTR2a3czbVlKcFpHS25OT28zR2wzeW9SX1JFLVRfUDl6ZGl2a09wcF92TTdZUS1tSXk4TTNrUXhmRWJxaUtHZ1d2RkpmYUVJNDNldlIwWDBuemNfRHpRSzhLUVBFelZuUS1hOTBwajhweXhhNGdhTjZJYThhSFdwdE9Id20zRWVUN0JjMjRjMlpaRXUzZ0RB?oc=5"
-  },
-  {
-    "fingerprint": "cb19050808c769e2",
-    "title": "外媒：一艘俄罗斯货船在埃及附近海域疑遭袭击后沉没",
-    "summary": "据中国新闻网援引外媒报道，一艘俄罗斯货船在埃及附近海域疑遭袭击后沉没，具体位置、船员人数及伤亡情况尚未完全公开。若证实为蓄意袭击，将显著加剧地区航运安全风险，并可能引发俄方安全与外交反应。相关搜救与调查预计已启动，仍需等待官方通报确认。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-02T08:03:34.209094+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pZ3lLUHFVeWswS2J3TmEzSE9Hb0NHSXJPVzJ0SjJwWE44WENTZDE0MHdaVEI2ZTJGZ3h4VTNzNFI5MnotNnlncFhIeDg4V0tsUHNsS1BlRjg3djhocVpOUFhXdmYwQXg4?oc=5"
   }
 ]
