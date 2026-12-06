@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "e202bd0eacf6df9b",
+    "title": "隧道火灾致26人遇难 遇难者均为鲁BC3986大客车乘客",
+    "summary": "一辆牌号为鲁BC3986的大客车在隧道内起火，事故已造成26人遇难，遇难者均为该车乘客。该事件属重大人员伤亡事故，具体事发隧道、起火原因、是否涉及其他车辆及善后情况仍待官方进一步通报。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-06T03:25:22.708637+00:00",
+    "severity": "严重人员伤亡事故",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1R0t6TW1fcWpyY25hTFNmWHRHNl9vTVJWZm54Qm93UGhZMzNTZjRiU2pmRFp3Tl9OLVB4MVdkdWNCcFM4Q1EwZFFrbThEZWhxMXFMQWVMNEg5dDZBYTZSV3N6V3FGV0VhbDFwV2ZsTFE?oc=5"
+  },
+  {
     "fingerprint": "61fccf5c81f769f6",
     "title": "也门胡塞武装宣称袭击沙特利雅得和法拉桑岛",
     "summary": "也门胡塞武装发布声明，宣称袭击了沙特阿拉伯首都利雅得和法拉桑岛。目前尚无沙特官方确认人员伤亡和具体损失。此消息与近期霍尔木兹海峡油轮爆炸等紧张局势叠加，若属实可能进一步推高海湾和红海地区安全风险。",
@@ -88,23 +97,5 @@
     "discoveredAt": "2026-12-03T13:29:57.855555+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss"
-  },
-  {
-    "fingerprint": "cd657cf30cbb2742",
-    "title": "俄军导弹击中基辅市中心瞬间被行车记录仪拍下",
-    "summary": "半岛电视台发布一段行车记录仪视频，画面记录了一枚导弹击中乌克兰首都基辅市中心的瞬间，可见明显爆炸与烟尘。事发于俄军对基辅新一轮袭击期间，目前尚无人员伤亡和建筑物损坏的官方通报。基辅市中心为乌克兰政治、交通核心地带，此类直接打击可能引发严重基础设施冲击和安全恐慌。消息源自海外主流媒体，细节待乌克兰官方确认。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-03T02:34:25.296743+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss"
-  },
-  {
-    "fingerprint": "066c936683b199e2",
-    "title": "也门胡塞武装导弹遭拦截 碎片击中利雅得办公楼",
-    "summary": "也门胡塞武装导弹射向沙特首都利雅得，遭防空系统拦截，碎片击中一座办公楼，沙特当局启动响应。目前无人员伤亡报告，具体损失待通报。此次袭击显示也门冲突向沙特核心地区外溢，可能推升地区紧张局势，需关注后续沙特官方处置与军事反应。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-03T01:44:59.409613+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss"
   }
 ]
