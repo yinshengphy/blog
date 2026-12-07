@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "0a31ea443982cee7",
+    "title": "美军证实一架F-16战机遭己方军机误击坠毁",
+    "summary": "美军方证实，一架F-16战机在任务期间被美军己方飞机误击坠毁。事发具体海域及飞行员伤亡情况尚未完全披露。该事件属于严重友军误击事故，暴露敌我识别或交战规则潜在漏洞。美军在中东及红海高频率部署背景下，此类事故恐引发安全审查并影响后续行动。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-07T16:14:01.933124+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNDFUeVQ5S1lqLWlYc2V2SE90XzVQdmdjc3NoOFdTci1EX2V1eTMxTnJkT0NPUXN4VkwwU1FwckdLdGNWRXVLMFJuUXU2WXJXY2w2RFZ4M25WUldianBKNVlaSzFGV042YkszeTJWNWNXd29CbGtKMUJ4eG5rWWNyanFLYlYwN0x2SFdIWEFyREVwT2pPTlIyb2dsWDM1eERH?oc=5"
+  },
+  {
     "fingerprint": "5272af73af914f9c",
     "title": "美国亚特兰大枪击案检方称无种族偏见证据 逾万民众游行抗议",
     "summary": "美国佐治亚州亚特兰大及阿克沃思三家按摩院发生枪击，造成8人死亡、1人受伤，死者中多为亚裔女性。检方称尚无证据表明袭击出于种族偏见，引发亚裔社区强烈不满，逾万民众游行抗议仇恨犯罪；特朗普回应事件，但否认美国存在广泛反亚裔种族主义。案件加剧全美对亚裔安全和仇恨犯罪问题的关注。",
@@ -151,14 +160,5 @@
     "discoveredAt": "2026-12-04T23:50:52.357373+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LWGNTVUNta2tnbjE2ZUs2X2ctT2o0M1VzTUNXM09GbEZ2THA2cGZ0c20tYldBa2lmZlpmRWZwSnBPWXVTNzlnNVB6YjlxczRiVVZJRF8yVTZUZjN3akstSg?oc=5"
-  },
-  {
-    "fingerprint": "9add6a2766969859",
-    "title": "俄罗斯核研发设施爆炸致5人死亡 官员称无辐射威胁",
-    "summary": "据BBC报道，俄罗斯一处核研究与发展设施发生爆炸，造成5人死亡。紧急情况部门官员表示，事件未造成辐射泄漏或公共安全威胁。目前事故原因和设施具体受损情况仍在核实中，核设施背景使事件敏感度较高。",
-    "source": "BBC World News",
-    "discoveredAt": "2026-12-04T15:43:26.972353+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
   }
 ]
