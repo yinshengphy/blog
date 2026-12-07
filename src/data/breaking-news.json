@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "11492c404067df49",
+    "title": "厄瓜多尔山体滑坡掩埋民宅致5名儿童遇难 沿海洪水再致至少3死",
+    "summary": "受厄尔尼诺相关强降雨影响，厄瓜多尔发生山体滑坡，一处民宅被掩埋，5名儿童不幸遇难；沿海地区洪水也已致至少3人死亡。目前救援和灾情评估仍在进行，恶劣天气可能持续，需防范进一步滑坡和洪水风险。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-07T00:59:18.692323+00:00",
+    "severity": "特大自然灾害",
+    "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss"
+  },
+  {
     "fingerprint": "8ee0f7892350970a",
     "title": "厄尔尼诺加剧 厄瓜多尔强降雨引发洪水泥石流致1死3失踪",
     "summary": "受厄尔尼诺影响，厄瓜多尔多地遭遇强降雨，引发洪水和山体滑坡。国家应急部门证实至少1人死亡、3人失踪，救援行动正在进行。目前仍需警惕降雨持续带来的次生灾害风险，具体受灾范围和基础设施损毁情况有待进一步通报。",
@@ -106,14 +115,5 @@
     "discoveredAt": "2026-12-04T01:46:33.294224+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Samo0U1RzVUxrZ2ZjWTRlMHF2cDF4X2tDa2lPQ3BDNjZIMTRpYW9rUEoyVWlnWEp1UW9hMXFfNUdDRGlIV3ZvaHNzaDVORVh1czVGZ1RySQ?oc=5"
-  },
-  {
-    "fingerprint": "678a8d545fea50a6",
-    "title": "俄军导弹击中基辅北部购物中心 已致4人死亡",
-    "summary": "据Al Jazeera English报道，俄罗斯导弹击中乌克兰基辅北部奥博隆区一家购物中心屋顶，造成4人死亡。此次袭击发生在俄军连日对基辅发动致命攻击之后，购物中心建筑受损。事件凸显基辅市区平民设施面临的持续战争威胁。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-03T13:29:57.855555+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss"
   }
 ]
