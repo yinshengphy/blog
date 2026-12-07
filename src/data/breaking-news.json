@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "5272af73af914f9c",
+    "title": "美国亚特兰大枪击案检方称无种族偏见证据 逾万民众游行抗议",
+    "summary": "美国佐治亚州亚特兰大及阿克沃思三家按摩院发生枪击，造成8人死亡、1人受伤，死者中多为亚裔女性。检方称尚无证据表明袭击出于种族偏见，引发亚裔社区强烈不满，逾万民众游行抗议仇恨犯罪；特朗普回应事件，但否认美国存在广泛反亚裔种族主义。案件加剧全美对亚裔安全和仇恨犯罪问题的关注。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-07T15:31:47.424249+00:00",
+    "severity": "严重人员伤亡事故",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04QVZRVkRwcTVvbzZHS0dscENVYm9yTEtpaUhHWWpBQnd2MXpPN3pXRzJubFE3bWZ3REp6X29OZlQxQ21qR1N4QThXbTBvZnptWjVsY09OMExKRGxJZkZjREQ0bzVUb0FpdHhjME03bk4?oc=5"
+  },
+  {
     "fingerprint": "b105fed02440ae2b",
     "title": "中方强烈谴责巴基斯坦俾路支省恐怖袭击事件",
     "summary": "巴基斯坦俾路支省发生恐怖袭击事件，中国外交部发声强烈谴责。目前袭击具体时间、伤亡人数及责任方暂未披露。俾路支省安全形势长期复杂，分离主义与极端武装活动频繁，中方在巴项目及人员曾多次遭袭。此次事件再次凸显该省反恐压力，中方或敦促巴方彻查并加强安保。",
@@ -151,14 +160,5 @@
     "discoveredAt": "2026-12-04T15:43:26.972353+00:00",
     "severity": "严重人员伤亡事故",
     "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "fingerprint": "6c62f3e0091cbae5",
-    "title": "俄军罕见强度空袭基辅 致多人伤亡桥梁关闭",
-    "summary": "俄军正以罕见强度对乌克兰首都基辅发动空袭，已造成多人伤亡，多处基础设施受损，市内部分桥梁被迫关闭，交通受阻。这是近期基辅遭遇的又一轮重大袭击，凸显当地安全形势急剧恶化。官方暂未公布具体伤亡数字，救援与抢修工作仍在进行。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-04T15:23:56.440331+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BZ2xMak1QXzZCUEVaTWNVMGNrdnoyMV9Cb1BPdGNfN1dkazB3bDhXaHNza1RfWnQ1SnpfZUpsd1FsZ2h3OG1peFRQa0pkZW5GclBpbnRTRXpUdW1SMFB0TzU0aTZILWFYbkFRMWUwZDM?oc=5"
   }
 ]
