@@ -8,34 +8,43 @@ categories: ["TRENDING"]
 
 > 本文展示过去 12 小时内全球热议焦点与多源交叉核验结果。系统每 2 小时滚动更新，自动保留最新动态。
 
-### 🔥 1｜G20 Summit 2026 preparations in Doral, Florida
-- **核验时间**：`2026-12-08 08:01:51`
-- **为什么热**：The global summit is about to take place in Doral, with visible disruptions already drawing local and international attention.
-- **已核实事实**：Drivers face temporary road closures in Doral on Monday and Tuesday for G20 construction prep; local reports cover traffic, business and school impacts, with closures already in place a week before the summit begins.
-- **影响/关注**：Major diplomatic event affecting host-city logistics, residents, businesses and visitors.
-- **来源**：NBC 6 South Florida、CBS News、WSVN
+### 🔥 1｜美国政府推进联邦雇员保密协议，因泄密担忧引发反弹
+- **核验时间**：`2026-12-08 10:00:55`
+- **为什么热**：Politico、The Hill和彭博均报道特朗普政府推动或改写联邦雇员保密协议，且相关措施已因反弹受到关注。
+- **已核实事实**：['特朗普政府批准了针对联邦雇员的保密协议。', '白宫在泄密担忧下推进相关协议。', '特朗普政府在遭遇反弹后改写联邦雇员保密协议。']
+- **影响/关注**：涉及联邦雇员的信息披露边界和政府内部管理，具有美国政治与公共治理层面的讨论度。
+- **来源**：Politico、The Hill、Bloomberg.com
 
 ---
 
-### 🔥 2｜India-US trade pact and PM Modi’s Florida visit
-- **核验时间**：`2026-12-08 08:01:51`
-- **为什么热**：High-level India-US trade talks and Prime Minister Modi's expected Florida trip are generating diplomatic and economic interest.
-- **已核实事实**：NDTV reports a US Ambassador hinted at "good things" ahead of PM Modi's Florida visit; Goyal says the first tranche of the India-US bilateral trade pact will soon be finalised; The Economic Times discusses India's BTA dealings with a tariff-using US.
-- **影响/关注**：Could shape trade relations between two major economies and signals high-level diplomatic activity around the G20 period.
-- **来源**：NDTV、ET Government、The Economic Times
+### 🔥 2｜中东供应风险与霍尔木兹海峡局势牵动国际油价
+- **核验时间**：`2026-12-08 10:00:55`
+- **为什么热**：多家媒体同时关注布伦特和WTI原油价格波动，以及霍尔木兹海峡受阻、中东供应风险和供应恢复预期之间的拉锯。
+- **已核实事实**：['有报道指出，在霍尔木兹海峡仍受阻的情况下，油价曾下跌20%。', '交易员正在评估新的中东供应担忧。', '布伦特和WTI原油价格小幅上涨，市场同时权衡供应恢复与中东风险。']
+- **影响/关注**：原油价格和中东供应风险会影响能源市场及相关经济预期，具有跨区域影响。
+- **来源**：Business Insider、WSJ、The Times of India
 
 ---
 
-### 🔥 3｜UK social media ban for under-16s
-- **核验时间**：`2026-12-08 08:01:51`
-- **为什么热**：The UK is moving to raise the social media age to 16, a major policy shift affecting children, parents and platforms.
-- **已核实事实**：The BBC reports the UK social media ban for under-16s will start on 26 May; GOV.UK says the government is raising the age to 16 from May 2027; Sky News examines how the ban will work.
-- **影响/关注**：Affects millions of minors and major social media platforms in the UK, with possible regulatory precedent internationally.
-- **来源**：BBC、GOV.UK、Sky News
+### 🔥 3｜普 Prudential生命保险理赔应对被指不透明，受害者称获赔需放弃剩余请求权
+- **核验时间**：`2026-12-08 10:00:55`
+- **为什么热**：相关话题在日本趋势中热度较高，女性自身及转载报道集中讨论受害者对补偿条件和处理方式的质疑。
+- **已核实事实**：['一名受害者称，若希望获得补偿，就被告知需要放弃剩余的请求权。', '报道将普 Prudential生命保险相关问题描述为“不透明的应对”。']
+- **影响/关注**：事件涉及保险公司补偿安排和消费者权利，可能引发对理赔透明度及受害者保障的讨论。
+- **来源**：Yahoo!ニュース、UQライフ、女性自身
 
 ---
 
-### 🔥 4｜Jensen Huang estate tax strategy under scrutiny
+### 🔥 4｜日本女足世界排名第五，锁定女足世界杯第一档
+- **核验时间**：`2026-12-08 10:00:55`
+- **为什么热**：NHK、日本经济新闻和雅虎新闻均报道日本女足最新排名及世界杯抽签分档，兼具国家队成绩和赛事抽签影响。
+- **已核实事实**：['日本女足在最新世界排名中位列第五。', '日本女足将在2026年以世界第五结束年度排名。', '日本女足已经确定进入女足世界杯抽签的第一档。']
+- **影响/关注**：排名和第一档资格将影响女足世界杯抽签关注度，也体现日本女足在国际足坛的竞争位置。
+- **来源**：NHKニュース、Yahoo!ニュース、日本経済新聞
+
+---
+
+### 🔥 5｜Jensen Huang estate tax strategy under scrutiny
 - **核验时间**：`2026-12-08 08:01:51`
 - **为什么热**：A New York Times report on how the Nvidia CEO avoids billions in estate taxes is fueling debate over billionaire tax loopholes.
 - **已核实事实**：The New York Times reports how Jensen Huang avoids paying taxes on billions of Nvidia shares; Yahoo Finance says Democrats vow to shut the trust loophole tech billionaires use to park $20B in stock; Barron's examines GRATs as estate planning tools.
@@ -44,7 +53,34 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 5｜Eli Lilly’s retatrutide beats Zepbound in head-to-head obesity drug trial
+### 🔥 6｜UK social media ban for under-16s
+- **核验时间**：`2026-12-08 08:01:51`
+- **为什么热**：The UK is moving to raise the social media age to 16, a major policy shift affecting children, parents and platforms.
+- **已核实事实**：The BBC reports the UK social media ban for under-16s will start on 26 May; GOV.UK says the government is raising the age to 16 from May 2027; Sky News examines how the ban will work.
+- **影响/关注**：Affects millions of minors and major social media platforms in the UK, with possible regulatory precedent internationally.
+- **来源**：BBC、GOV.UK、Sky News
+
+---
+
+### 🔥 7｜India-US trade pact and PM Modi’s Florida visit
+- **核验时间**：`2026-12-08 08:01:51`
+- **为什么热**：High-level India-US trade talks and Prime Minister Modi's expected Florida trip are generating diplomatic and economic interest.
+- **已核实事实**：NDTV reports a US Ambassador hinted at "good things" ahead of PM Modi's Florida visit; Goyal says the first tranche of the India-US bilateral trade pact will soon be finalised; The Economic Times discusses India's BTA dealings with a tariff-using US.
+- **影响/关注**：Could shape trade relations between two major economies and signals high-level diplomatic activity around the G20 period.
+- **来源**：NDTV、ET Government、The Economic Times
+
+---
+
+### 🔥 8｜G20 Summit 2026 preparations in Doral, Florida
+- **核验时间**：`2026-12-08 08:01:51`
+- **为什么热**：The global summit is about to take place in Doral, with visible disruptions already drawing local and international attention.
+- **已核实事实**：Drivers face temporary road closures in Doral on Monday and Tuesday for G20 construction prep; local reports cover traffic, business and school impacts, with closures already in place a week before the summit begins.
+- **影响/关注**：Major diplomatic event affecting host-city logistics, residents, businesses and visitors.
+- **来源**：NBC 6 South Florida、CBS News、WSVN
+
+---
+
+### 🔥 9｜Eli Lilly’s retatrutide beats Zepbound in head-to-head obesity drug trial
 - **核验时间**：`2026-12-07 22:03:33`
 - **为什么热**：A next-generation obesity therapy outperforming Eli Lilly’s current top seller could reshape a major global health market.
 - **已核实事实**：CNBC reports Eli Lilly’s next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial; Reuters says the drug topped its current best seller in a head-to-head trial; Eli Lilly identifies the Phase 3 therapy as retatrutide.
@@ -53,7 +89,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 6｜Sam Altman says humanity is ‘on the eve of the singularity’
+### 🔥 10｜Sam Altman says humanity is ‘on the eve of the singularity’
 - **核验时间**：`2026-12-07 22:03:33`
 - **为什么热**：Comments from the OpenAI CEO about approaching the singularity are fueling global debate over AI’s future.
 - **已核实事实**：Al Jazeera reports Sam Altman said humanity is on the eve of the singularity; Business Insider reports Altman said startups with three founders and a fleet of AI agents offer a glimpse of the future economy; OpenAI says people must remain in control of the future.
@@ -62,7 +98,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 7｜Golden Globes 2027 nominations unveiled
+### 🔥 11｜Golden Globes 2027 nominations unveiled
 - **核验时间**：`2026-12-07 22:03:33`
 - **为什么热**：The Golden Globe nominations set the early shape for awards season and generate broad entertainment discussion.
 - **已核实事实**：BBC is following the Golden Globes 2027 nominations live; The Hollywood Reporter reports the Golden Globe nominations have been unveiled; Deadline is updating the full nominations list.
@@ -71,45 +107,9 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 8｜MH370: Search for missing Malaysia Airlines jet resumes
+### 🔥 12｜MH370: Search for missing Malaysia Airlines jet resumes
 - **核验时间**：`2026-12-07 22:03:33`
 - **为什么热**：The resumption of the MH370 search revives one of aviation’s biggest unsolved mysteries and is drawing global coverage.
 - **已核实事实**：BBC reports the search for missing Malaysia Airlines Flight MH370 has resumed with families clinging to hope for answers; CNN says the jet vanished 12 years ago and the search has just resumed; Al Jazeera also reports the search resumption.
 - **影响/关注**：High global interest and emotional resonance for the families; keeps pressure on authorities for clarity and resolution.
 - **来源**：BBC、CNN、Al Jazeera
-
----
-
-### 🔥 9｜2027年金球奖提名公布
-- **核验时间**：`2026-12-07 20:03:22`
-- **为什么热**：颁奖季核心事件，提名片单与热门影片成为全球影迷和行业焦点。
-- **已核实事实**：['Variety 正在实时更新 2027 年金球奖提名名单。', 'NBC News 称有望入围的影片包括《奥德赛》《沙丘：第三部》。', 'Cara Delevingne 与 Mike Colter 将公布全类别提名。']
-- **影响/关注**：可能影响后续颁奖季讨论和影视作品关注度。
-- **来源**：Variety、Golden Globes、NBC News
-
----
-
-### 🔥 10｜微软6万员工买断计划截止期临近
-- **核验时间**：`2026-12-07 20:03:22`
-- **为什么热**：大型科技公司人力重组，微软大规模买断方案受到企业界密切关注。
-- **已核实事实**：['CNBC 报道，微软面向约6万名员工的买断要约截止日期临近。', 'CNBC 称美国企业界正密切关注这一动作。', 'The Business Journals 报道，萨提亚·纳德拉主导微软 2026 年重大改革。', 'Business Insider 报道了员工接受微软退休买断的个人经历。']
-- **影响/关注**：可能影响科技行业就业预期和大公司重组讨论。
-- **来源**：CNBC、The Business Journals、Business Insider
-
----
-
-### 🔥 11｜微软 Exchange 零日漏洞遭活跃利用
-- **核验时间**：`2026-12-07 20:03:22`
-- **为什么热**：企业邮件服务器零日漏洞正被实际攻击且暂无补丁，网络安全风险高。
-- **已核实事实**：['The Hacker News 报道，微软 Exchange 新零日漏洞 CVE-2026-145693 正遭活跃攻击，暂无补丁。', 'SecurityWeek 报道，微软警告 Exchange 零日漏洞已被利用。', 'BleepingComputer 报道，微软警告 Exchange Server 零日漏洞已被用于攻击。']
-- **影响/关注**：全球大量使用 Exchange 的企业邮件系统可能面临被入侵风险，安全团队或需紧急采取缓解措施。
-- **来源**：The Hacker News、SecurityWeek、BleepingComputer
-
----
-
-### 🔥 12｜张国清兼任上海市委书记
-- **核验时间**：`2026-12-07 20:03:22`
-- **为什么热**：中国重要人事调整，国务院副总理兼任上海市委书记，涉及经济中心人事布局。
-- **已核实事实**：['联合早报报道，中国国务院副总理张国清兼任中共上海市委书记。', '财新报道，张国清以中央政治局委员、国务院副总理身份兼任上海市委书记。', '中组部部长石泰峰表示，这次调整是中央根据工作需要和上海市领导班子建设实际，经过通盘考虑、慎重研究决定的。']
-- **影响/关注**：上海市委书记由副总理兼任，可能强化对经济重镇的政策协调，引发对中国经济政策走向的关注。
-- **来源**：联合早报、财新、Sohu
