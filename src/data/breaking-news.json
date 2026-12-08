@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "5f8d08fa53355ebd",
+    "title": "印尼巴布亚骚乱后逾3600人撤离 逾60人死亡",
+    "summary": "半岛电视台报道，印度尼西亚巴布亚省一座遭骚乱冲击的城市正在组织大规模撤离，已有逾3600人离开。此前学生抗议活动于上周演变为暴力冲突，造成60多人死亡。由于具体城市、死伤构成及冲突责任仍缺乏印尼官方完整通报，相关信息有待进一步核实。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-08T07:57:02.121949+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss"
+  },
+  {
     "fingerprint": "7f7f7ab438309e24",
     "title": "巴基斯坦铜金矿遭武装袭击致9死，涉外争议升级",
     "summary": "巴基斯坦一处铜金矿发生武装袭击，已造成9人死亡，其中3人为外籍人员。巴方称事件与印度情报机构有关，印方回应称指控毫无根据。目前尚缺乏独立多源信息确认袭击组织、矿区具体位置及外籍死者身份。事件涉及外籍人员和重要矿产项目，具有较高安全与外交敏感性，但暂未显示已演变为巴印直接军事冲突。",
@@ -169,14 +178,5 @@
     "discoveredAt": "2026-12-05T23:03:36.332620+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CU3pxWGd0bl9mR0JTbkw3aThBY0xyVjNEN2lmMHp0NXRiQkVuTnJCREg1M2RDOGRxREVMN3h4SWcxU19YYjJuenc3UTEyX2twUUxJS1FFNnlWUEUtRzY2R2E0VEdkVVhObEl0ODJPUTJhbktnYmNCc0diMU1kTE0?oc=5"
-  },
-  {
-    "fingerprint": "53d65a97751b4d67",
-    "title": "俄军导弹再次袭击基辅 已致2人死亡至少11人受伤",
-    "summary": "Al Jazeera English报道，俄罗斯对基辅发动新一轮导弹袭击，已造成2人死亡、至少11人受伤。此次袭击发生在基辅连日遭致命打击之后，乌克兰官方尚未发布完整伤亡通报。基辅基础设施与桥梁此前已受损关闭，地区安全形势持续紧张。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-05T05:41:43.260315+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
   }
 ]
