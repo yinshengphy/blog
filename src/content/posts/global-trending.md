@@ -8,34 +8,43 @@ categories: ["TRENDING"]
 
 > 本文展示过去 12 小时内全球热议焦点与多源交叉核验结果。系统每 2 小时滚动更新，自动保留最新动态。
 
-### 🔥 1｜《复仇者联盟：毁灭日》英国粉丝活动引发关注
-- **核验时间**：`2026-12-08 12:01:00`
-- **为什么热**：Google Trends 英国搜索量超过2000，BBC、Disney UK和Page Six均报道了英国粉丝活动、主创亮相及红毯内容。
-- **已核实事实**：['BBC称《复仇者联盟：毁灭日》的演员在英国粉丝活动上保持剧情保密。', 'Disney UK报道漫威影业《复仇者联盟：毁灭日》的演员和电影制作团队在伦敦举行活动。', 'Page Six发布了Florence Pugh、Robert Downey Jr.等人在伦敦红毯的照片。']
-- **影响/关注**：漫威核心系列的线下活动同时带动演员、剧情保密和红毯讨论，具有较强的国际娱乐传播力。
-- **来源**：BBC、Disney UK、Page Six
+### 🔥 1｜英伟达董事会因重新聘任黄仁勋遭投资者起诉
+- **核验时间**：`2026-12-08 14:00:42`
+- **为什么热**：该话题在 Google Trends 新加坡榜单中获得 2000+ 热度，涉及英伟达治理、黄仁勋个人争议及公司危机，兼具科技与商业影响力。
+- **已核实事实**：《海峡时报》、路透社和彭博报道称，一名英伟达投资者起诉公司董事会，指控其重新聘任黄仁勋造成损害；相关报道同时提到围绕黄仁勋及所谓婚外情事件的持续质疑。
+- **影响/关注**：可能引发对英伟达董事会责任、公司治理和高管任用机制的进一步讨论。
+- **来源**：The Straits Times、Reuters、Bloomberg.com
 
 ---
 
-### 🔥 2｜印度瓦丹鲁尔救援中心逃逸老虎持续搜捕
-- **核验时间**：`2026-12-08 12:01:00`
-- **为什么热**：Google Trends 印度搜索量超过2000，事件进入持续搜捕阶段，且报道称老虎被监控设备和公路附近目击。
-- **已核实事实**：['The Hindu称，失踪老虎在瓦丹鲁尔救援中心被相机捕捉到，现场加强了监控。', 'The News Minute称，逃逸老虎的搜寻进入第三天，并在园区内被发现踪迹。', 'India Today称，老虎逃逸4天后在钦奈公路附近被发现，国家安全卫队突击队加入搜捕。']
-- **影响/关注**：大型野生动物在救援中心逃逸并靠近交通区域，涉及公共安全和动物管理，容易引发持续社会关注。
-- **来源**：The Hindu、The News Minute、India Today
+### 🔥 2｜印度拟推即时通信应用 SIM 绑定规则
+- **核验时间**：`2026-12-08 14:00:42`
+- **为什么热**：该话题在 Google Trends 新加坡榜单中达到 200+ 热度，涉及 WhatsApp 等广泛使用的通信应用及用户登录方式，具有较强的社会影响。
+- **已核实事实**：印度媒体报道称，SIM 绑定规则将影响 WhatsApp 及其他即时通信应用；相关报道提到，WhatsApp 可能从 1 月 1 日起要求印度用户每日自动退出登录。
+- **影响/关注**：若按报道实施，可能影响印度用户的通信便利性、账户验证方式及即时通信应用的隐私与安全讨论。
+- **来源**：India Today、EIN Presswire、The Hindu
 
 ---
 
-### 🔥 3｜达克·普雷斯科特出色表现与牛仔队困境引发讨论
-- **核验时间**：`2026-12-08 12:01:00`
-- **为什么热**：Google Trends 美国搜索量超过5000，多家体育媒体围绕达克·普雷斯科特的表现、球队未能兑现赛季表现及其职业生涯处境展开讨论。
-- **已核实事实**：['Yahoo Sports报道称，Troy Aikman认为如果球队战绩更好，达克·普雷斯科特本应进入MVP讨论，并对牛仔队未能利用其最佳状态表示失望。', 'Dallas News称，牛仔队再次浪费了达克·普雷斯科特的精英赛季，他仍是球队唯一的季后赛希望。', 'CBS Sports提出了达克·普雷斯科特的职业生涯是否正在达拉斯被浪费的问题。']
-- **影响/关注**：话题同时涉及NFL明星球员、球队成绩和职业生涯评价，容易在美国体育受众及牛仔队全国粉丝群体中形成高讨论度。
-- **来源**：Yahoo Sports、Dallas News、CBS Sports
+### 🔥 3｜东亚足联成员就 FIFA 会长选举表态
+- **核验时间**：`2026-12-08 14:00:42`
+- **为什么热**：该话题涉及国际足球最高管理机构的领导层竞争，并在日本 Google Trends 中出现，具有跨地区体育治理影响。
+- **已核实事实**：日本媒体报道称，东亚足球联合会表示，除日本外的八个协会支持现任 FIFA 会长因凡蒂诺；另有报道关注田嶋幸三提出的竞争主张及其“武士精神”理念。
+- **影响/关注**：相关表态可能影响 FIFA 会长选举中的地区阵营态势，并引发对足球治理与体育廉洁性的讨论。
+- **来源**：日刊スポーツ、下野新聞社、Yahoo!ニュース
 
 ---
 
-### 🔥 4｜锡安·威廉姆森交易传闻升温
+### 🔥 4｜辛迪·克劳馥谈儿子去世后的痛苦并请求外界给予空间
+- **核验时间**：`2026-12-08 14:00:42`
+- **为什么热**：该话题在 Google Trends 新加坡榜单中达到 100+ 热度，涉及国际知名模特及其家庭遭遇，受到多家娱乐与新闻媒体关注。
+- **已核实事实**：CNA、雅虎新闻新加坡和 People 报道称，辛迪·克劳馥在儿子 Presley Gerber 去世两个月后仍处于痛苦之中，并请求外界不要询问她近况、给予私人空间。
+- **影响/关注**：事件引发公众对名人哀伤、隐私边界及媒体关注方式的讨论。
+- **来源**：CNA、Yahoo News Singapore、People.com
+
+---
+
+### 🔥 5｜锡安·威廉姆森交易传闻升温
 - **核验时间**：`2026-12-08 12:01:00`
 - **为什么热**：Google Trends 美国搜索量超过2000，多家NBA媒体集中讨论凯尔特人追求锡安的设想、交易最新进展以及可能参与交易的球队。
 - **已核实事实**：['CelticsBlog讨论了将锡安·威廉姆森设想交易至凯尔特人的利弊。', 'NESN报道了凯尔特人关于特雷·墨菲三世和锡安·威廉姆森的令人失望的交易进展。', 'NBA Trade Rumors称有6支球队被列入锡安·威廉姆森交易争夺。']
@@ -44,7 +53,34 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 5｜日本女足世界排名第五，锁定女足世界杯第一档
+### 🔥 6｜达克·普雷斯科特出色表现与牛仔队困境引发讨论
+- **核验时间**：`2026-12-08 12:01:00`
+- **为什么热**：Google Trends 美国搜索量超过5000，多家体育媒体围绕达克·普雷斯科特的表现、球队未能兑现赛季表现及其职业生涯处境展开讨论。
+- **已核实事实**：['Yahoo Sports报道称，Troy Aikman认为如果球队战绩更好，达克·普雷斯科特本应进入MVP讨论，并对牛仔队未能利用其最佳状态表示失望。', 'Dallas News称，牛仔队再次浪费了达克·普雷斯科特的精英赛季，他仍是球队唯一的季后赛希望。', 'CBS Sports提出了达克·普雷斯科特的职业生涯是否正在达拉斯被浪费的问题。']
+- **影响/关注**：话题同时涉及NFL明星球员、球队成绩和职业生涯评价，容易在美国体育受众及牛仔队全国粉丝群体中形成高讨论度。
+- **来源**：Yahoo Sports、Dallas News、CBS Sports
+
+---
+
+### 🔥 7｜印度瓦丹鲁尔救援中心逃逸老虎持续搜捕
+- **核验时间**：`2026-12-08 12:01:00`
+- **为什么热**：Google Trends 印度搜索量超过2000，事件进入持续搜捕阶段，且报道称老虎被监控设备和公路附近目击。
+- **已核实事实**：['The Hindu称，失踪老虎在瓦丹鲁尔救援中心被相机捕捉到，现场加强了监控。', 'The News Minute称，逃逸老虎的搜寻进入第三天，并在园区内被发现踪迹。', 'India Today称，老虎逃逸4天后在钦奈公路附近被发现，国家安全卫队突击队加入搜捕。']
+- **影响/关注**：大型野生动物在救援中心逃逸并靠近交通区域，涉及公共安全和动物管理，容易引发持续社会关注。
+- **来源**：The Hindu、The News Minute、India Today
+
+---
+
+### 🔥 8｜《复仇者联盟：毁灭日》英国粉丝活动引发关注
+- **核验时间**：`2026-12-08 12:01:00`
+- **为什么热**：Google Trends 英国搜索量超过2000，BBC、Disney UK和Page Six均报道了英国粉丝活动、主创亮相及红毯内容。
+- **已核实事实**：['BBC称《复仇者联盟：毁灭日》的演员在英国粉丝活动上保持剧情保密。', 'Disney UK报道漫威影业《复仇者联盟：毁灭日》的演员和电影制作团队在伦敦举行活动。', 'Page Six发布了Florence Pugh、Robert Downey Jr.等人在伦敦红毯的照片。']
+- **影响/关注**：漫威核心系列的线下活动同时带动演员、剧情保密和红毯讨论，具有较强的国际娱乐传播力。
+- **来源**：BBC、Disney UK、Page Six
+
+---
+
+### 🔥 9｜日本女足世界排名第五，锁定女足世界杯第一档
 - **核验时间**：`2026-12-08 10:00:55`
 - **为什么热**：NHK、日本经济新闻和雅虎新闻均报道日本女足最新排名及世界杯抽签分档，兼具国家队成绩和赛事抽签影响。
 - **已核实事实**：['日本女足在最新世界排名中位列第五。', '日本女足将在2026年以世界第五结束年度排名。', '日本女足已经确定进入女足世界杯抽签的第一档。']
@@ -53,7 +89,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 6｜普 Prudential生命保险理赔应对被指不透明，受害者称获赔需放弃剩余请求权
+### 🔥 10｜普 Prudential生命保险理赔应对被指不透明，受害者称获赔需放弃剩余请求权
 - **核验时间**：`2026-12-08 10:00:55`
 - **为什么热**：相关话题在日本趋势中热度较高，女性自身及转载报道集中讨论受害者对补偿条件和处理方式的质疑。
 - **已核实事实**：['一名受害者称，若希望获得补偿，就被告知需要放弃剩余的请求权。', '报道将普 Prudential生命保险相关问题描述为“不透明的应对”。']
@@ -62,7 +98,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 7｜中东供应风险与霍尔木兹海峡局势牵动国际油价
+### 🔥 11｜中东供应风险与霍尔木兹海峡局势牵动国际油价
 - **核验时间**：`2026-12-08 10:00:55`
 - **为什么热**：多家媒体同时关注布伦特和WTI原油价格波动，以及霍尔木兹海峡受阻、中东供应风险和供应恢复预期之间的拉锯。
 - **已核实事实**：['有报道指出，在霍尔木兹海峡仍受阻的情况下，油价曾下跌20%。', '交易员正在评估新的中东供应担忧。', '布伦特和WTI原油价格小幅上涨，市场同时权衡供应恢复与中东风险。']
@@ -71,7 +107,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 8｜美国政府推进联邦雇员保密协议，因泄密担忧引发反弹
+### 🔥 12｜美国政府推进联邦雇员保密协议，因泄密担忧引发反弹
 - **核验时间**：`2026-12-08 10:00:55`
 - **为什么热**：Politico、The Hill和彭博均报道特朗普政府推动或改写联邦雇员保密协议，且相关措施已因反弹受到关注。
 - **已核实事实**：['特朗普政府批准了针对联邦雇员的保密协议。', '白宫在泄密担忧下推进相关协议。', '特朗普政府在遭遇反弹后改写联邦雇员保密协议。']
@@ -80,7 +116,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 9｜Jensen Huang estate tax strategy under scrutiny
+### 🔥 13｜Jensen Huang estate tax strategy under scrutiny
 - **核验时间**：`2026-12-08 08:01:51`
 - **为什么热**：A New York Times report on how the Nvidia CEO avoids billions in estate taxes is fueling debate over billionaire tax loopholes.
 - **已核实事实**：The New York Times reports how Jensen Huang avoids paying taxes on billions of Nvidia shares; Yahoo Finance says Democrats vow to shut the trust loophole tech billionaires use to park $20B in stock; Barron's examines GRATs as estate planning tools.
@@ -89,7 +125,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 10｜UK social media ban for under-16s
+### 🔥 14｜UK social media ban for under-16s
 - **核验时间**：`2026-12-08 08:01:51`
 - **为什么热**：The UK is moving to raise the social media age to 16, a major policy shift affecting children, parents and platforms.
 - **已核实事实**：The BBC reports the UK social media ban for under-16s will start on 26 May; GOV.UK says the government is raising the age to 16 from May 2027; Sky News examines how the ban will work.
@@ -98,7 +134,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 11｜India-US trade pact and PM Modi’s Florida visit
+### 🔥 15｜India-US trade pact and PM Modi’s Florida visit
 - **核验时间**：`2026-12-08 08:01:51`
 - **为什么热**：High-level India-US trade talks and Prime Minister Modi's expected Florida trip are generating diplomatic and economic interest.
 - **已核实事实**：NDTV reports a US Ambassador hinted at "good things" ahead of PM Modi's Florida visit; Goyal says the first tranche of the India-US bilateral trade pact will soon be finalised; The Economic Times discusses India's BTA dealings with a tariff-using US.
@@ -107,7 +143,7 @@ categories: ["TRENDING"]
 
 ---
 
-### 🔥 12｜G20 Summit 2026 preparations in Doral, Florida
+### 🔥 16｜G20 Summit 2026 preparations in Doral, Florida
 - **核验时间**：`2026-12-08 08:01:51`
 - **为什么热**：The global summit is about to take place in Doral, with visible disruptions already drawing local and international attention.
 - **已核实事实**：Drivers face temporary road closures in Doral on Monday and Tuesday for G20 construction prep; local reports cover traffic, business and school impacts, with closures already in place a week before the summit begins.
