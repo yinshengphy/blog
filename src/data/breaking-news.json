@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "54f36862959cf6e3",
+    "title": "伊朗警告将强力反击并寻求“真正和平” 利雅得上空导弹被击落",
+    "summary": "半岛电视台报道，伊朗最高外交官呼吁达成确保“真正和平”的协议，并警告将强力反击；沙特首都利雅得上空同日有导弹被击落或拦截。在也门冲突升级、霍尔木兹海峡油轮爆炸背景下，利雅得若遭袭，意味着冲突向海湾核心地带扩散，需密切关注伤亡与各方回应。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-08T00:10:45.264192+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss"
+  },
+  {
     "fingerprint": "ece2cbd471b6c860",
     "title": "胡塞武装称沙特空袭也门多地致6人死亡",
     "summary": "也门胡塞武装发布声明称，沙特方面对也门多个地区实施空袭，已造成至少6人死亡。目前沙特官方尚未作出回应。此次袭击可能加剧也门及红海周边安全形势紧张，引发外界对地区冲突扩大的担忧。",
@@ -178,14 +187,5 @@
     "discoveredAt": "2026-12-05T00:20:33.109607+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
-  },
-  {
-    "fingerprint": "8fb533ed4339b548",
-    "title": "美军F-16战机在霍尔木兹海峡附近坠毁 飞行员状况不明",
-    "summary": "一架美军F-16战机在霍尔木兹海峡附近坠毁，当前具体原因、飞行员状况及是否涉及敌对火力均未获官方确认。该海域是全球能源运输咽喉，美军与伊朗及地区武装紧张持续，事件可能推升市场避险情绪并影响航运安全预期。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-04T23:50:52.357373+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LWGNTVUNta2tnbjE2ZUs2X2ctT2o0M1VzTUNXM09GbEZ2THA2cGZ0c20tYldBa2lmZlpmRWZwSnBPWXVTNzlnNVB6YjlxczRiVVZJRF8yVTZUZjN3akstSg?oc=5"
   }
 ]
