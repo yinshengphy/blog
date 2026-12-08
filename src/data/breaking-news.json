@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "7f7f7ab438309e24",
+    "title": "巴基斯坦铜金矿遭武装袭击致9死，涉外争议升级",
+    "summary": "巴基斯坦一处铜金矿发生武装袭击，已造成9人死亡，其中3人为外籍人员。巴方称事件与印度情报机构有关，印方回应称指控毫无根据。目前尚缺乏独立多源信息确认袭击组织、矿区具体位置及外籍死者身份。事件涉及外籍人员和重要矿产项目，具有较高安全与外交敏感性，但暂未显示已演变为巴印直接军事冲突。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-08T03:19:46.773956+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9McWJWNU54R0hFY3ppT1ZiVG5vc2VSbGwta01tR3VWcWJ5UlpjcktaT0lQRnNhblAtWERDaGpudUoyWFhUam03dzh5Umx3UkZoSV9uY0FFRVYzSG8?oc=5"
+  },
+  {
     "fingerprint": "54f36862959cf6e3",
     "title": "伊朗警告将强力反击并寻求“真正和平” 利雅得上空导弹被击落",
     "summary": "半岛电视台报道，伊朗最高外交官呼吁达成确保“真正和平”的协议，并警告将强力反击；沙特首都利雅得上空同日有导弹被击落或拦截。在也门冲突升级、霍尔木兹海峡油轮爆炸背景下，利雅得若遭袭，意味着冲突向海湾核心地带扩散，需密切关注伤亡与各方回应。",
@@ -169,23 +178,5 @@
     "discoveredAt": "2026-12-05T05:41:43.260315+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
-  },
-  {
-    "fingerprint": "d9d8a8175327f626",
-    "title": "美国得克萨斯州发生枪击事件 致8人受伤嫌疑人死亡",
-    "summary": "据央广网报道，美国得克萨斯州发生一起枪击事件，造成至少8人受伤，嫌疑人死亡。当地警方和急救人员已赶赴现场处置，伤者被送医救治。目前嫌疑人身份、作案动机及案发具体地点等细节仍在调查中，官方尚未公布更多信息。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-05T02:44:48.412037+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uRmVpcktiQk1idG1Qc2VtNG44ekFDaXppZ3RhTWFDZl9yNFpkTTVRRHo1RWR1OXRKZVRBM3lpMlh2aHhzSmhRY1FUWHBhQzkyWmJuYmJHbHhtd05UYWZJQndLa0ZfeFNz?oc=5"
-  },
-  {
-    "fingerprint": "5800ed230e8752b1",
-    "title": "胡塞武装连续第三晚向利雅得发射弹道导弹 沙特联军拦截",
-    "summary": "据半岛电视台报道，沙特主导联军称拦截一枚胡塞武装向利雅得发射的弹道导弹。这是胡塞武装连续第三晚对利雅得发动袭击。暂无人员伤亡或损失报告。事件发生在地区局势升温背景下，可能加剧红海及海湾方向安全风险。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-05T00:20:33.109607+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
   }
 ]
