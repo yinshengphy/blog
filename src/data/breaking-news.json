@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "6dd4012324700be3",
+    "title": "朝鲜向海上发射疑似弹道导弹",
+    "summary": "半岛局势紧张之际，半岛东部海域传出朝鲜发射疑似弹道导弹的消息。由于目前仅有海外媒体率先报道，发射时间、导弹类型、飞行距离及落点均未获官方完整确认，暂未传出人员伤亡和财产损失。韩国、日本及美国或将加强导弹监视与军事戒备。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-09T08:04:55.038853+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss"
+  },
+  {
     "fingerprint": "c42d8b8761934a9a",
     "title": "沙特利雅得一栋大楼遭胡塞袭击致13人受伤",
     "summary": "沙特民防总局确认，沙特首都利雅得一栋大楼遭胡塞武装袭击，造成13人受伤。该事件是此前胡塞威胁袭击利雅得相关目标后的实质性升级，具体袭击时间、武器类型、建筑损毁程度及是否存在更多伤亡仍待进一步通报。",
@@ -205,32 +214,5 @@
     "discoveredAt": "2026-12-07T00:59:18.692323+00:00",
     "severity": "特大自然灾害",
     "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss"
-  },
-  {
-    "fingerprint": "8ee0f7892350970a",
-    "title": "厄尔尼诺加剧 厄瓜多尔强降雨引发洪水泥石流致1死3失踪",
-    "summary": "受厄尔尼诺影响，厄瓜多尔多地遭遇强降雨，引发洪水和山体滑坡。国家应急部门证实至少1人死亡、3人失踪，救援行动正在进行。目前仍需警惕降雨持续带来的次生灾害风险，具体受灾范围和基础设施损毁情况有待进一步通报。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-06T06:07:40.766817+00:00",
-    "severity": "特大自然灾害",
-    "link": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss"
-  },
-  {
-    "fingerprint": "a49f42c1c967c034",
-    "title": "伊朗称美军F-16战机坠毁系友军误击",
-    "summary": "财联社快讯引述伊朗方面说法称，美军一架F-16战机坠毁，初步原因指向友军误击。目前尚无美国军方或独立渠道证实，事发具体地点及机组人员伤亡情况不明。该消息若属实，将为当前中东紧张局势增添新的军事摩擦变量，需关注美军及地区国家后续通报。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-06T04:36:17.278933+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FZnJIdmdFaFI3ZFV6bHNDSHh0TmNnTWNuYUU5Zkk5VVo2R3pSb1lwZmpmS043azF4ZVUwTVdOUzRpRHFZUVRUVg?oc=5"
-  },
-  {
-    "fingerprint": "e202bd0eacf6df9b",
-    "title": "隧道火灾致26人遇难 遇难者均为鲁BC3986大客车乘客",
-    "summary": "一辆牌号为鲁BC3986的大客车在隧道内起火，事故已造成26人遇难，遇难者均为该车乘客。该事件属重大人员伤亡事故，具体事发隧道、起火原因、是否涉及其他车辆及善后情况仍待官方进一步通报。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-06T03:25:22.708637+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1R0t6TW1fcWpyY25hTFNmWHRHNl9vTVJWZm54Qm93UGhZMzNTZjRiU2pmRFp3Tl9OLVB4MVdkdWNCcFM4Q1EwZFFrbThEZWhxMXFMQWVMNEg5dDZBYTZSV3N6V3FGV0VhbDFwV2ZsTFE?oc=5"
   }
 ]
