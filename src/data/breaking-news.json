@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "d4fefb47fe46a931",
+    "title": "胡塞称沙特过去24小时袭击致16死95伤",
+    "summary": "新华网援引也门胡塞武装消息称，沙特过去24小时在也门境内发动的袭击已造成16人死亡、95人受伤。相关伤亡数字目前主要来自胡塞方面，袭击地点、目标性质及人员身份尚待沙特官方和独立渠道核实。若数据属实，将标志着也门战事出现较大规模人员伤亡。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-10T02:55:13.984942+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TYWhVX284S3RsV0h1VU9RbnRTTVQwSG9RSXdCU3ZHaFkxa21kZ1BESlhZYUpHNTl0N3o4MDhHTEk5Y0dIU2otcHZ4Nm12T2N2dHdrX0wyem90LVNEY1B4UmdBeGFXdjNIdm84LUd6NW8tcTNXQmhiY1BHYWhOcFU?oc=5"
+  },
+  {
     "fingerprint": "e147ca1f06cec033",
     "title": "哥伦比亚总统称遭遇未遂袭击 事件致一死一重伤",
     "summary": "哥伦比亚总统公开表示遭遇未遂袭击，相关事件已造成1人死亡、1人重伤。由于总统本人及现场情况、袭击地点、作案者身份和动机等细节尚未完全披露，目前仍需等待哥伦比亚政府及警方进一步通报。事件涉及国家最高领导人安全，具有较高政治与安全影响。",
@@ -214,32 +223,5 @@
     "discoveredAt": "2026-12-07T07:55:37.907414+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53TzF3Zy10MWQ0UXpvNE5nN3VxWjBpcXNRTFgxelliZmdmZDUyMngtRVNmaXNKb2JyR09QZWpXT2JETlR5VXN3X0FPVnRpdXdCVHhWMUdYMmQxWkx6cmRSdGpKSHhycW5qMjVDTzJnTVdlaTlNQmRrRQ?oc=5"
-  },
-  {
-    "fingerprint": "00437e1dc19fe3f1",
-    "title": "以军空袭加沙 哈马斯加沙地带军事负责人被袭",
-    "summary": "据紫荆网消息，以色列军队对哈马斯加沙地带军事负责人发动袭击。此次行动针对哈马斯在加沙的高级军事指挥官，可能造成其指挥体系严重受损。袭击发生后，加沙地带紧张局势面临升级风险，具体人员伤亡及哈马斯高层伤亡情况尚待官方进一步通报。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-07T01:20:21.861517+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZU5ndWN3Z0x1Q1JmUW56X2U4SHdoLTM4Q1RQaDRodmxuaHo2MHYwdXRMSWZ1TW10Y3ZET19GVXBoSUZhbENneWdIYlVmUE9SSVlRM21jdVlFcGViSlVZRzNBS0lFMGhZTjFpZFBpdlVOdVVPcThBUHdpUjBPYWpGeV83bEVzNmd1MTBMRXpYdWtVRkFa?oc=5"
-  },
-  {
-    "fingerprint": "30965532b9997fdc",
-    "title": "美军南方司令部称在加勒比海袭击一艘毒品走私船",
-    "summary": "美国南方司令部发布消息称，美军在加勒比海对一艘涉嫌毒品走私的船只实施袭击。目前官方未披露具体海域、时间、伤亡及缴获情况。该事件涉及美军在加勒比海的军事执法行动，具有区域安全敏感性。央视网已转发，后续需关注人员伤亡和冲突是否升级。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-07T01:00:30.223405+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkRF9PQ3FiVUVvMDVvd1Z6WUpWTTlDaXBkMm9QVGhqVm5kTF8zWGlNTTNYclY2NU50ZDBqRGZMSTVuNDhKOEJyQ3pZeTF4ZS1EUW1oZkdnVjlBdFR2NlZqM1RzTFYyY0g1V1duTDdSbHNhZ0I1ZVFCSQ?oc=5"
-  },
-  {
-    "fingerprint": "11492c404067df49",
-    "title": "厄瓜多尔山体滑坡掩埋民宅致5名儿童遇难 沿海洪水再致至少3死",
-    "summary": "受厄尔尼诺相关强降雨影响，厄瓜多尔发生山体滑坡，一处民宅被掩埋，5名儿童不幸遇难；沿海地区洪水也已致至少3人死亡。目前救援和灾情评估仍在进行，恶劣天气可能持续，需防范进一步滑坡和洪水风险。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-07T00:59:18.692323+00:00",
-    "severity": "特大自然灾害",
-    "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss"
   }
 ]
