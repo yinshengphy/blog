@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "70901ed330f9b5e6",
+    "title": "胡塞称沙特空袭也门一处加油站致1死9伤",
+    "summary": "也门胡塞武装表示，沙特对也门境内目标实施空袭，命中一处加油站，已造成1人死亡、9人受伤。该说法目前主要来自胡塞方面，伤亡及袭击地点尚待沙特或其他独立信源确认。事件显示也门冲突相关空袭仍在持续，可能加剧地区紧张局势。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-11T09:44:14.944572+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRFJ5U2NmeWNkLVRZa1NETVFVLXdxaDJhMExJMXFkd1c1MWQwX2l2R1gyRURsbXhyRzlfaVhlOTZKWkhTQjg2bkMzdXpWX3F4MU9HaXlCRFFBWUtBMDBkWlUzSXYtUlZ0YVl1OUMyQ2hjOUc4czZhb3BqdnlOdWZBWU50SmVHaUUtdWw2VXlINHIxaGdaeThIaUdn?oc=5"
+  },
+  {
     "fingerprint": "554e7987c13b64d3",
     "title": "哥伦比亚空袭反政府武装营地致20人死亡",
     "summary": "哥伦比亚政府宣布对一处FARC dissidents营地发动“毁灭性”空袭，击毙20名武装人员。相关人员据称与该国最大贩毒集团合作。袭击发生在一名政界人士声称其直升机遭无人机袭击未遂后一天，显示当地安全局势出现升级迹象，但袭击地点、死者身份及总统相关表述仍待官方和多源核实。",
@@ -151,14 +160,5 @@
     "discoveredAt": "2026-12-08T11:22:33.931271+00:00",
     "severity": "严重人员伤亡事故",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlR1R2MWVzTmQxTkVNTV91MXB6d2JocmtBS1lXNE1Ma3N3cFBXZUV5Vk5KbmFIdk5EM2lHcEJ6NkdxYWs3WGwxOVdaUFc?oc=5"
-  },
-  {
-    "fingerprint": "5f8d08fa53355ebd",
-    "title": "印尼巴布亚骚乱后逾3600人撤离 逾60人死亡",
-    "summary": "半岛电视台报道，印度尼西亚巴布亚省一座遭骚乱冲击的城市正在组织大规模撤离，已有逾3600人离开。此前学生抗议活动于上周演变为暴力冲突，造成60多人死亡。由于具体城市、死伤构成及冲突责任仍缺乏印尼官方完整通报，相关信息有待进一步核实。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-08T07:57:02.121949+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss"
   }
 ]
