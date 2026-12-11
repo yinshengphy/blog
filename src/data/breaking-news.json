@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "53df12fdbdc88935",
+    "title": "乌克兰首都基辅遭导弹袭击 已致3人受伤",
+    "summary": "乌克兰首都基辅发布防空警报，乌方称该市遭到导弹袭击，已造成至少3人受伤。现有信息尚未说明袭击规模、导弹来源及基础设施损毁情况，伤亡数字也可能进一步变化。该事件与此前基辅汽车爆炸事件暂无明确关联，仍需等待乌方官方及多家媒体交叉确认。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-11T14:06:54.521719+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50VFB0V2tCbmFlRzN4YnQ5R2tIeHJKYnVhY0g4Y3VhY0lvZ200b1VJTVVJbE9zUDFXWFRjTmxod1piSXJ1eGVKNjN5ZlRza05BZmFldFktYzVUQ2pSN0tFYlhDd25Udw?oc=5"
+  },
+  {
     "fingerprint": "554414a6de835e94",
     "title": "乌克兰基辅发生汽车爆炸 已致4人死亡",
     "summary": "据京报网援引相关信息报道，乌克兰基辅发生汽车爆炸，已造成4人死亡。现有信息未说明爆炸具体地点、发生时间、死者身份及事件原因，尚不能确认是否属于恐袭、定点袭击或事故。乌克兰有关部门可能展开现场封锁、爆炸物排查和刑事调查，后续需等待官方通报及多源媒体核实。",
@@ -151,14 +160,5 @@
     "discoveredAt": "2026-12-08T14:57:39.179317+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aM1ROYTZUbnppZW5wc19FaFlGM3RZU3d1OHBWV2hzbUdMOG02dDBObkt5WVAxQVlKem5aMktTVGJkZktvMVFBa2tZSkFsLTUtRkhQQVN5VGItUEt4ZnZ2aU90NmZ0R1Vfemc?oc=5"
-  },
-  {
-    "fingerprint": "cc85cca84c2976ad",
-    "title": "伊朗称阿曼海塞卜港北部一艘油轮爆炸起火",
-    "summary": "伊朗称，一艘油轮在阿曼海塞卜港以北海域爆炸起火。由于事发位置靠近霍尔木兹海峡，事件具有较高航运与地区安全敏感性，但目前尚无独立多源信息证实爆炸原因、是否涉及袭击以及人员伤亡情况，仍待阿曼及船旗国官方通报。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-08T12:38:38.725945+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xSHJYUEI3WWRMMFpwNE1wQmFialJWaTFvdWpTVTFJYTZwbm9ycmp0eXlmYnBsWGhuWjk2ZHNORElScU5fZ0tPRVl1VWJsV25CWmVqektOd3JvUnByUnc?oc=5"
   }
 ]
