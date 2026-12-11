@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "e9b404d9facc5105",
+    "title": "日本一架小型飞机失联 机上3人下落不明",
+    "summary": "日本媒体报道称，一架载有3人的小型飞机在飞行过程中失去联系。现阶段尚不清楚飞机的具体型号、航线、失联时间及最后位置，日本有关部门是否已启动大规模搜救亦待进一步确认。由于暂无人员伤亡和坠机地点等权威信息，该事件暂不构成高等级重大事故，但需持续关注搜救进展。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-11T03:33:04.048059+00:00",
+    "severity": "航空安全事故",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaa1dYNFhubVVMeENUcXJDeklwZXlSSzc1Q045Tm9UeUtEN1BSTWJpdnViT0ZQSnJfQkN5MnFjVFBsdTZSWHFSZmZ3ZUwxeWI4eHZiWndTZFpydXJhbE5jekpiTlNJR1FI?oc=5"
+  },
+  {
     "fingerprint": "d0202cdda09e0ed6",
     "title": "也门胡塞称袭击沙特军营致多人死伤",
     "summary": "也门胡塞武装宣称袭击沙特一处军营并造成多人死伤，但袭击地点、时间、武器类型和伤亡数字均未公布，沙特方面也尚未作出权威回应。该消息与近期沙特对也门境内军事行动的报道存在关联，可能构成新一轮相互报复，但暂不能排除重复报道或信息夸大的可能，需等待官方及多源核实。",
@@ -142,68 +151,5 @@
     "discoveredAt": "2026-12-08T07:57:02.121949+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss"
-  },
-  {
-    "fingerprint": "7f7f7ab438309e24",
-    "title": "巴基斯坦铜金矿遭武装袭击致9死，涉外争议升级",
-    "summary": "巴基斯坦一处铜金矿发生武装袭击，已造成9人死亡，其中3人为外籍人员。巴方称事件与印度情报机构有关，印方回应称指控毫无根据。目前尚缺乏独立多源信息确认袭击组织、矿区具体位置及外籍死者身份。事件涉及外籍人员和重要矿产项目，具有较高安全与外交敏感性，但暂未显示已演变为巴印直接军事冲突。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-08T03:19:46.773956+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9McWJWNU54R0hFY3ppT1ZiVG5vc2VSbGwta01tR3VWcWJ5UlpjcktaT0lQRnNhblAtWERDaGpudUoyWFhUam03dzh5Umx3UkZoSV9uY0FFRVYzSG8?oc=5"
-  },
-  {
-    "fingerprint": "54f36862959cf6e3",
-    "title": "伊朗警告将强力反击并寻求“真正和平” 利雅得上空导弹被击落",
-    "summary": "半岛电视台报道，伊朗最高外交官呼吁达成确保“真正和平”的协议，并警告将强力反击；沙特首都利雅得上空同日有导弹被击落或拦截。在也门冲突升级、霍尔木兹海峡油轮爆炸背景下，利雅得若遭袭，意味着冲突向海湾核心地带扩散，需密切关注伤亡与各方回应。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-08T00:10:45.264192+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss"
-  },
-  {
-    "fingerprint": "ece2cbd471b6c860",
-    "title": "胡塞武装称沙特空袭也门多地致6人死亡",
-    "summary": "也门胡塞武装发布声明称，沙特方面对也门多个地区实施空袭，已造成至少6人死亡。目前沙特官方尚未作出回应。此次袭击可能加剧也门及红海周边安全形势紧张，引发外界对地区冲突扩大的担忧。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-07T22:14:38.317377+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GVE40VEtnb2ZMcFRtWEVCTzdLNzdzT3JaM3Z6Wm80NkRCYk9va0E2b2Vra2tqY0VDQzFLNmFyYTQ5SGlocnl1RHlhZkwwNmFoNUJxTWJIX3VQTF9JcVlpZ0FCT3hhc01ZZFVXV196SzJGMWFIOXNibDlsRTZ1RGc?oc=5"
-  },
-  {
-    "fingerprint": "aad71573023e2aca",
-    "title": "伊朗革命卫队称3艘油轮在霍尔木兹海峡触雷爆炸起火",
-    "summary": "伊朗伊斯兰革命卫队通报，三艘油轮在霍尔木兹海峡水域触雷后爆炸起火。该海峡承担全球约两成石油海运，事件或显著推升能源供应与航运安全风险。目前人员伤亡、漏油情况及事发原因尚未披露，是否有人为布雷仍待核实。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-07T22:14:22.832229+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS3hDbGVwU3hwN1NBem16XzhZUjRXSnZ3MEE1WHk3eG5vZUVjRUFkeURwSWhFbHZ2SW9HeHJWbXpGQ1lYSnM1RnBMV1Q4UmVYTHJWRTY0M0JKQ3M5NjRhRnVKOHVsMThOZHRRQUZUdFViSF9Ua1hGdUlKRWQzNmlwc1pIMlFaZUltcnRFdVVLOU0xempsUlg1V01B?oc=5"
-  },
-  {
-    "fingerprint": "8b4dfc1a8b48b0d0",
-    "title": "索马里西南部激烈冲突进入第二天 据报数十人死亡",
-    "summary": "据Al Jazeera English报道，索马里西南部发生激烈武装冲突，冲突进入第二天，至少20人死亡，但各方报告的伤亡数字差异较大。目前暂无官方权威通报确认最终伤亡规模。该事件属于持续武装冲突升级，可能进一步冲击当地安全与人道局势。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-07T19:36:39.438439+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia?traffic_source=rss"
-  },
-  {
-    "fingerprint": "0a31ea443982cee7",
-    "title": "美军证实一架F-16战机遭己方军机误击坠毁",
-    "summary": "美军方证实，一架F-16战机在任务期间被美军己方飞机误击坠毁。事发具体海域及飞行员伤亡情况尚未完全披露。该事件属于严重友军误击事故，暴露敌我识别或交战规则潜在漏洞。美军在中东及红海高频率部署背景下，此类事故恐引发安全审查并影响后续行动。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-07T16:14:01.933124+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNDFUeVQ5S1lqLWlYc2V2SE90XzVQdmdjc3NoOFdTci1EX2V1eTMxTnJkT0NPUXN4VkwwU1FwckdLdGNWRXVLMFJuUXU2WXJXY2w2RFZ4M25WUldianBKNVlaSzFGV042YkszeTJWNWNXd29CbGtKMUJ4eG5rWWNyanFLYlYwN0x2SFdIWEFyREVwT2pPTlIyb2dsWDM1eERH?oc=5"
-  },
-  {
-    "fingerprint": "5272af73af914f9c",
-    "title": "美国亚特兰大枪击案检方称无种族偏见证据 逾万民众游行抗议",
-    "summary": "美国佐治亚州亚特兰大及阿克沃思三家按摩院发生枪击，造成8人死亡、1人受伤，死者中多为亚裔女性。检方称尚无证据表明袭击出于种族偏见，引发亚裔社区强烈不满，逾万民众游行抗议仇恨犯罪；特朗普回应事件，但否认美国存在广泛反亚裔种族主义。案件加剧全美对亚裔安全和仇恨犯罪问题的关注。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-07T15:31:47.424249+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04QVZRVkRwcTVvbzZHS0dscENVYm9yTEtpaUhHWWpBQnd2MXpPN3pXRzJubFE3bWZ3REp6X29OZlQxQ21qR1N4QThXbTBvZnptWjVsY09OMExKRGxJZkZjREQ0bzVUb0FpdHhjME03bk4?oc=5"
   }
 ]
