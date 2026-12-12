@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "7ea1a056f77fc0ff",
+    "title": "胡塞称沙特主导联军空袭萨达监狱致55人死亡",
+    "summary": "胡塞武装称，沙特主导的联军对也门北部萨达省萨达市一处监狱发动空袭，已造成55人死亡。该数字较此前公布的28人死亡、23人受伤明显上升，但目前主要依据胡塞方面说法，联军及也门其他官方渠道尚未确认，伤亡规模仍待多源核实。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-12T23:24:29.587020+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RaG9JSUZtcWZEVTkyTUVxbS11M2dDdlBOOUdLWklZNHpxS1pvYzNfMjZzbzRmQkdVM2JlVk9MYTEzZm1FNm1CMQ?oc=5"
+  },
+  {
     "fingerprint": "76b36df9f34419ec",
     "title": "基辅汽车爆炸据报致三名乌克兰高级军官身亡",
     "summary": "Google News转引搜狐报道称，乌克兰首都基辅发生汽车爆炸，三名乌克兰高级军官身亡。现有信息未说明爆炸具体地点、时间、装置性质及是否属于袭击，也未见乌方权威部门确认。事件若获证实，将具有较高国家安全和战争冲突影响，需关注乌方通报及多源媒体核实。",
@@ -205,23 +214,5 @@
     "discoveredAt": "2026-12-10T02:55:13.984942+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TYWhVX284S3RsV0h1VU9RbnRTTVQwSG9RSXdCU3ZHaFkxa21kZ1BESlhZYUpHNTl0N3o4MDhHTEk5Y0dIU2otcHZ4Nm12T2N2dHdrX0wyem90LVNEY1B4UmdBeGFXdjNIdm84LUd6NW8tcTNXQmhiY1BHYWhOcFU?oc=5"
-  },
-  {
-    "fingerprint": "e147ca1f06cec033",
-    "title": "哥伦比亚总统称遭遇未遂袭击 事件致一死一重伤",
-    "summary": "哥伦比亚总统公开表示遭遇未遂袭击，相关事件已造成1人死亡、1人重伤。由于总统本人及现场情况、袭击地点、作案者身份和动机等细节尚未完全披露，目前仍需等待哥伦比亚政府及警方进一步通报。事件涉及国家最高领导人安全，具有较高政治与安全影响。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-09T22:52:31.615180+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ibXJzWUtlR2NMczl6eGxRWVU5am51VGtrZzAwYTJSVld1T3NyNVNFYk8wU2RCRE53RVh4Q0xENjBObXJiclR2eklRUEZ1SlNtcjg1WjRSM1ZKc0xPczBOOVZselVON3VJSTl3eFlNUU54RDYzX3hVQw?oc=5"
-  },
-  {
-    "fingerprint": "74fc18a7ec0e919e",
-    "title": "海地太子港郊区激战升级数百居民逃离",
-    "summary": "海地太子港郊区卡尔富尔战事升级，当地及外国力量对帮派据点展开更猛烈行动，并伴随密集枪击和无人机袭击。权利组织警告平民被困交火区域，数百人被迫撤离。目前尚无权威伤亡数据，局势仍在发展。",
-    "source": "The Guardian World",
-    "discoveredAt": "2026-12-09T22:39:58.666702+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour"
   }
 ]
