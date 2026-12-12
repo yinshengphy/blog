@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "6e75f347b4b96d7e",
+    "title": "政府机构遭网络攻击马里兰州宣布进入紧急状态",
+    "summary": "据媒体报道，美国马里兰州政府机构遭遇网络攻击，州政府因此宣布进入紧急状态。现阶段尚不清楚攻击是否导致关键系统瘫痪、公共服务中断或敏感数据泄露，也未确认攻击者身份及是否与境外势力有关。事件影响范围和持续时间仍待马里兰州政府及美国联邦机构通报。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-12T01:14:06.951596+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43SW9femNNdGc3N1pNbjBRcXhheG1vanBndGVyRWRMcWwxY0lwX2JORFpUMTdNU2xXVGlDR0hYX1h5aVFCeDFfT1ZYUEh6SUxseWVaNEVnckUzNkt2bjR0QQ?oc=5"
+  },
+  {
     "fingerprint": "8a35e2a3ba9fae93",
     "title": "利雅得附近拦截胡塞弹道导弹 也门战事升级",
     "summary": "半岛电视台报道，胡塞武装向沙特利雅得附近发射弹道导弹，导弹在接近目标区域时被击落。与此同时，也门多地战斗升级，政府军与胡塞武装围绕塔伊兹的攻防加剧。暂未获悉袭击造成的人员伤亡或重大设施损毁，沙特及相关方面后续官方通报仍待确认。",
@@ -160,14 +169,5 @@
     "discoveredAt": "2026-12-09T02:10:45.278724+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQekFfOVZZbzhTWF9UYV94Q2xoNHEtM1pvQm1xVUtkb01jU2xJZDZuaGdoSGY3dEI1Mks4dkdHVFRaSVdndzdtWUVFdjgwMzhlS3RyVEQzblJqc2hHQk9wZ28xazJJVGU2MDY5eTBsRU90ZmM4OFNOeDZkNi0tV2dCeFJiUTNrQW53dkhzTnR4TGJLVFZuLUpOc0t3?oc=5"
-  },
-  {
-    "fingerprint": "a5dae562e4e7e838",
-    "title": "伊朗称霍尔木兹海峡以东两艘油轮发生爆炸",
-    "summary": "伊朗通报称，两艘油轮在霍尔木兹海峡以东海域发生爆炸。现有信息尚未说明爆炸原因、船籍、是否遭袭及人员伤亡情况。由于事发区域邻近全球重要能源运输通道，事件可能引发航运警戒升级、保险成本上升及国际油价波动，仍需等待船方、沿岸国家和多家媒体进一步核实。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-09T01:07:36.977025+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Bb0NXWEVHOG1JSmxFdy1BUDJlNTBNeVM5YmI2eU5IdVRNQ2hGcjlXTzhZTGJ4cHhOSzdORXUyNDJvNjAzWTVlWnRlU0Y4NVU?oc=5"
   }
 ]
