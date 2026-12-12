@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "da8e95e32d3828d2",
+    "title": "塞尔维亚巴里奇军工厂爆炸事故已致7人死亡",
+    "summary": "塞尔维亚贝尔格莱德西南郊区巴里奇一军工厂发生剧烈爆炸。新华网援引最新消息称，事故死亡人数已升至7人；此前相关报道显示至少600人受伤，周边居民被疏散。事故原因及伤亡是否仍将扩大，尚待塞方进一步调查和通报。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-12T14:35:16.584542+00:00",
+    "severity": "严重人员伤亡事故",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzYzZDZWZHWnN6OC1RbUdiV3JUV1Jzem9hWDMwUS0zMFRwQ0VRR0x6c1pFdmF1a19paEs2QVZxbHVqMnl5NlZnTlR4R2E2VU1IUlFpNzVJWFZ0SnBqVmQ2ejl3U0JMRmIwZGRXQTVxOTNaODVkM19hdEE0MjV1SUk?oc=5"
+  },
+  {
     "fingerprint": "783e9fb7f366bfe9",
     "title": "也门胡塞称沙特空袭萨达监狱致死升至55人",
     "summary": "也门胡塞武装称，沙特对萨达省一处监狱发动空袭，死亡人数已由此前报告的28人升至55人，另有多人受伤。相关伤亡数据目前主要来自胡塞方面，沙特方面尚未公布独立核实信息。事件显示也门战事及沙特与胡塞武装冲突进一步升级，存在引发报复性袭击和地区安全风险上升的可能。",
@@ -187,14 +196,5 @@
     "discoveredAt": "2026-12-09T22:39:58.666702+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour"
-  },
-  {
-    "fingerprint": "3cdbdd7d76df53ea",
-    "title": "日本广岛牙科医院发生枪击案院长与枪手或均死亡",
-    "summary": "日本广岛一所牙科医院发生枪击案。共同社报道，嫌疑人可能是该院患者，其持枪射杀医院院长后自尽，事件或造成两人死亡。警方正在调查枪支来源、作案动机及是否存在其他伤亡，官方完整通报尚未公布。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-09T14:32:56.516895+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDcEJjOHA0NVdNOVVZNVRBRlhsZDl5cExXcVNTZ1FaYmZ4RzNiaUE1MWl4b0hIRVl0bEFoOFlsYVdiNC1Wb1JVUWNXYjNuNzgwQmR4Yi1mSQ?oc=5"
   }
 ]
