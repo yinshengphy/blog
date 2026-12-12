@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "757c8eb92c6a47a4",
+    "title": "美国威斯康星州清真寺外枪击致两死一伤",
+    "summary": "美国威斯康星州密尔沃基市一处清真寺外发生枪击，已知造成两人死亡、一人受伤。警方正在处置并调查案件，当前尚无关于嫌疑人身份、作案动机及是否存在更大公共安全威胁的权威信息。该事件与此前当地伊斯兰中心枪击警情或为同一案件的伤亡确认进展，仍需官方进一步核实。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-12T02:19:20.355409+00:00",
+    "severity": "重大公共安全事件",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82el96VklMUzhWbkVJVHc1eEJfRFh2UFg2NXYyekhkc2pzNWl0WjA3TklPR2Y4ektpV2hLYmt6Ukt6bXI1NXFIZTRNUlREUE8tekJ4aVBkSnZnUXRPQ0hsZ1ZoU0IzNTVz?oc=5"
+  },
+  {
     "fingerprint": "766e03aae711b0fe",
     "title": "胡塞称沙特空袭也门萨达监狱致28死23伤",
     "summary": "也门胡塞武装发布消息称，沙特主导联军空袭萨达省一座监狱，造成28人死亡、23人受伤。由于目前主要信息来自冲突一方，伤亡数字、袭击时间及目标性质尚待沙特方面和独立媒体核实。事件发生在红海及也门战事持续升级背景下，可能进一步加剧沙特与胡塞武装的军事对抗。",
@@ -169,14 +178,5 @@
     "discoveredAt": "2026-12-09T08:04:55.038853+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss"
-  },
-  {
-    "fingerprint": "c42d8b8761934a9a",
-    "title": "沙特利雅得一栋大楼遭胡塞袭击致13人受伤",
-    "summary": "沙特民防总局确认，沙特首都利雅得一栋大楼遭胡塞武装袭击，造成13人受伤。该事件是此前胡塞威胁袭击利雅得相关目标后的实质性升级，具体袭击时间、武器类型、建筑损毁程度及是否存在更多伤亡仍待进一步通报。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-09T02:10:45.278724+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQekFfOVZZbzhTWF9UYV94Q2xoNHEtM1pvQm1xVUtkb01jU2xJZDZuaGdoSGY3dEI1Mks4dkdHVFRaSVdndzdtWUVFdjgwMzhlS3RyVEQzblJqc2hHQk9wZ28xazJJVGU2MDY5eTBsRU90ZmM4OFNOeDZkNi0tV2dCeFJiUTNrQW53dkhzTnR4TGJLVFZuLUpOc0t3?oc=5"
   }
 ]
