@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "dd85bdeab3f8407a",
+    "title": "以色列军队空袭加沙地带多地致3死多人受伤",
+    "summary": "中国新闻网援引相关消息称，以色列军队对加沙地带多地发动空袭，造成至少3人死亡、多人受伤。目前尚不清楚袭击的具体时间、目标及伤亡人员身份，相关数字仍可能变化。事件发生在加沙持续冲突背景下，或进一步推高地区安全风险，后续需关注以方、巴方及国际机构的权威通报。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-13T22:33:15.461706+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pMVBGZjhIeGF6WWdDVmJEQVlaclNWVnZGNUJZaVY4M1VIV09JSWhncC15aDhJdTg2Qm9VNjNUWFB5azNLdzFEN3piZFNpTzhoNW82SlM1U0czUUhjTTFQMXdqMS0tc2lS?oc=5"
+  },
+  {
     "fingerprint": "239a16ebdd2a369d",
     "title": "塞尔维亚军工厂爆炸致11死1772伤",
     "summary": "塞尔维亚贝尔格莱德西南郊区巴里奇一座军工厂发生爆炸，最新消息称事故已造成11人死亡、1772人受伤，伤亡数字较此前报道显著增加。事故原因、是否涉及生产环节故障及后续安全处置仍待塞方官方进一步确认，俄方已对此发表评论。",
@@ -232,14 +241,5 @@
     "discoveredAt": "2026-12-11T03:33:04.048059+00:00",
     "severity": "航空安全事故",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaa1dYNFhubVVMeENUcXJDeklwZXlSSzc1Q045Tm9UeUtEN1BSTWJpdnViT0ZQSnJfQkN5MnFjVFBsdTZSWHFSZmZ3ZUwxeWI4eHZiWndTZFpydXJhbE5jekpiTlNJR1FI?oc=5"
-  },
-  {
-    "fingerprint": "d0202cdda09e0ed6",
-    "title": "也门胡塞称袭击沙特军营致多人死伤",
-    "summary": "也门胡塞武装宣称袭击沙特一处军营并造成多人死伤，但袭击地点、时间、武器类型和伤亡数字均未公布，沙特方面也尚未作出权威回应。该消息与近期沙特对也门境内军事行动的报道存在关联，可能构成新一轮相互报复，但暂不能排除重复报道或信息夸大的可能，需等待官方及多源核实。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-10T14:56:55.571008+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrTk1DVWZEZEJ3SlhSTHBqVWJWQjhjTGtEeHNUalREY0U4QzQwemxoSnloR2dRZF9QcXp1dkpuR0FaUXB6M3h1RlBTLWRJN1I5b0dRMXdNZUN5V3FMLVUzdEdzMmJuUQ?oc=5"
   }
 ]
