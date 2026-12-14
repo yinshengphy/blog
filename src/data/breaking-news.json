@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "1d8727844c9ea9c8",
+    "title": "塞尔维亚军工厂爆炸已致14死 卫星图显示现场瓦砾遍地",
+    "summary": "塞尔维亚一处军工厂发生严重爆炸，已致14人死亡。卫星图像显示，事故核心区域建筑坍塌、瓦砾遍地，周边设施受损明显。救援和事故调查正在进行，爆炸原因、是否涉及更多伤亡或失联人员有待官方进一步通报。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-14T05:25:00.824188+00:00",
+    "severity": "严重人员伤亡事故",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iRHpVaWh2VXlCczBVWVhjdkc2eEFVUE51Y3FzWEc4MWJkdUxqZW16NjZjM2lkbjd4NnF5dnZ2bTktRWRfQ1FtYTZ5SkhhbG1tRklPaEJwenpvOTJYaVE?oc=5"
+  },
+  {
     "fingerprint": "a6338124aba7e386",
     "title": "甘肃会宁5.8级地震致37人遇难88人伤41人被困",
     "summary": "央广网报道，甘肃省白银市会宁县发生5.8级地震，造成37人遇难、88人受伤，41人被困。较早前报道的16人死亡数据明显上升，表明灾情仍在核实和发展，现场救援、人员搜救及灾害排查工作正在紧张展开。",
@@ -277,14 +286,5 @@
     "discoveredAt": "2026-12-11T06:41:19.983254+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp"
-  },
-  {
-    "fingerprint": "e9b404d9facc5105",
-    "title": "日本一架小型飞机失联 机上3人下落不明",
-    "summary": "日本媒体报道称，一架载有3人的小型飞机在飞行过程中失去联系。现阶段尚不清楚飞机的具体型号、航线、失联时间及最后位置，日本有关部门是否已启动大规模搜救亦待进一步确认。由于暂无人员伤亡和坠机地点等权威信息，该事件暂不构成高等级重大事故，但需持续关注搜救进展。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-11T03:33:04.048059+00:00",
-    "severity": "航空安全事故",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaa1dYNFhubVVMeENUcXJDeklwZXlSSzc1Q045Tm9UeUtEN1BSTWJpdnViT0ZQSnJfQkN5MnFjVFBsdTZSWHFSZmZ3ZUwxeWI4eHZiWndTZFpydXJhbE5jekpiTlNJR1FI?oc=5"
   }
 ]
