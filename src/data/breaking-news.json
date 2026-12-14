@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "8dcb86fe8ecea381",
+    "title": "哥伦比亚武装袭击致至少13人死亡 总统证实",
+    "summary": "BBC报道，哥伦比亚总统证实该国发生武装袭击，造成至少13人死亡。事件具体地点、袭击者身份及是否有更多伤亡仍待核实。目前没有任何组织宣称负责。该事件是哥伦比亚近期一系列独立袭击中的最新一起，显示当地治安与武装暴力风险持续上升。",
+    "source": "BBC World News",
+    "discoveredAt": "2026-12-14T16:05:09.514863+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "fingerprint": "0729594d5bd62839",
     "title": "印度西孟加拉邦煤矿爆炸数十名矿工恐被困",
     "summary": "据英国广播公司报道，印度西孟加拉邦一座煤矿发生爆炸，至少40名工人疑似被困地下。救援人员已展开搜救行动，但井下环境和事故原因尚不清楚。目前暂无权威部门公布最终伤亡数字，后续不排除被困人员伤亡进一步确认。",
@@ -286,41 +295,5 @@
     "discoveredAt": "2026-12-11T20:42:38.374370+00:00",
     "severity": "重大公共安全事件",
     "link": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss"
-  },
-  {
-    "fingerprint": "a61c4bbe42d49daa",
-    "title": "胡塞称沙特空袭萨那附近致8死12伤",
-    "summary": "也门胡塞武装指称沙特对首都萨那附近目标实施空袭，造成8人死亡、12人受伤。当前伤亡数字及袭击目标主要来自胡塞方面，尚缺乏沙特官方或独立渠道确认。若信息属实，表明也门冲突相关空袭行动仍在持续，并可能带来地区紧张升级风险。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-11T14:13:36.642104+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU2xUR2ltYWFiNlFicklTd2pSMS01aGRrRlV2TE1ROE5FaVV5aDdCQmt0RmNfd2I5MWxLZmVyUjcxM3FKU2dpTHVBbmtHcjhGRzZXcndDMjUxdXhheThmVFI3X1VuYVRtRzhCYlRvSlZRNklhM3E2aGh5cHppWHNHNERlUVRqZmljVFcydC1pdlJZbjRfRlhBdUpn?oc=5"
-  },
-  {
-    "fingerprint": "53df12fdbdc88935",
-    "title": "乌克兰首都基辅遭导弹袭击 已致3人受伤",
-    "summary": "乌克兰首都基辅发布防空警报，乌方称该市遭到导弹袭击，已造成至少3人受伤。现有信息尚未说明袭击规模、导弹来源及基础设施损毁情况，伤亡数字也可能进一步变化。该事件与此前基辅汽车爆炸事件暂无明确关联，仍需等待乌方官方及多家媒体交叉确认。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-11T14:06:54.521719+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50VFB0V2tCbmFlRzN4YnQ5R2tIeHJKYnVhY0g4Y3VhY0lvZ200b1VJTVVJbE9zUDFXWFRjTmxod1piSXJ1eGVKNjN5ZlRza05BZmFldFktYzVUQ2pSN0tFYlhDd25Udw?oc=5"
-  },
-  {
-    "fingerprint": "554414a6de835e94",
-    "title": "乌克兰基辅发生汽车爆炸 已致4人死亡",
-    "summary": "据京报网援引相关信息报道，乌克兰基辅发生汽车爆炸，已造成4人死亡。现有信息未说明爆炸具体地点、发生时间、死者身份及事件原因，尚不能确认是否属于恐袭、定点袭击或事故。乌克兰有关部门可能展开现场封锁、爆炸物排查和刑事调查，后续需等待官方通报及多源媒体核实。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-11T11:35:47.125124+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObk1HX19wWjVSZ1MySzNxRjBBZ0lzSTI1WHl4N283c2R4aUVLaEk3eVNBUFFsZWc3WDYxNTVXMlpRdkRTSTJqZ1l3cWQ0RGpaQV9GQXR6ZWRLMExzcTAzNnVuSUluYUx4U292SW92bHV3NUhRSEVPUm9VNU5jSDBwbmJNaDRQaUY5c0lha3ppbDRtcGc?oc=5"
-  },
-  {
-    "fingerprint": "70901ed330f9b5e6",
-    "title": "胡塞称沙特空袭也门一处加油站致1死9伤",
-    "summary": "也门胡塞武装表示，沙特对也门境内目标实施空袭，命中一处加油站，已造成1人死亡、9人受伤。该说法目前主要来自胡塞方面，伤亡及袭击地点尚待沙特或其他独立信源确认。事件显示也门冲突相关空袭仍在持续，可能加剧地区紧张局势。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-11T09:44:14.944572+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRFJ5U2NmeWNkLVRZa1NETVFVLXdxaDJhMExJMXFkd1c1MWQwX2l2R1gyRURsbXhyRzlfaVhlOTZKWkhTQjg2bkMzdXpWX3F4MU9HaXlCRFFBWUtBMDBkWlUzSXYtUlZ0YVl1OUMyQ2hjOUc4czZhb3BqdnlOdWZBWU50SmVHaUUtdWw2VXlINHIxaGdaeThIaUdn?oc=5"
   }
 ]
