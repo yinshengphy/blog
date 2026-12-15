@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "c83d4ab43e1610ec",
+    "title": "哥伦比亚音乐会爆炸袭击致逾50人受伤",
+    "summary": "半岛电视台英语频道报道称，哥伦比亚一场音乐会发生爆炸，造成超过50人受伤。该事件被置于哥伦比亚武装团体与新政府战斗加剧的背景下，或属针对公共场所的袭击，但具体地点、伤亡构成、责任方及爆炸性质尚未得到官方通报。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-15T16:13:09.670948+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss"
+  },
+  {
     "fingerprint": "3a6bf39af2163de2",
     "title": "美以空袭伊朗遭导弹反击 海湾六艘油轮疑触雷起火",
     "summary": "据报道，美以与伊朗军事对抗进一步升级，美以发动空袭后，伊朗导弹反击美军基地；另有六艘油轮在一天内触雷起火的说法。事件若获证实，将显著加剧海湾地区安全风险，冲击航运保险和能源市场，但目前来源单一，袭击地点、伤亡及油轮事故关联性均待官方和多源信息核实。",
@@ -214,59 +223,5 @@
     "discoveredAt": "2026-12-12T18:24:53.334089+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZUxCWVNOd0VuY2tSRk5ZbUhmWk5mNHYzcE43dzBkcTZWRlZrZTNoX2g1M3VMYWpBbUtrT25rb3VTcDN6Tk53eTdlVjUtRzhfeFpIQ0V6Y1F3Z3A5eC16b25Scy1hQ3pQa0pGRThGN2dUWmxqZkN6UlNqU2ZxX3BFbkRfV3hXYUZz?oc=5"
-  },
-  {
-    "fingerprint": "35223119f5d1d891",
-    "title": "塞尔维亚爆炸幸存者回忆爆炸后伴随尖叫惊醒",
-    "summary": "BBC报道，塞尔维亚贝尔格莱德西南郊区巴里奇一座炸药工厂发生多次爆炸。幸存者称，爆炸震动住宅，自己在周围民众的尖叫声中惊醒。急救部门表示，事故已造成至少11人死亡、超过1600人受伤，相关救援、伤员转运和事故原因调查仍在进行。",
-    "source": "BBC World News",
-    "discoveredAt": "2026-12-12T15:59:31.311772+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "fingerprint": "da8e95e32d3828d2",
-    "title": "塞尔维亚巴里奇军工厂爆炸事故已致7人死亡",
-    "summary": "塞尔维亚贝尔格莱德西南郊区巴里奇一军工厂发生剧烈爆炸。新华网援引最新消息称，事故死亡人数已升至7人；此前相关报道显示至少600人受伤，周边居民被疏散。事故原因及伤亡是否仍将扩大，尚待塞方进一步调查和通报。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-12T14:35:16.584542+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzYzZDZWZHWnN6OC1RbUdiV3JUV1Jzem9hWDMwUS0zMFRwQ0VRR0x6c1pFdmF1a19paEs2QVZxbHVqMnl5NlZnTlR4R2E2VU1IUlFpNzVJWFZ0SnBqVmQ2ejl3U0JMRmIwZGRXQTVxOTNaODVkM19hdEE0MjV1SUk?oc=5"
-  },
-  {
-    "fingerprint": "783e9fb7f366bfe9",
-    "title": "也门胡塞称沙特空袭萨达监狱致死升至55人",
-    "summary": "也门胡塞武装称，沙特对萨达省一处监狱发动空袭，死亡人数已由此前报告的28人升至55人，另有多人受伤。相关伤亡数据目前主要来自胡塞方面，沙特方面尚未公布独立核实信息。事件显示也门战事及沙特与胡塞武装冲突进一步升级，存在引发报复性袭击和地区安全风险上升的可能。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-12T12:45:24.864469+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZUJBdWZ6eG5GRHJEZVNWMVJVYXVCWUJzb1lWVnZGYWQzeHMxWFZEbEdFU294RGpfZUNHWmduRHJUbXJsdjZibTdscUZoeVQyS2ZVQl9feG9hdGRmZmNsLUlkNTN5N2I5YzhWcEd5NVNjckRpTXZ2SFRFNXo2c1F3YWszTWJEWXZtSG5iQVFULWh5cG9WdXhKYmhB?oc=5"
-  },
-  {
-    "fingerprint": "e6450ff49d782af7",
-    "title": "塞尔维亚巴里奇军工企业爆炸至少600人受伤",
-    "summary": "塞尔维亚贝尔格莱德西南郊区巴里奇一军工企业发生爆炸，现场出现多次强烈爆炸并引发居民疏散。央广网援引相关消息称，事故至少造成600人受伤。爆炸原因、伤者具体情况及是否存在死亡人员仍待塞方官方进一步确认。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-12T08:24:36.595397+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OWDhHTDdMRFRmT0ZTS1VUTnliSzhoTmlPWmR2Q0xtS1lTR3NRdUdIWnNXS0I3MGo4ZkhjR1pjUXhSR0FRQkVzT3BkNGZ6aUxXcUdkS2dNWm13YnpUUjEybFRPQjM4RVVQM2dkcFdJaUVxLUNqMlZDM2lYaEk?oc=5"
-  },
-  {
-    "fingerprint": "f185f2a61bc60b1f",
-    "title": "塞尔维亚爆炸物工厂发生剧烈爆炸 周边居民被疏散",
-    "summary": "半岛电视台报道，塞尔维亚首都贝尔格莱德西南郊区巴里奇一座爆炸物工厂发生剧烈爆炸，现场连续传出巨大声响，政府随即组织周边居民疏散。目前暂无人员伤亡的即时报告，但鉴于涉事设施存放或生产爆炸物，仍存在次生爆炸和安全风险，事故原因及影响范围正在调查。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-12T06:58:11.406607+00:00",
-    "severity": "重大公共安全事件",
-    "link": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss"
-  },
-  {
-    "fingerprint": "757c8eb92c6a47a4",
-    "title": "美国威斯康星州清真寺外枪击致两死一伤",
-    "summary": "美国威斯康星州密尔沃基市一处清真寺外发生枪击，已知造成两人死亡、一人受伤。警方正在处置并调查案件，当前尚无关于嫌疑人身份、作案动机及是否存在更大公共安全威胁的权威信息。该事件与此前当地伊斯兰中心枪击警情或为同一案件的伤亡确认进展，仍需官方进一步核实。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-12T02:19:20.355409+00:00",
-    "severity": "重大公共安全事件",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82el96VklMUzhWbkVJVHc1eEJfRFh2UFg2NXYyekhkc2pzNWl0WjA3TklPR2Y4ektpV2hLYmt6Ukt6bXI1NXFIZTRNUlREUE8tekJ4aVBkSnZnUXRPQ0hsZ1ZoU0IzNTVz?oc=5"
   }
 ]
