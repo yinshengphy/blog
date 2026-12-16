@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "5f2bb9e384f5e6f1",
+    "title": "巴基斯坦俾路支省分离主义者袭击公路致10名平民死亡",
+    "summary": "半岛电视台英语频道报道称，巴基斯坦俾路支省分离主义者袭击一处公路，开枪造成至少10名平民死亡。事件发生距该省一处大型采矿项目遭袭不到两周，显示当地分离主义武装活动持续升级。袭击具体地点、责任组织及是否有其他伤亡，目前尚待巴方官方进一步确认。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-16T02:01:12.341409+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss"
+  },
+  {
     "fingerprint": "c83d4ab43e1610ec",
     "title": "哥伦比亚音乐会爆炸袭击致逾50人受伤",
     "summary": "半岛电视台英语频道报道称，哥伦比亚一场音乐会发生爆炸，造成超过50人受伤。该事件被置于哥伦比亚武装团体与新政府战斗加剧的背景下，或属针对公共场所的袭击，但具体地点、伤亡构成、责任方及爆炸性质尚未得到官方通报。",
@@ -187,41 +196,5 @@
     "discoveredAt": "2026-12-13T03:36:34.039409+00:00",
     "severity": "重大公共安全事件",
     "link": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss"
-  },
-  {
-    "fingerprint": "e407ffde3792eea8",
-    "title": "塞尔维亚巴里奇军工厂爆炸死亡人数升至11人",
-    "summary": "塞尔维亚贝尔格莱德西南郊区巴里奇一处军工厂此前发生连续爆炸，最新消息称死亡人数已增至11人，较早前公布的7人进一步上升。事故已造成严重人员伤亡，并导致周边居民疏散，伤者数量、爆炸原因及是否存在持续安全风险仍在调查。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-13T00:56:54.228785+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwWkVlelQ5MVNZVGI0WFhkNFZqZWNIWjZQLWxRSjBLdXFJbXZDTU9rc3lLVE9GUGdKMmd5V3dMVHZpbFRHVjBVQ3NzZHhJMTRZYUhnRVUwbDVwS3hFcW5Xd0kyNU51YzdF?oc=5"
-  },
-  {
-    "fingerprint": "7ea1a056f77fc0ff",
-    "title": "胡塞称沙特主导联军空袭萨达监狱致55人死亡",
-    "summary": "胡塞武装称，沙特主导的联军对也门北部萨达省萨达市一处监狱发动空袭，已造成55人死亡。该数字较此前公布的28人死亡、23人受伤明显上升，但目前主要依据胡塞方面说法，联军及也门其他官方渠道尚未确认，伤亡规模仍待多源核实。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-12T23:24:29.587020+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RaG9JSUZtcWZEVTkyTUVxbS11M2dDdlBOOUdLWklZNHpxS1pvYzNfMjZzbzRmQkdVM2JlVk9MYTEzZm1FNm1CMQ?oc=5"
-  },
-  {
-    "fingerprint": "76b36df9f34419ec",
-    "title": "基辅汽车爆炸据报致三名乌克兰高级军官身亡",
-    "summary": "Google News转引搜狐报道称，乌克兰首都基辅发生汽车爆炸，三名乌克兰高级军官身亡。现有信息未说明爆炸具体地点、时间、装置性质及是否属于袭击，也未见乌方权威部门确认。事件若获证实，将具有较高国家安全和战争冲突影响，需关注乌方通报及多源媒体核实。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-12T20:23:40.753035+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLUI2ZjUtd2NwS0ZXcDNLUmpSd1FoR3VNaEttNmFxMUctRTVOMVNpTzFwU3VrTHY5UVp5WHBzV2QtUnJfaHMwQWtCMjAzM0NuN2JVektnZDV4NWF2MktCbVJ5bk1faTR6V2xqTmJOMUtyMGRUMEY2R0dmLXRISXR3U3hOdmhUcl9l?oc=5"
-  },
-  {
-    "fingerprint": "fe52453399a61c98",
-    "title": "胡塞称沙特联军空袭也门萨达致55人死亡",
-    "summary": "胡塞武装发布消息称，沙特主导联军空袭也门北部萨达省一处监狱，死亡人数已达55人。该数字较此前报道的28人死亡明显上升，但目前主要依据胡塞方面通报，伤亡规模及空袭责任仍待独立来源和官方进一步确认。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-12T18:24:53.334089+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZUxCWVNOd0VuY2tSRk5ZbUhmWk5mNHYzcE43dzBkcTZWRlZrZTNoX2g1M3VMYWpBbUtrT25rb3VTcDN6Tk53eTdlVjUtRzhfeFpIQ0V6Y1F3Z3A5eC16b25Scy1hQ3pQa0pGRThGN2dUWmxqZkN6UlNqU2ZxX3BFbkRfV3hXYUZz?oc=5"
   }
 ]
