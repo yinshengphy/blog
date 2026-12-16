@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "850016740be0fcfb",
+    "title": "美国移民执法人员因枪杀公民普雷蒂被控谋杀",
+    "summary": "BBC报道，美国边境巡逻人员耶稣·奥乔阿因涉嫌杀害美国公民亚历克斯·普雷蒂，被控两项谋杀罪。普雷蒂死亡此前已在全美引发抗议，案件升级为刑事起诉，可能进一步激化移民执法与联邦机构问责争议。",
+    "source": "BBC World News",
+    "discoveredAt": "2026-12-16T13:51:04.087939+00:00",
+    "severity": "重大社会治安/政治冲突",
+    "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "fingerprint": "8b35ea773dbe4185",
     "title": "印度西孟加拉邦煤矿爆炸死亡升至18人",
     "summary": "印度西孟加拉邦一处煤矿发生爆炸，最新消息称死亡人数已增至18人。由于井下存在有毒气体且温度过高，救援人员难以深入搜寻，现场仍需进一步核实是否有失联或被困人员。事故具体矿井、发生时间及爆炸原因尚待印度官方通报。",
@@ -169,23 +178,5 @@
     "discoveredAt": "2026-12-13T22:33:15.461706+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pMVBGZjhIeGF6WWdDVmJEQVlaclNWVnZGNUJZaVY4M1VIV09JSWhncC15aDhJdTg2Qm9VNjNUWFB5azNLdzFEN3piZFNpTzhoNW82SlM1U0czUUhjTTFQMXdqMS0tc2lS?oc=5"
-  },
-  {
-    "fingerprint": "239a16ebdd2a369d",
-    "title": "塞尔维亚军工厂爆炸致11死1772伤",
-    "summary": "塞尔维亚贝尔格莱德西南郊区巴里奇一座军工厂发生爆炸，最新消息称事故已造成11人死亡、1772人受伤，伤亡数字较此前报道显著增加。事故原因、是否涉及生产环节故障及后续安全处置仍待塞方官方进一步确认，俄方已对此发表评论。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-13T10:01:04.817688+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54NkRad3dDOEhoWnBUTk41QWpWNEtzZV9OVzYtb0hmcjRyTjQzdDJfYWJrY1hPekYxRVNlWmlPN3ZraE1FcmxMNFE3ZEd0LTVTVk9mMVZjbFBjeHVQMFRNb1FyOHdZOXRjMXRtWS1nNkMybzQ?oc=5"
-  },
-  {
-    "fingerprint": "742ee9ae5e009af3",
-    "title": "胡塞称袭击沙特多个目标并造成军方人员伤亡",
-    "summary": "也门胡塞武装发布消息称，其对沙特多个目标实施袭击并造成军方人员伤亡。现有信息主要来自胡塞方面及转引报道，沙特官方尚未确认，袭击目标、发生时间、人员伤亡规模和基础设施损毁情况均不明。鉴于该事件可能涉及跨境军事打击，并与近期也门—沙特冲突动态相关，需密切关注沙特军方及国际主流媒体后续通报。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-13T08:17:23.881792+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYQVBRUWFLbTc4QUVoT3F2MVFDRnRfS3Q1ejBsZVBYZmN6M1NTa1Fhc0dubnFNT0k5a01FTUVHYUthRDdyRlNxZTBvd2F3dkV6dnNCckR5QjlVSDVPTFE?oc=5"
   }
 ]
