@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "8b35ea773dbe4185",
+    "title": "印度西孟加拉邦煤矿爆炸死亡升至18人",
+    "summary": "印度西孟加拉邦一处煤矿发生爆炸，最新消息称死亡人数已增至18人。由于井下存在有毒气体且温度过高，救援人员难以深入搜寻，现场仍需进一步核实是否有失联或被困人员。事故具体矿井、发生时间及爆炸原因尚待印度官方通报。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-16T07:57:33.030885+00:00",
+    "severity": "严重人员伤亡事故",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nNW1fTWgyd2pqdGtjc3RaZmlJNVN4d3hrS3hZU0h4OUtyNVhnRDFFcHVmVFViQTQwaDZWS2poQk55eG1mRFVJOWFhNklQYktUR19uajVuN2JQRDZfUEVZag?oc=5"
+  },
+  {
     "fingerprint": "5f2bb9e384f5e6f1",
     "title": "巴基斯坦俾路支省分离主义者袭击公路致10名平民死亡",
     "summary": "半岛电视台英语频道报道称，巴基斯坦俾路支省分离主义者袭击一处公路，开枪造成至少10名平民死亡。事件发生距该省一处大型采矿项目遭袭不到两周，显示当地分离主义武装活动持续升级。袭击具体地点、责任组织及是否有其他伤亡，目前尚待巴方官方进一步确认。",
@@ -178,23 +187,5 @@
     "discoveredAt": "2026-12-13T08:17:23.881792+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYQVBRUWFLbTc4QUVoT3F2MVFDRnRfS3Q1ejBsZVBYZmN6M1NTa1Fhc0dubnFNT0k5a01FTUVHYUthRDdyRlNxZTBvd2F3dkV6dnNCckR5QjlVSDVPTFE?oc=5"
-  },
-  {
-    "fingerprint": "cfb55f34dc99e53c",
-    "title": "海地首都附近战事升级 数千居民紧急撤离",
-    "summary": "海地首都太子港附近的卡尔富尔市发生大规模人员撤离。事件发生在萨尔瓦多部队抵达当地、协助海地安全力量驱逐帮派数日后。政府军与帮派持续交战，数千居民被迫离开家园。目前暂无明确新增伤亡数字，但局势显示海地帮派冲突和人道危机正在升级。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-13T04:31:12.894758+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss"
-  },
-  {
-    "fingerprint": "7b2a23ff4f5472e3",
-    "title": "特朗普称密尔沃基清真寺枪击案“可怕”",
-    "summary": "美国威斯康星州密尔沃基伊斯兰宣教中心外发生致命枪击事件，抗议者随后聚集谴责袭击。一名极右翼网红驾车经过现场时与抗议者发生冲突。美国总统特朗普称事件“可怕”，目前伤亡规模、嫌疑人身份及事件动机仍待官方进一步确认。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-13T03:36:34.039409+00:00",
-    "severity": "重大公共安全事件",
-    "link": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss"
   }
 ]
