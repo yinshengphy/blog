@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "7b17124d96798ce4",
+    "title": "印度煤矿爆炸死亡人数升至33人仍有矿工被困",
+    "summary": "据半岛电视台报道，印度一处煤矿发生爆炸，死亡人数已升至33人，仍有矿工被困。由于矿井环境复杂、救援难度较大，搜救行动进展受限，遇难及被困矿工家属在现场等待消息。事故具体地点、发生时间及官方伤亡数据尚待进一步确认。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-17T07:59:21.449063+00:00",
+    "severity": "严重人员伤亡事故",
+    "link": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss"
+  },
+  {
     "fingerprint": "096634027b0e2de7",
     "title": "塞尔维亚一军工厂发生爆炸，现场明火已被扑灭",
     "summary": "据财联社援引相关消息，塞尔维亚一座军工厂发生爆炸并引发火灾，现场明火目前已被扑灭。现阶段尚不清楚爆炸具体地点、发生时间、人员伤亡及厂区损毁情况，也未确认是否涉及军工生产设施或危险品。当地政府和消防部门后续通报将决定事件影响等级。",
@@ -178,14 +187,5 @@
     "discoveredAt": "2026-12-14T09:15:02.779291+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss"
-  },
-  {
-    "fingerprint": "32f26fbc0c9e9276",
-    "title": "菲律宾首都地区突发枪击事件 已致4人死亡1人受伤",
-    "summary": "据中国新闻网报道，菲律宾首都地区发生枪击事件，造成4人死亡、1人受伤。目前事件具体地点、嫌疑人及作案动机仍在核实，当地警方已介入调查。由于事发首都区域，人员伤亡较严重，事件引发对当地社会治安的广泛关注。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-14T07:38:17.489763+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vY2V5b0wtajhXMjRVQzlHM0tTSE9PRnB6NU80UDhMSV93LV9reVI5ZUFkVUlUYUVLbjgycHZ1UllpQXBzbktjVWxoUEpCVHlPLVR0aWotTG84cVJmTkE4aTRkVEJ0cFFv?oc=5"
   }
 ]
