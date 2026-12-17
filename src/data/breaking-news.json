@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "096634027b0e2de7",
+    "title": "塞尔维亚一军工厂发生爆炸，现场明火已被扑灭",
+    "summary": "据财联社援引相关消息，塞尔维亚一座军工厂发生爆炸并引发火灾，现场明火目前已被扑灭。现阶段尚不清楚爆炸具体地点、发生时间、人员伤亡及厂区损毁情况，也未确认是否涉及军工生产设施或危险品。当地政府和消防部门后续通报将决定事件影响等级。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-17T07:14:28.403604+00:00",
+    "severity": "重大工业安全事故",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE93U0g3cHNvbjlNaTRsS1RaQ21lRmlHNVg0ZWdudXlWckYycE9fUGRIeDRQMDVBU0l1Z3dIRDNGLTZOdmJrTXZFNw?oc=5"
+  },
+  {
     "fingerprint": "0f7c078b40e5c654",
     "title": "伊朗称霍尔木兹海峡4艘油轮爆炸起火，国际油价大涨",
     "summary": "据21财经援引相关消息，伊朗称霍尔木兹海峡4艘油轮爆炸起火，具体船名、伤亡和起火原因暂不明。霍尔木兹海峡是全球重要能源运输通道，消息传出后国际油价、金银短线走高，比特币下跌。事件真实性及是否与军事袭击有关，仍待官方和航运机构核实。",
@@ -178,23 +187,5 @@
     "discoveredAt": "2026-12-14T07:38:17.489763+00:00",
     "severity": "严重人员伤亡事故",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vY2V5b0wtajhXMjRVQzlHM0tTSE9PRnB6NU80UDhMSV93LV9reVI5ZUFkVUlUYUVLbjgycHZ1UllpQXBzbktjVWxoUEpCVHlPLVR0aWotTG84cVJmTkE4aTRkVEJ0cFFv?oc=5"
-  },
-  {
-    "fingerprint": "90d19d07678ecd94",
-    "title": "胡塞称沙特主导联军空袭也门医院致6死9伤",
-    "summary": "胡塞武装称，沙特主导的联军空袭也门一所医院，造成6人死亡、9人受伤。相关指控目前主要来自胡塞方面，袭击具体地点、时间及责任归属尚缺乏独立信源和官方确认。若事实成立，针对医疗设施的空袭将引发严重人道与国际舆论影响。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-14T06:45:11.820862+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sZktfRHkzNVlFSnozRFQzWVZOQnVsUnhianRrTnYteHhLUVhmbUxlS2pVb1R3THZzXzFaZHNoSTBxcGk1SVlLRXZoc2xfZWdtMk9UUDAtQ01nQWVzTlNnb096TXc1R2Zs?oc=5"
-  },
-  {
-    "fingerprint": "0b5ca3ad126f6b80",
-    "title": "甘肃地震已致61人死亡约90人受伤 多人低温中被困",
-    "summary": "据英国《卫报》援引中国官方媒体及地方政府消息，甘肃周一凌晨发生5.4级地震，已造成至少61人死亡、约90人受伤，仍有数十人被困。救援人员正冒着零下低温开展搜救。该消息为此前甘肃地震伤亡通报的重大更新，死亡人数明显增加，需持续关注后续核实及救援进展。",
-    "source": "The Guardian World",
-    "discoveredAt": "2026-12-14T06:31:25.850322+00:00",
-    "severity": "特大自然灾害",
-    "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
   }
 ]
