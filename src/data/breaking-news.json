@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "f06e53bab5c08dbc",
+    "title": "秘鲁安第斯地区暴雨引发山体滑坡 至少13人死亡",
+    "summary": "秘鲁安第斯地区遭遇与厄尔尼诺相关的强降雨后发生致命山体滑坡，已造成至少13人死亡、4人失踪，另有194人被转移安置。由于灾区地形复杂、降雨可能持续，搜救和伤亡统计仍可能进一步扩大，具体受灾地点及官方数据有待确认。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-17T17:13:15.724971+00:00",
+    "severity": "重大自然灾害",
+    "link": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss"
+  },
+  {
     "fingerprint": "b11ee0d8dbbc4dc4",
     "title": "甘肃会宁5.8级地震震后安置提速儿童服务站启用",
     "summary": "央视网报道，会宁5.8级地震发生后，当地持续推进受灾群众安置、生活保障和公共服务恢复，首个儿童服务站已投入运行，为受灾儿童提供照护、陪伴及心理支持。现有信息未显示伤亡人数发生重大变化，具体震中、损失规模及后续余震情况仍需以官方通报为准。",
@@ -169,32 +178,5 @@
     "discoveredAt": "2026-12-15T02:07:01.127708+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CbVN4eXIxc2l1T0t1Qi1mOXY1aWtVeWVIV0xMbldFR0Q1NjNPNUxmYmt4LWVqWi1va0xlSmhiaXJyNTlITFdiVVNHRHg4QnBsMFF3WUJUS01ZbTBOWVdHRw?oc=5"
-  },
-  {
-    "fingerprint": "2bdbbdec295bc497",
-    "title": "甘肃会宁5.8级地震发布会：近几日仍可能发生4—5级地震",
-    "summary": "甘肃省白银市会宁县发生5.8级地震后，官方举行新闻发布会通报，震区近几日仍存在发生4—5级地震的可能，余震和次生灾害风险不容忽视。快讯未披露具体人员伤亡和损失数字，震情仍在跟踪评估中。该信息已获官方权威确认，属突发自然灾害，建议持续关注震区救援与安置进展。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-14T17:03:32.545149+00:00",
-    "severity": "特大自然灾害",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yOWg1SGw1QnFSbnp5WGN2SFlBenBpcE4tU2JEZm9aN2N1Qy1aY3M2S3htR0U3Y2xUc2Voa096WjdfQUc4eUFRRmdmTDJ3b3VCSE14Y0dCN0ZIeUlJdURWMEpiVmduVE5jalZUcnk5RUk?oc=5"
-  },
-  {
-    "fingerprint": "09e28a0bd9cf8a09",
-    "title": "塞尔维亚军工厂发生爆炸责任人将受严惩",
-    "summary": "塞尔维亚一处军工厂发生爆炸，副总理公开要求对责任人施以最严厉惩罚。官方表态显示事故调查和责任追究已经启动，但目前尚缺乏关于具体地点、伤亡人数、爆炸原因及设施损毁情况的完整信息，后续需关注塞方政府和警方通报。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-14T16:59:27.815396+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yNGJkbnAzeU9nS2FGaHV1ZDJsaHpVYm5TLU45QnBodzRnQVRNZUw5SzY0dVQxNXdUWnlTVGxJZXZHbHFodXBlWExlMGdaUUxFRFBZRzMteUM1ZHFZYWdUdg?oc=5"
-  },
-  {
-    "fingerprint": "8dcb86fe8ecea381",
-    "title": "哥伦比亚武装袭击致至少13人死亡 总统证实",
-    "summary": "BBC报道，哥伦比亚总统证实该国发生武装袭击，造成至少13人死亡。事件具体地点、袭击者身份及是否有更多伤亡仍待核实。目前没有任何组织宣称负责。该事件是哥伦比亚近期一系列独立袭击中的最新一起，显示当地治安与武装暴力风险持续上升。",
-    "source": "BBC World News",
-    "discoveredAt": "2026-12-14T16:05:09.514863+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss"
   }
 ]
