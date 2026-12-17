@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "0f7c078b40e5c654",
+    "title": "伊朗称霍尔木兹海峡4艘油轮爆炸起火，国际油价大涨",
+    "summary": "据21财经援引相关消息，伊朗称霍尔木兹海峡4艘油轮爆炸起火，具体船名、伤亡和起火原因暂不明。霍尔木兹海峡是全球重要能源运输通道，消息传出后国际油价、金银短线走高，比特币下跌。事件真实性及是否与军事袭击有关，仍待官方和航运机构核实。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-17T05:45:36.043859+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZGN6cUpUWmliTGZZV1VjUmVKS2pmakpIaTBnSWRVeHZRdnV0R2ZQWTFQWnpINFM4czdLUFR6WDhQX255MmV0R2NaYnpWMXJhU3JKR2dvVG1aNzFvX0RxSFhfOEc1ZEtWMnFSWG5FYThydEZVR1d4Q1pBUTNmVDZrVkdLWWZYWjhMLS1hXw?oc=5"
+  },
+  {
     "fingerprint": "5cd0873e728ae77d",
     "title": "尼泊尔通报今年8月泥石流灾害死亡4627人",
     "summary": "尼泊尔媒体报道称，尼方通报今年8月泥石流灾害已造成4627人死亡。该数字极为重大，但目前线索缺少完整官方公告、灾害地点和伤亡统计口径，尚不能排除翻译、年份或数据引用错误，需等待尼泊尔政府及国际主流媒体交叉确认。",
@@ -187,41 +196,5 @@
     "discoveredAt": "2026-12-14T06:31:25.850322+00:00",
     "severity": "特大自然灾害",
     "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
-  },
-  {
-    "fingerprint": "1d8727844c9ea9c8",
-    "title": "塞尔维亚军工厂爆炸已致14死 卫星图显示现场瓦砾遍地",
-    "summary": "塞尔维亚一处军工厂发生严重爆炸，已致14人死亡。卫星图像显示，事故核心区域建筑坍塌、瓦砾遍地，周边设施受损明显。救援和事故调查正在进行，爆炸原因、是否涉及更多伤亡或失联人员有待官方进一步通报。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-14T05:25:00.824188+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iRHpVaWh2VXlCczBVWVhjdkc2eEFVUE51Y3FzWEc4MWJkdUxqZW16NjZjM2lkbjd4NnF5dnZ2bTktRWRfQ1FtYTZ5SkhhbG1tRklPaEJwenpvOTJYaVE?oc=5"
-  },
-  {
-    "fingerprint": "a6338124aba7e386",
-    "title": "甘肃会宁5.8级地震致37人遇难88人伤41人被困",
-    "summary": "央广网报道，甘肃省白银市会宁县发生5.8级地震，造成37人遇难、88人受伤，41人被困。较早前报道的16人死亡数据明显上升，表明灾情仍在核实和发展，现场救援、人员搜救及灾害排查工作正在紧张展开。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-14T03:05:14.325531+00:00",
-    "severity": "特大自然灾害",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85ZXJsSklRcGpQbkp4VlFobXNfeGVySko4cC0tb0p1TW1GRi0yS245bGNMWnV5X21aRk1lOVJMWGczWnoyMzJiVmR1NThPODExMDdnVzFOR0RXRFlRRlpaUHk1OXVwUE0tVzdmbWMwNA?oc=5"
-  },
-  {
-    "fingerprint": "e60ea42a001c7fd0",
-    "title": "印度西孟加拉邦煤矿爆炸约40名矿工疑被困",
-    "summary": "印度西孟加拉邦一处煤矿周日傍晚发生爆炸，官员表示救援行动已经展开，约40名矿工疑似被困。当地媒体报道称事故已造成至少2人死亡。由于矿井内部情况复杂，实际伤亡人数可能进一步上升，相关部门正在核实事故原因并组织搜救。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-14T02:38:44.487996+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss"
-  },
-  {
-    "fingerprint": "36a523b79bcdc6f1",
-    "title": "甘肃5.8级地震已致16人死亡数十人受伤",
-    "summary": "甘肃省白银市会宁县发生5.8级地震，震感波及甘肃、宁夏等地。中国官方媒体称，地震已造成16人死亡、数十人受伤，具体伤亡和财产损失仍可能上升。相关部门正在开展搜救、医疗救治和灾情核查。",
-    "source": "BBC World News",
-    "discoveredAt": "2026-12-14T02:18:32.865179+00:00",
-    "severity": "特大自然灾害",
-    "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
   }
 ]
