@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "b770bc42d27c2f03",
+    "title": "也门塔伊兹激战升级沙特上空拦截来袭导弹",
+    "summary": "半岛电视台报道称，也门政府军与胡塞武装在塔伊兹附近爆发交火，战事升级并波及当地平民，尤其是儿童。同时，沙特上空有来袭导弹被拦截击落。事件显示也门内战及跨境袭击风险仍在上升，但伤亡规模、导弹发射方及拦截详情尚待官方和多方核实。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-17T10:40:17.481047+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss"
+  },
+  {
     "fingerprint": "7b17124d96798ce4",
     "title": "印度煤矿爆炸死亡人数升至33人仍有矿工被困",
     "summary": "据半岛电视台报道，印度一处煤矿发生爆炸，死亡人数已升至33人，仍有矿工被困。由于矿井环境复杂、救援难度较大，搜救行动进展受限，遇难及被困矿工家属在现场等待消息。事故具体地点、发生时间及官方伤亡数据尚待进一步确认。",
@@ -169,23 +178,5 @@
     "discoveredAt": "2026-12-14T16:05:09.514863+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "fingerprint": "0729594d5bd62839",
-    "title": "印度西孟加拉邦煤矿爆炸数十名矿工恐被困",
-    "summary": "据英国广播公司报道，印度西孟加拉邦一座煤矿发生爆炸，至少40名工人疑似被困地下。救援人员已展开搜救行动，但井下环境和事故原因尚不清楚。目前暂无权威部门公布最终伤亡数字，后续不排除被困人员伤亡进一步确认。",
-    "source": "BBC World News",
-    "discoveredAt": "2026-12-14T09:32:23.991012+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "fingerprint": "e8e4c823a047b9c5",
-    "title": "伊朗称向科威特美军基地发射无人机和导弹",
-    "summary": "伊朗伊斯兰革命卫队宣布对科威特阿里·萨利姆空军基地内美国通信控制中心实施无人机和导弹打击，科威特政府予以强烈谴责并称其为公然侵犯。袭击是否命中目标、造成何种损失及人员伤亡，尚待科威特、美国等方面进一步确认。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-14T09:15:02.779291+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss"
   }
 ]
