@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "7330f8aba5925ee9",
+    "title": "黑海三艘商船遭无人机袭击 罗马尼亚指责俄罗斯",
+    "summary": "罗马尼亚总统达恩表示，三艘商船周五在黑海遭无人机袭击，指责俄罗斯为幕后责任方。俄方责任及袭击造成的人员、船舶损失尚待核实。欧盟据报正在制定应急方案，事件可能进一步冲击黑海航运安全并升级俄乌冲突外溢风险。",
+    "source": "RFI 法国国际广播",
+    "discoveredAt": "2026-12-19T22:54:45.749277+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261219-%E4%B8%89%E8%89%98%E5%95%86%E8%88%B9%E9%BB%91%E6%B5%B7%E9%81%87%E8%A2%AD-%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E8%B0%B4%E8%B4%A3%E4%BF%84%E7%BD%97%E6%96%AF"
+  },
+  {
     "fingerprint": "df335bddad340452",
     "title": "塞尔维亚炸药厂爆炸求援调查 纽时指俄军情机构策划",
     "summary": "塞尔维亚一座炸药厂发生爆炸，塞方向国际社会寻求调查援助。《纽约时报》援引情报指控俄罗斯军事情报机构策划了此次爆炸，可能意图破坏当地军工能力或施加政治影响。目前塞尔维亚官方尚未确认责任方，伤亡和损失详情有待核实。",
@@ -223,14 +232,5 @@
     "discoveredAt": "2026-12-16T23:14:21.036411+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNUM4WkRTQm1GRzBQOXZQYlZYaFppMWNkSzQ5SXl5eFM3dHNyejE4VEJqdkY2RTRFUWlHcEhtcEtETHlMLTV4azJEZENhaWtYME1uOE0xTVdGRlhudHZGMGxyaXZ1c0hDVjlSaURxb1V0X1Zya1RGOWhTaExqVkVXOUVEaFpEMV9kRUJkNUVFTmFxMW92cWQ2TENOMmF5Mkc4akhJVVhleS1CQWt3M2VLTUJmS3pMWmRtb1EzYzBGc9IBwgFBVV95cUxNRHVWa1RNUXNITTVLM3hSWmxoZHVTWWJGZzNwMm5XcVpZQ3Y3WldNMDM2b21POHotb1U3V0tBQmo4S3hlVFU2bXQ2VzdFZkdwcTlJN05mQmxuSmh6WmpCeEJ5U1ZydWVhRFNubGVFVHk4UVlqX2lwM3JKRUVEUGtCUmJUTHo4S1I3MlRDbzhHQ0JEbURqMTNzVU5KWWNTamQ5cWpDTUlweE5Lakh1Nm52d0t1djVONi1pRFFEM19HbHBBdw?oc=5"
-  },
-  {
-    "fingerprint": "b91255f79d7eafc1",
-    "title": "习近平就塞尔维亚军工厂爆炸事故致慰问电",
-    "summary": "塞尔维亚一座军工厂发生爆炸事故，造成一定人员伤亡。中国官方报道称，习近平已就事故向塞尔维亚代总统丘皮奇致慰问电。目前事故具体地点、伤亡规模及爆炸原因尚未完全披露，相关救援、调查和损失评估工作正在推进。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-16T22:39:03.634054+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TSjlLbFA5WWFoMTg0dE5SOVlEZ3hXeEZQdlY2Q1pUSFJDUkF5ZWVobEFKYVlVbHBoTTRhQkltQm5HNms2VkV2UDEwbFhVdUhWZWlNYklWOS1aZWNadkFWaDVvNWpGSjI2NWdNSW54LWZ4ZEt0cXBNSDhWbWl5RWc?oc=5"
   }
 ]
