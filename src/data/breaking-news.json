@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "4fbc443ba9f84866",
+    "title": "美国空军学院附近发生枪击案一名警察重伤",
+    "summary": "据中国新闻网援引相关报道，美国科罗拉多州科罗拉多斯普林斯市美国空军学院附近发生枪击事件，一名警察重伤。现有信息尚未披露枪手身份、作案动机及是否已被控制，也暂无更多人员伤亡或空军学院安全受到持续影响的消息，具体情况等待当地警方进一步通报。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-19T23:14:27.551499+00:00",
+    "severity": "一般突发治安事件",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05N19CS19ZTWVTR2RxZlRjdmtVc1BqakcySkxWTzY1NFd2cE9wZ2Q3Y3Y3V1NTakdHOVo5eUdqLW1Qa2hrVkNiQ3RUd0xFU2pIOEIwaG5fTGF4bVY0dl9QV1Rub21SOGtp?oc=5"
+  },
+  {
     "fingerprint": "7330f8aba5925ee9",
     "title": "黑海三艘商船遭无人机袭击 罗马尼亚指责俄罗斯",
     "summary": "罗马尼亚总统达恩表示，三艘商船周五在黑海遭无人机袭击，指责俄罗斯为幕后责任方。俄方责任及袭击造成的人员、船舶损失尚待核实。欧盟据报正在制定应急方案，事件可能进一步冲击黑海航运安全并升级俄乌冲突外溢风险。",
@@ -223,14 +232,5 @@
     "discoveredAt": "2026-12-17T00:09:25.038604+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss"
-  },
-  {
-    "fingerprint": "8cec982e2907092c",
-    "title": "四名联合国维和人员在叙利亚南部遭以军炮击身亡",
-    "summary": "美国之音援引相关消息称，四名联合国维和人员在叙利亚南部遭以色列炮火袭击身亡。事件涉及联合国人员和跨境军事行动，具有较高国际影响，可能进一步激化地区冲突。目前袭击时间、具体地点、人员所属任务及以方回应均有待联合国或有关方面正式通报。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-16T23:14:21.036411+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNUM4WkRTQm1GRzBQOXZQYlZYaFppMWNkSzQ5SXl5eFM3dHNyejE4VEJqdkY2RTRFUWlHcEhtcEtETHlMLTV4azJEZENhaWtYME1uOE0xTVdGRlhudHZGMGxyaXZ1c0hDVjlSaURxb1V0X1Zya1RGOWhTaExqVkVXOUVEaFpEMV9kRUJkNUVFTmFxMW92cWQ2TENOMmF5Mkc4akhJVVhleS1CQWt3M2VLTUJmS3pMWmRtb1EzYzBGc9IBwgFBVV95cUxNRHVWa1RNUXNITTVLM3hSWmxoZHVTWWJGZzNwMm5XcVpZQ3Y3WldNMDM2b21POHotb1U3V0tBQmo4S3hlVFU2bXQ2VzdFZkdwcTlJN05mQmxuSmh6WmpCeEJ5U1ZydWVhRFNubGVFVHk4UVlqX2lwM3JKRUVEUGtCUmJUTHo4S1I3MlRDbzhHQ0JEbURqMTNzVU5KWWNTamQ5cWpDTUlweE5Lakh1Nm52d0t1djVONi1pRFFEM19HbHBBdw?oc=5"
   }
 ]
