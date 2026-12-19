@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "df335bddad340452",
+    "title": "塞尔维亚炸药厂爆炸求援调查 纽时指俄军情机构策划",
+    "summary": "塞尔维亚一座炸药厂发生爆炸，塞方向国际社会寻求调查援助。《纽约时报》援引情报指控俄罗斯军事情报机构策划了此次爆炸，可能意图破坏当地军工能力或施加政治影响。目前塞尔维亚官方尚未确认责任方，伤亡和损失详情有待核实。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-19T22:29:35.690685+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXZZUjlxem85QzdPSDNrWjRXeGh5VTBiaWpxRVl6TzFlWU5uazhrSW5ETGdHNVRaUXo1cU9sMVNlR1dpSjAyU3RGa3FqMTBZS05mbFZBcVpOSzJTaFpJSVNjaVBfZzEyNnlrX0t5WVB1eWoxLXFVYTQwV2R3b2lBMDY4TUZCR0JiWGxfUjdqekpvLVdWMGZxdzJMbHMxZG94cGJBdWZuREEtSWVSanJCSWFGREduLXNtX2RGQWJMYkxXMExVLTRRctIBywFBVV95cUxPNlZmclRTSkRoRTlyTXVIR0xqN3VjaWJBc0J4WWdrWVcwSlcySTAzVzZtNjlKSENoYXVnTUNaeFQxZ1lLbGFrTEpBUU1QUWVtekhFX0JvaVE4eXhxQndIQXNubzZrVnRyLWQxZGNucHVaaFFGNWpRbENTbmNNODIwUmdWMjBaOUstczFRVVowSm1HUUpRNU1jZnRVMVpuQkdQX0NCMXF5eUVub3Zzc09MbHBFMkx5cjVwWXk0SHpWcF91WEd2TXNleXFUYw?oc=5"
+  },
+  {
     "fingerprint": "e1214bb50f2cfa7f",
     "title": "霍尔木兹海峡两艘油轮爆炸起火，伊朗称遭袭",
     "summary": "伊朗革命卫队通报称，霍尔木兹海峡再有两艘油轮爆炸起火。当前尚无足够独立信息确认爆炸原因、船只国籍、人员伤亡及航道影响。由于霍尔木兹海峡承担全球重要能源运输，该事件可能引发航运安全担忧，并进一步推高中东冲突升级与国际油价波动风险。",
@@ -223,14 +232,5 @@
     "discoveredAt": "2026-12-16T22:39:03.634054+00:00",
     "severity": "严重人员伤亡事故",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TSjlLbFA5WWFoMTg0dE5SOVlEZ3hXeEZQdlY2Q1pUSFJDUkF5ZWVobEFKYVlVbHBoTTRhQkltQm5HNms2VkV2UDEwbFhVdUhWZWlNYklWOS1aZWNadkFWaDVvNWpGSjI2NWdNSW54LWZ4ZEt0cXBNSDhWbWl5RWc?oc=5"
-  },
-  {
-    "fingerprint": "d455e32af41a5196",
-    "title": "以色列限制延误撤离 加沙连体婴儿死亡",
-    "summary": "半岛电视台报道，一对出生于加沙的巴勒斯坦连体婴儿因以色列方面的通行与撤离限制，未能及时赴境外接受分离手术，最终死亡。事件造成两名婴儿死亡，反映加沙医疗资源枯竭、重症患者转运受阻及战时人道危机持续恶化。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-16T19:15:05.665249+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss"
   }
 ]
