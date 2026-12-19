@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "a6c1d72acf4c18a3",
+    "title": "以色列空袭加沙中部致母亲与少女女儿死亡",
+    "summary": "半岛电视台报道，以色列对加沙地带中部发动空袭，一名母亲及其十几岁女儿在袭击中死亡。事件发生之际，加沙援助物资进入受限，民众在冬季严寒中生存困难，儿童伤亡持续增加，人道局势进一步恶化。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-19T10:49:18.441633+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss"
+  },
+  {
     "fingerprint": "90185aa8f6a993fb",
     "title": "秘鲁山体滑坡致逾20人死亡 巴拉圭洪灾疏散3万户",
     "summary": "受持续性厄尔尼诺气候影响，拉丁美洲多国遭遇严重洪涝和山体灾害。秘鲁一处山体滑坡已造成超过20人死亡；巴拉圭洪水导致逾3万户家庭被迫撤离。报道暂未披露具体灾害地点、失联人数及基础设施损失，后续伤亡规模仍可能上升。",
@@ -214,23 +223,5 @@
     "discoveredAt": "2026-12-16T13:51:04.087939+00:00",
     "severity": "重大社会治安/政治冲突",
     "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "fingerprint": "8b35ea773dbe4185",
-    "title": "印度西孟加拉邦煤矿爆炸死亡升至18人",
-    "summary": "印度西孟加拉邦一处煤矿发生爆炸，最新消息称死亡人数已增至18人。由于井下存在有毒气体且温度过高，救援人员难以深入搜寻，现场仍需进一步核实是否有失联或被困人员。事故具体矿井、发生时间及爆炸原因尚待印度官方通报。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-16T07:57:33.030885+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nNW1fTWgyd2pqdGtjc3RaZmlJNVN4d3hrS3hZU0h4OUtyNVhnRDFFcHVmVFViQTQwaDZWS2poQk55eG1mRFVJOWFhNklQYktUR19uajVuN2JQRDZfUEVZag?oc=5"
-  },
-  {
-    "fingerprint": "5f2bb9e384f5e6f1",
-    "title": "巴基斯坦俾路支省分离主义者袭击公路致10名平民死亡",
-    "summary": "半岛电视台英语频道报道称，巴基斯坦俾路支省分离主义者袭击一处公路，开枪造成至少10名平民死亡。事件发生距该省一处大型采矿项目遭袭不到两周，显示当地分离主义武装活动持续升级。袭击具体地点、责任组织及是否有其他伤亡，目前尚待巴方官方进一步确认。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-16T02:01:12.341409+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss"
   }
 ]
