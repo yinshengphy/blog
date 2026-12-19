@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "857c5e76e85d91c5",
+    "title": "沙特主导联军空袭也门萨那 胡塞称燃气设施遭袭",
+    "summary": "据半岛电视台报道，沙特主导联军对也门首都萨那发动空袭，胡塞媒体称燃气设施等目标遭到打击。此次行动发生在胡塞武装宣称袭击沙特贾赞地区发电站之后，显示双方报复性打击持续升级。目前尚无可靠伤亡数据，具体损毁情况仍待官方或多方独立消息源确认。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-19T17:26:34.486402+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
+  },
+  {
     "fingerprint": "1baae0561f601dc7",
     "title": "胡塞称袭击沙特贾赞地区三座发电站",
     "summary": "也门胡塞武装宣称袭击沙特西南部贾赞地区三座发电站。该目标涉及重要能源基础设施，若得到证实，意味着对沙特境内关键设施的军事威胁仍在持续，并可能引发沙特方面反击或地区安全局势升级。目前袭击细节、设施受损程度及人员伤亡均未获沙特官方或独立信源确认。",
@@ -214,14 +223,5 @@
     "discoveredAt": "2026-12-16T19:15:05.665249+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss"
-  },
-  {
-    "fingerprint": "740fd34d3d5aef03",
-    "title": "胡塞称沙特空袭也门中部致至少13人死亡",
-    "summary": "据新华网客户端援引胡塞武装消息，沙特方面对也门中部实施空袭，造成至少13人死亡。目前伤亡数字及袭击地点尚缺乏独立信源确认，沙特方面回应和行动背景也有待核实。事件若获证实，可能推动也门战事及地区紧张局势进一步升级。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-16T14:04:09.283684+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOalUtUEYwbjBKVDFuX1dfMEJiSXhiRm1PZWlqVktibTF6LTU0ZVI0eXFtdkF1UXh5NjZiN2M0b3R1MmFCZEdVMHgwNEVwZDF4U0pwVzVVNHVNWlNvTE9oWTBRbFVwVXplVmwxb3ZQbUx1cHhoZnRTRUduMGk0aW03UFE0cVBsSG8tMEo4T2FIcHJSZ2hzdGxlU0Vn?oc=5"
   }
 ]
