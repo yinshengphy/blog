@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "6158da9d88d29647",
+    "title": "美情报评估称伊朗或策划袭击华盛顿高级官员",
+    "summary": "美媒称，美国情报部门评估认为伊朗可能正在策划针对华盛顿高级官员的袭击行动。报道尚未披露具体目标、时间和行动证据，美国官方也未作明确确认。若情报属实，可能触发美国首都安保升级，并进一步推高美伊对抗及地区冲突外溢风险。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-20T15:12:02.120447+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XTVJYcEVYQWtiNWliN2U4X3JzbG9EYXl3WTFQMlJvbUpWdGYzTFotZjhyZ0xoWHdWQmtwZ1lhNFg1QW1sejMxeDlXbDhSaFROcnIwZUxPMVpISnFGY3FtaXVlQ3dydXM?oc=5"
+  },
+  {
     "fingerprint": "3836534bca395df3",
     "title": "美媒称FBI将介入塞尔维亚军工厂爆炸调查",
     "summary": "美媒称，FBI将介入塞尔维亚一处军工厂爆炸事件调查。报道暂未披露爆炸具体地点、发生时间、伤亡规模及是否存在人为破坏因素，塞尔维亚官方和美方是否正式确认仍有待进一步消息。由于事件涉及军工设施及外国执法机构介入，具有一定安全与外交敏感性，但当前信息不足以判定为重大袭击或战争升级事件。",
@@ -196,14 +205,5 @@
     "discoveredAt": "2026-12-17T17:13:15.724971+00:00",
     "severity": "重大自然灾害",
     "link": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss"
-  },
-  {
-    "fingerprint": "b11ee0d8dbbc4dc4",
-    "title": "甘肃会宁5.8级地震震后安置提速儿童服务站启用",
-    "summary": "央视网报道，会宁5.8级地震发生后，当地持续推进受灾群众安置、生活保障和公共服务恢复，首个儿童服务站已投入运行，为受灾儿童提供照护、陪伴及心理支持。现有信息未显示伤亡人数发生重大变化，具体震中、损失规模及后续余震情况仍需以官方通报为准。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-17T14:37:37.759296+00:00",
-    "severity": "重大自然灾害",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIeGFINk1Rbi1IMnVrdU81dnBQdXpRTVM2VmUxS25PMHctajRPQWx2WVNqRmFORm5ieWluRFJ1Y1VQOEJwNXVvaTYxY2R0bThoNWFScm9RTFhndFc5dnNDU0ZsYVdmZHNNV2FUZm13YXZRRVVvN21Dag?oc=5"
   }
 ]
