@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "b9d9a667de970332",
+    "title": "伊朗德黑兰省两辆汽车发生爆炸事件",
+    "summary": "据中国新闻网援引相关消息报道，伊朗德黑兰省发生两辆汽车爆炸事件。现有信息未说明爆炸发生的具体地点、时间、原因及伤亡情况，也无法确认是否属于袭击、事故或其他安全事件。由于德黑兰是伊朗政治和安全核心区域，事件仍需等待伊朗官方及更多独立媒体核实。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-20T12:13:29.588523+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DSjVEemtCeXRXWXpVVGVfTnpEcG9qNEJ6NHVlQzVDbkxLU0RJS2dyMVhWekh5TE5hVkkyTElBYm5NVDNIcDQ2bFdYWjR0MTlrTzVBRUcwcE85ejZ5S3luXy1KNjBfdXg0?oc=5"
+  },
+  {
     "fingerprint": "c59a19cadabe8ae5",
     "title": "乌军无人机与导弹袭击克里米亚大桥致交通中断",
     "summary": "俄媒报道称，乌克兰军队动用超过200架无人机和导弹再次袭击克里米亚大桥，并造成交通中断。该消息显示俄乌远程打击与关键基础设施攻防风险升级，但袭击规模、桥梁受损情况及人员伤亡尚未获俄乌官方或多家独立媒体交叉确认，需持续核实。",
@@ -187,14 +196,5 @@
     "discoveredAt": "2026-12-17T13:21:36.389476+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1NueE5Cdk9SdmVvbk5jVzRZRHpQN2UtS1I4QjU5amRwcktiOUVvS2FTMU5wRFJ5UVh5Q19venFIT1ZyaXFlZzd2UWUycmRHd2hhU09ST1FUM2F2QVBLdEc4UmN0RTlCNHFFaFRIaTV0UHhXNHJNczBwekN2UGtialRzR3BvaVBpc3NFaQ?oc=5"
-  },
-  {
-    "fingerprint": "b770bc42d27c2f03",
-    "title": "也门塔伊兹激战升级沙特上空拦截来袭导弹",
-    "summary": "半岛电视台报道称，也门政府军与胡塞武装在塔伊兹附近爆发交火，战事升级并波及当地平民，尤其是儿童。同时，沙特上空有来袭导弹被拦截击落。事件显示也门内战及跨境袭击风险仍在上升，但伤亡规模、导弹发射方及拦截详情尚待官方和多方核实。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-17T10:40:17.481047+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss"
   }
 ]
