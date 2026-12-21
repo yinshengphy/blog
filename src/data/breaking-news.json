@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "41cc13ebf5539d43",
+    "title": "欧洲检察官将协助塞尔维亚查明致命爆炸原因",
+    "summary": "BBC报道，欧洲司法组织将派员协助塞尔维亚检方调查一起致命爆炸事故，重点核查是否存在蓄意破坏，并与欧洲其他地区的无人机袭击案件进行比对。目前爆炸地点、发生时间、死亡人数及责任方均待官方进一步确认。",
+    "source": "BBC World News",
+    "discoveredAt": "2026-12-21T08:38:23.398330+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "fingerprint": "183009b95f967f62",
     "title": "伊朗一城市发生汽车爆炸并造成人员伤亡",
     "summary": "据人民网援引相关信息，伊朗一座城市发生汽车爆炸并造成人员伤亡。现阶段尚缺乏爆炸地点、具体伤亡数字、事故原因及是否为袭击等关键信息，伊朗官方和当地安全部门后续通报将决定事件性质与影响等级。",
@@ -277,14 +286,5 @@
     "discoveredAt": "2026-12-18T09:02:43.911934+00:00",
     "severity": "严重人员伤亡事故",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0ZnUWdvX2VFMXlUWXdoNVFSeFlnUkJ4eHc3NHBqd2UtQkVnSElXc2dDUTM5SkxPWWVRZzdiSV9aTlh1bGNoRklHNmxCZkdGX3RoUjQ5ODZTb0EzSDFfM3Z6Ti12LVEzbkZtMTVQVERKaDNyRkk0b0hvR3hQLV9HMWlGQWxIeHdTNHE5RmFwOHcwZVRSSnBWQ2Zn?oc=5"
-  },
-  {
-    "fingerprint": "d93647f9c7d4d982",
-    "title": "伊朗革命卫队称四艘油轮在霍尔木兹海峡触雷爆炸",
-    "summary": "法国国际广播电台援引伊朗革命卫队消息称，四艘油轮在霍尔木兹海峡触雷爆炸。由于该海峡是全球关键能源运输通道，若消息属实，可能引发航运中断、能源价格上涨及美伊和地区安全局势进一步升级。目前船只身份、爆炸时间、人员伤亡和布雷责任均未获多方独立确认。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-18T07:35:17.058929+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOdmNrTHBvMm1yT2hTMUdqb0F1RXJSWVFuWkMzcDktWE02YmhqNEl3RkxwaDB6azB4QUYyYlB5aHZYU1FhX1RuUkhRUkF4NEZhRHJjRFdoa3RfQVpCWDBSTmxUOUZka2VFSHBsR1RHVURwZ0VPR1I5V0FoTDhwUC1fdWdjMnozVWNwdC1FTjY0SUdkY1FsYjFTdXp1M3p5OEduS3BqRFpTaHFfd0pKMGkxSjk4VjFMU3h2NWVLUERGT2VmVXNsdzIyWXdBcGoyMHROMFlja2NTMGtIVnBFczZ0VURoTkJZb0hNTS1oRXVkSjVOQUYwWlJIclotZUIxMmwzZF8wRFNESjVLeTVJcHNFbC05OW9TLWs5UDZadDBqRWx2Xzh1emVxeEZ3OFNPWDhKNUFWYmttUDN5bUNhYkp3SkszMklCSVhBa01RWG5BeGc1QQ?oc=5"
   }
 ]
