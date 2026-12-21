@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "7e79ba0138e94b51",
+    "title": "沙特主导联军称沙特一港口遭胡塞武装袭击",
+    "summary": "沙特主导联军发布消息称，胡塞武装袭击了沙特境内一处港口。现有信息尚未披露具体港口、袭击武器、人员伤亡及设施受损情况。该事件发生在红海地区安全局势持续紧张背景下，可能对沙特沿海港口运营、能源运输和区域航运安全造成影响。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-21T14:15:41.082355+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0NIUXRQWG0yeDBkSm0zdGxPX0VmUVRQT1BwREd2dmZ6MzBaVkJVRVAtdmV2cHdGZ0VqN19IeUtQei0ta1pzRHRwSHA0NzE1NHhUMlZIUDA5MUxmblJZYzNxb3RDNWFMLU5hTjEyMExTSnllSzdoekJrOU5DRjVNX0lRSUs4Z24wUkFMVjNpMkxnbEd3SFcyTTJR?oc=5"
+  },
+  {
     "fingerprint": "9bc2f5dee6a4268f",
     "title": "阿联酋沙迦公路货车撞公交车造成12人死亡",
     "summary": "BBC报道，阿联酋沙迦一条高速公路发生货车与公交车相撞事故，已造成12人死亡。该事件是阿联酋六周内第三起造成多人伤亡的道路事故，伤者情况、事故原因及是否存在进一步交通影响，仍待当地警方或政府部门确认。",
@@ -286,14 +295,5 @@
     "discoveredAt": "2026-12-18T17:09:29.613587+00:00",
     "severity": "严重人员伤亡事故",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPXzF4bXdsUDdGUUN1VDRDcU9JQU0xVXhLNkI1Tm1zbnVJb1RTMkhFeXB5QVZ1UHNxN0JsX01HbkRZREhESE8wWkZTWEQySThpSU5CMVJiZndUT200MG5qNzNCc3ZXcFRUTExsYWRMdzE0RVVod0R5dF9zU1BTR0JVaHR3M0dVZG0xbHU0WGZUZGJ4QjVNaHZHREFB?oc=5"
-  },
-  {
-    "fingerprint": "d437df7689e64175",
-    "title": "俄罗斯色丹岛以东78公里发生7.2级地震",
-    "summary": "美国地质调查局报告称，2026年12月18日12时54分45秒（UTC），俄罗斯色丹岛以东约78公里海域发生7.2级地震。震源区靠近千岛群岛，当前尚无人员伤亡和灾情报告，相关地区需警惕余震及可能的海面异常或海啸影响。",
-    "source": "USGS 地质调查局",
-    "discoveredAt": "2026-12-18T13:09:24.654740+00:00",
-    "severity": "特大自然灾害",
-    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/attq8rv9"
   }
 ]
