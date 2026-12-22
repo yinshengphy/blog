@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "61dd878ef879975a",
+    "title": "塞尔维亚军工厂爆炸事故遇难人数升至20人",
+    "summary": "据新华网客户端报道，塞尔维亚一座军工厂发生爆炸事故，遇难人数已升至20人，属于重大人员伤亡事故。目前公开信息尚未说明具体厂址、爆炸原因、受伤人数及是否存在失联人员，后续需关注塞尔维亚政府和救援部门通报。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-22T11:39:23.032734+00:00",
+    "severity": "严重人员伤亡事故",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS1pWNGVyUXltbFo3U01iWlJFNW1aOHVCLUtvcGliVURldmtWY05BbWs5aVpSUUo3SC1Mb2JHNk9Udk03SWJlb19GZzFxTFpHSE4wTmdZZS16ZzdaQ0hKXzJ5b1lUSmp3YjNaZ0N0MTRXWWUxcVFWMHdvdUJoSG1CQ0xvUmExOFMzMW5Sa0RZYXNhcm80cVJIN293?oc=5"
+  },
+  {
     "fingerprint": "8ac2ef27ba20aa23",
     "title": "厄瓜多尔马纳维省泥石流致20人死亡",
     "summary": "据新闻线索，厄瓜多尔马纳维省发生泥石流灾害，死亡人数已升至20人。该事件属于造成重大人员伤亡的自然灾害，后续仍需关注搜救进展、失联及受伤人数变化，以及灾害对当地交通、居民安置和基础设施的影响。",
@@ -295,14 +304,5 @@
     "discoveredAt": "2026-12-19T13:54:44.657676+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mYjE2RGZKTndFY1dqOEJfWWUxMkJfS0p5RDVHSDNNM3JtbkNHOFVCVFJQOEgtN0xCVENTSkV6RUxiRFVYVWlhOWgzTlhrUnJQMFdOcjRXREMzNzFQbFJpY1FQMV8yZnpRc1pmSjFtMEhRbnJmaE9KbFBkLVFndw?oc=5"
-  },
-  {
-    "fingerprint": "a6c1d72acf4c18a3",
-    "title": "以色列空袭加沙中部致母亲与少女女儿死亡",
-    "summary": "半岛电视台报道，以色列对加沙地带中部发动空袭，一名母亲及其十几岁女儿在袭击中死亡。事件发生之际，加沙援助物资进入受限，民众在冬季严寒中生存困难，儿童伤亡持续增加，人道局势进一步恶化。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-19T10:49:18.441633+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss"
   }
 ]
