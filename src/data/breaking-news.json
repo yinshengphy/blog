@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "253977991ec8dd55",
+    "title": "俄乌加大桥梁袭击力度 乌称成功发射国产弹道导弹",
+    "summary": "BBC报道称，俄乌在首次圣诞停火前加大对桥梁的袭击，相关行动或意在切断对方后勤与兵力调动。乌克兰同时宣布成功发射新型国产弹道导弹，显示其远程打击能力持续提升。具体袭击地点、损毁程度及伤亡情况仍待俄乌官方或多方信源进一步确认。",
+    "source": "BBC World News",
+    "discoveredAt": "2026-12-22T15:45:52.880787+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "fingerprint": "61dd878ef879975a",
     "title": "塞尔维亚军工厂爆炸事故遇难人数升至20人",
     "summary": "据新华网客户端报道，塞尔维亚一座军工厂发生爆炸事故，遇难人数已升至20人，属于重大人员伤亡事故。目前公开信息尚未说明具体厂址、爆炸原因、受伤人数及是否存在失联人员，后续需关注塞尔维亚政府和救援部门通报。",
@@ -295,14 +304,5 @@
     "discoveredAt": "2026-12-19T17:26:34.486402+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
-  },
-  {
-    "fingerprint": "1baae0561f601dc7",
-    "title": "胡塞称袭击沙特贾赞地区三座发电站",
-    "summary": "也门胡塞武装宣称袭击沙特西南部贾赞地区三座发电站。该目标涉及重要能源基础设施，若得到证实，意味着对沙特境内关键设施的军事威胁仍在持续，并可能引发沙特方面反击或地区安全局势升级。目前袭击细节、设施受损程度及人员伤亡均未获沙特官方或独立信源确认。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-19T13:54:44.657676+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mYjE2RGZKTndFY1dqOEJfWWUxMkJfS0p5RDVHSDNNM3JtbkNHOFVCVFJQOEgtN0xCVENTSkV6RUxiRFVYVWlhOWgzTlhrUnJQMFdOcjRXREMzNzFQbFJpY1FQMV8yZnpRc1pmSjFtMEhRbnJmaE9KbFBkLVFndw?oc=5"
   }
 ]
