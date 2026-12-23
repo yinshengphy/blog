@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "aa13a86b5e2d37b3",
+    "title": "圣诞停火前俄军重袭基辅和扎波罗热",
+    "summary": "据半岛电视台援引乌方官员消息，俄罗斯在拟议圣诞停火前对乌克兰发动新一轮袭击，基辅遭弹道导弹攻击，扎波罗热也受到打击。目前至少7人死亡，其中基辅1人、扎波罗热6人。事件显示停火前俄乌军事对抗仍在升级，具体损失及袭击规模待官方进一步确认。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-23T00:31:45.279097+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
+  },
+  {
     "fingerprint": "d43f2ec5903039b4",
     "title": "乌克兰称国产新型弹道导弹首次成功击中俄方目标",
     "summary": "BBC报道称，乌克兰总统泽连斯基宣布，乌方自主研发的新型弹道导弹首次成功命中俄罗斯目标。乌方尚未公开目标位置、导弹型号、射程及损失详情，俄方也未作权威确认。若消息属实，将标志乌克兰远程精确打击能力出现重要突破，并可能扩大俄乌战场纵深打击范围。",
@@ -286,41 +295,5 @@
     "discoveredAt": "2026-12-20T08:19:20.272456+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTGUxdlpvZ2kxeUFJRnU4VFdacWVXN0FuTFJFX1ZCUXZnQkVpckhXWnZzUTJuYUJ6UW5mTi1WMjZqcW9FdHhtMTlySGtHZ2o0QUlIMWc0WU1XRmQ4VnhEY1VLT0p6bnZMYmZiOUQxVmlEeUpHTGYzY1NlTEtLMDl0N3RMOE9vZmtKRVozQVhWT202WXJBaW1mUjVB?oc=5"
-  },
-  {
-    "fingerprint": "36196a7ba0f5ab66",
-    "title": "土耳其东部发生5.7级地震 当地启动大规模搜救",
-    "summary": "土耳其东部发生5.7级地震，相关部门已启动大规模搜救。现有信息未披露具体震中、震源深度及人员伤亡情况，暂不能确认是否发生严重建筑坍塌或基础设施受损。随着搜救和灾情排查推进，后续可能出现伤亡及损失数据更新。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-19T23:33:47.650807+00:00",
-    "severity": "较大自然灾害",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWlhBUmg4Ulg1TS1QNE4xUzIzWW5XUTZKSnczLWxyTXh1QTc1ZXR4WGhabUI4M1F0S3BiOVYtRDBiZzJHWGV3Zm9hOEgtRzNZR0d4MkVXUHdpQWtYcGpDY0hsSEtNYkx6bUdIYXp5QXJ1ay03X0xSeXRBRlZsMWg0MTB6ZWRtd1J4aEQ2dUJpQ1pid3lTQ0dnQzJR?oc=5"
-  },
-  {
-    "fingerprint": "4fbc443ba9f84866",
-    "title": "美国空军学院附近发生枪击案一名警察重伤",
-    "summary": "据中国新闻网援引相关报道，美国科罗拉多州科罗拉多斯普林斯市美国空军学院附近发生枪击事件，一名警察重伤。现有信息尚未披露枪手身份、作案动机及是否已被控制，也暂无更多人员伤亡或空军学院安全受到持续影响的消息，具体情况等待当地警方进一步通报。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-19T23:14:27.551499+00:00",
-    "severity": "一般突发治安事件",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05N19CS19ZTWVTR2RxZlRjdmtVc1BqakcySkxWTzY1NFd2cE9wZ2Q3Y3Y3V1NTakdHOVo5eUdqLW1Qa2hrVkNiQ3RUd0xFU2pIOEIwaG5fTGF4bVY0dl9QV1Rub21SOGtp?oc=5"
-  },
-  {
-    "fingerprint": "7330f8aba5925ee9",
-    "title": "黑海三艘商船遭无人机袭击 罗马尼亚指责俄罗斯",
-    "summary": "罗马尼亚总统达恩表示，三艘商船周五在黑海遭无人机袭击，指责俄罗斯为幕后责任方。俄方责任及袭击造成的人员、船舶损失尚待核实。欧盟据报正在制定应急方案，事件可能进一步冲击黑海航运安全并升级俄乌冲突外溢风险。",
-    "source": "RFI 法国国际广播",
-    "discoveredAt": "2026-12-19T22:54:45.749277+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261219-%E4%B8%89%E8%89%98%E5%95%86%E8%88%B9%E9%BB%91%E6%B5%B7%E9%81%87%E8%A2%AD-%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E8%B0%B4%E8%B4%A3%E4%BF%84%E7%BD%97%E6%96%AF"
-  },
-  {
-    "fingerprint": "df335bddad340452",
-    "title": "塞尔维亚炸药厂爆炸求援调查 纽时指俄军情机构策划",
-    "summary": "塞尔维亚一座炸药厂发生爆炸，塞方向国际社会寻求调查援助。《纽约时报》援引情报指控俄罗斯军事情报机构策划了此次爆炸，可能意图破坏当地军工能力或施加政治影响。目前塞尔维亚官方尚未确认责任方，伤亡和损失详情有待核实。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-19T22:29:35.690685+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXZZUjlxem85QzdPSDNrWjRXeGh5VTBiaWpxRVl6TzFlWU5uazhrSW5ETGdHNVRaUXo1cU9sMVNlR1dpSjAyU3RGa3FqMTBZS05mbFZBcVpOSzJTaFpJSVNjaVBfZzEyNnlrX0t5WVB1eWoxLXFVYTQwV2R3b2lBMDY4TUZCR0JiWGxfUjdqekpvLVdWMGZxdzJMbHMxZG94cGJBdWZuREEtSWVSanJCSWFGREduLXNtX2RGQWJMYkxXMExVLTRRctIBywFBVV95cUxPNlZmclRTSkRoRTlyTXVIR0xqN3VjaWJBc0J4WWdrWVcwSlcySTAzVzZtNjlKSENoYXVnTUNaeFQxZ1lLbGFrTEpBUU1QUWVtekhFX0JvaVE4eXhxQndIQXNubzZrVnRyLWQxZGNucHVaaFFGNWpRbENTbmNNODIwUmdWMjBaOUstczFRVVowSm1HUUpRNU1jZnRVMVpuQkdQX0NCMXF5eUVub3Zzc09MbHBFMkx5cjVwWXk0SHpWcF91WEd2TXNleXFUYw?oc=5"
   }
 ]
