@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "ddded0594a9074cc",
+    "title": "山西一化工厂发生爆炸，曾被国务院暗访组点名",
+    "summary": "据媒体报道，山西一化工厂发生爆炸，涉事企业此前曾被国务院暗访组点名，暴露出安全隐患；尽管相关部门频繁检查，事故仍未能避免。目前人员伤亡、爆炸原因及现场处置进展尚缺乏权威通报，需等待应急、消防等部门进一步确认。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-24T14:31:55.766435+00:00",
+    "severity": "严重人员伤亡事故",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92QmZ3WDJUX1N4cFdBazU0LUR4WW9HSjJqUHFzS3JRR2M1aFAxYmEzSGIzdUQxZ254UXVwMllIMk9lYkpudUJ2M0RwQUt5Q1BldGkxZWRVYTM0b1lpeFMySnJMQnBSd3I0TWo1SnhmbzQ?oc=5"
+  },
+  {
     "fingerprint": "16d88d0d96a32dc7",
     "title": "土耳其启动俄制S-400导弹系统移交程序",
     "summary": "半岛电视台报道称，土耳其已启动俄制S-400防空导弹系统移交程序，安卡拉表示，待移交完成后，美国制裁解除进程即可展开。报道尚未明确系统接收方、具体地点及实施细节。该动向涉及土美制裁争端、北约军备兼容性和地区安全格局，具有较高地缘政治影响，仍需土耳其、美国官方进一步确认。",
@@ -232,23 +241,5 @@
     "discoveredAt": "2026-12-21T21:24:47.146593+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss"
-  },
-  {
-    "fingerprint": "7e79ba0138e94b51",
-    "title": "沙特主导联军称沙特一港口遭胡塞武装袭击",
-    "summary": "沙特主导联军发布消息称，胡塞武装袭击了沙特境内一处港口。现有信息尚未披露具体港口、袭击武器、人员伤亡及设施受损情况。该事件发生在红海地区安全局势持续紧张背景下，可能对沙特沿海港口运营、能源运输和区域航运安全造成影响。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-21T14:15:41.082355+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0NIUXRQWG0yeDBkSm0zdGxPX0VmUVRQT1BwREd2dmZ6MzBaVkJVRVAtdmV2cHdGZ0VqN19IeUtQei0ta1pzRHRwSHA0NzE1NHhUMlZIUDA5MUxmblJZYzNxb3RDNWFMLU5hTjEyMExTSnllSzdoekJrOU5DRjVNX0lRSUs4Z24wUkFMVjNpMkxnbEd3SFcyTTJR?oc=5"
-  },
-  {
-    "fingerprint": "9bc2f5dee6a4268f",
-    "title": "阿联酋沙迦公路货车撞公交车造成12人死亡",
-    "summary": "BBC报道，阿联酋沙迦一条高速公路发生货车与公交车相撞事故，已造成12人死亡。该事件是阿联酋六周内第三起造成多人伤亡的道路事故，伤者情况、事故原因及是否存在进一步交通影响，仍待当地警方或政府部门确认。",
-    "source": "BBC World News",
-    "discoveredAt": "2026-12-21T12:15:32.133820+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss"
   }
 ]
