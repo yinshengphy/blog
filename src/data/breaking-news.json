@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "391d691fe228c023",
+    "title": "巴基斯坦西北部发生自杀式爆炸致数人死亡",
+    "summary": "据新华社客户端报道，巴基斯坦西北部发生自杀式爆炸，造成数人死亡。事件发生地点、具体伤亡、袭击目标及组织归属尚不明确。鉴于巴阿边境近期安全局势紧张，该事件可能加剧巴基斯坦西北部及边境地区的反恐与军事戒备，但是否与近期跨境冲突有关仍待官方调查。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-24T08:37:07.243906+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTEJ6cjJkb2czcXFlR3M1dE5wbGJmZTRRRVZkMFBMZ010eHFrVGM0ZTJpXzJhaVd5YWltUlhfMTl3NUZ5Q0Izcy0tMGtPeTVuNUM3c1Z6NTFqSDljeS11TmtWYTFtOFQzQVgxaUVGTkJ3NlJKaXdRYzVrczhRMHRzcm1yQXBiQ1pCWENqTmNnLW9IdTRyNUpILXNB?oc=5"
+  },
+  {
     "fingerprint": "d68f1738c3c22d75",
     "title": "辽宁锦州海域一渔船翻扣致7人失联",
     "summary": "辽宁锦州海域一艘渔船发生翻扣，船上7人失联。当地相关部门已开展搜救和事故处置，但目前尚无更多人员伤亡及船只翻扣原因信息，后续情况有待官方进一步通报。",
@@ -232,23 +241,5 @@
     "discoveredAt": "2026-12-21T08:38:23.398330+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "fingerprint": "183009b95f967f62",
-    "title": "伊朗一城市发生汽车爆炸并造成人员伤亡",
-    "summary": "据人民网援引相关信息，伊朗一座城市发生汽车爆炸并造成人员伤亡。现阶段尚缺乏爆炸地点、具体伤亡数字、事故原因及是否为袭击等关键信息，伊朗官方和当地安全部门后续通报将决定事件性质与影响等级。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-21T06:41:17.086423+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tdUl2SEhkU0ExQ0d0Z2hQdXBobHNFQUVCejRjN0o1clJ1Zm96RFR1SFMyQXdlZmRWLWFtVE5laVZ5NVFGM25oSUR6M1FCWEt5ZTJ3MWtMbEFLSElmNFhyQUJEYVcxTzFQcU1nNw?oc=5"
-  },
-  {
-    "fingerprint": "abeec8d0fec5955d",
-    "title": "甘肃会宁发生5.8级地震 风雪中展开抗震救灾",
-    "summary": "甘肃省白银市会宁县发生5.8级地震，当地迅速启动抗震救灾工作，在风雪天气中开展人员搜救、灾情排查、物资保障和群众安置。现有线索未披露明确人员伤亡及重大设施损毁数据，灾情规模和后续影响仍需等待官方进一步通报。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-21T06:37:51.801834+00:00",
-    "severity": "重大自然灾害",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWhBVGRCV0tmQi1WQjRPYzhWdXFRMzRadkpRcGFWdzR5WEdPNGo2czQ5RW1DRmE3b0JSUkJPUnUtS2x0RVUzNnF3MlduVkZNNnpYemJFRnpzWmNkdEtQSWU1c0Y2bkJPai03aHJud3N1STZwYl9rUzBxT3NkbG1STDVOa3lRX00zel81Zg?oc=5"
   }
 ]
