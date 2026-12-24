@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "9aba683d4e4b7cf2",
+    "title": "沙特拦截导弹和无人机，胡塞称袭击三处能源设施",
+    "summary": "在也门首都萨那遭空袭、塔伊兹战事持续之际，胡塞武装宣称对沙特三处能源设施发动袭击。沙特称成功拦截来袭导弹和无人机，但尚无独立信息证实能源设施实际受损或出现人员伤亡。事件显示也门冲突可能再次外溢至沙特境内，并引发区域能源安全担忧。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-24T04:53:26.358762+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
+  },
+  {
     "fingerprint": "e7064b6cebd3a6cf",
     "title": "山西新绛化工厂爆炸致5人失联1人轻伤",
     "summary": "山西省运城市新绛县一化工厂发生爆炸事故，最新情况显示已有5人失联、1人轻伤。此前消息称事故至少造成2人死亡，当前伤亡统计可能仍在核实更新。有关部门已开展现场搜救、风险排查和事故调查，具体爆炸原因及最终伤亡情况尚未公布。",
@@ -232,32 +241,5 @@
     "discoveredAt": "2026-12-21T05:42:27.036039+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1aFJvU2txQ0tOMndUX1VOOUxnTGRna1k3S1llZ3BLNEFsaGRhb3dIZkFBTG0wQ1E3SWIyMFNReWVhR0RJcUJQOTVoZGtPeFlHclRMQU94Nl9wOWNqRGxxUHREOTlvZw?oc=5"
-  },
-  {
-    "fingerprint": "c4054fb82afa2888",
-    "title": "黎巴嫩真主党支持者抗议政府，现场枪击致1死多人伤",
-    "summary": "据报道，黎巴嫩真主党支持者在集会抗议政府期间发生枪击，已造成至少1人死亡、多人受伤。事件涉及该国重要政治力量，可能进一步激化政府与真主党支持者之间的紧张关系。目前事发地点、枪手身份及伤亡规模尚缺乏官方和多源确认。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-21T04:00:51.438383+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkxXUHdZRDhDbjJSLXRyS211YUNSenRiUmpzWVlCLUVBVjREWHBZLTN4U01XNEFGdUV0WnMwd2FMaHctVnhXV3cxWllhWGlGS1J0U25YM3FYXzZBeEtFNGRrdk5BY3pwYm9kSmhxQ2NLejVHcjdQWUZMaWlfQThObWlqcUlncW1i?oc=5"
-  },
-  {
-    "fingerprint": "ec0e16a5c281471d",
-    "title": "伊拉克领海一艘油轮遭不明无人机袭击事件",
-    "summary": "财联社报道称，一艘油轮在伊拉克领海遭不明无人机袭击。目前尚无袭击方、无人机来源、船只受损情况及人员伤亡的权威信息，伊拉克政府或相关海事机构尚未通报。若袭击属实，可能对海湾航运、能源运输及地区安全局势造成影响。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-21T03:40:20.903877+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04ckFXc1dKZ1ZMS2pvZGNfeFYyWkt4OXp1TTJOc3FRT0ZLbU93MXhlQlhXV1FTMGVTeVJZRXQ5U2RtR1RPVnk2YQ?oc=5"
-  },
-  {
-    "fingerprint": "3a2c229a34799f62",
-    "title": "哥伦比亚中西部发生武装袭击致8人死亡5人受伤",
-    "summary": "据人民网援引相关信息报道，哥伦比亚中西部发生武装袭击，已造成8人死亡、5人受伤。袭击动机、实施者及具体地点目前尚未明确，哥伦比亚官方可能开展调查并加强当地安保。由于伤亡规模较大，该事件具有较高安全关注度，但仍需等待官方及多家媒体进一步核实。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-21T03:01:36.145397+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90NnRjQ2VOektoSG5mcVcycG9lcUtob2lJLUhJcjYxZmY1Q3ItZjV1SDFQNldmUy16b3l3S0kzUkl3anJVcndiQkdsOHpUOTR4RGVqN0FIeGRTTUc3S0pGbEpwZlNPUFBhTXlMOQ?oc=5"
   }
 ]
