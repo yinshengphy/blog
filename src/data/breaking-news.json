@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "8e8871f153d88455",
+    "title": "秦皇岛一酒吧火灾致8人遇难，员工不会灭火",
+    "summary": "国家消防救援局披露，河北秦皇岛一酒吧发生火灾后，涉事员工不会使用灭火器，未能有效扑灭初起火灾，导致火势扩大，最终造成8人遇难。事故凸显人员密集场所消防培训、应急处置和安全管理漏洞。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-24T11:28:47.725061+00:00",
+    "severity": "严重人员伤亡事故",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45LWVaTHZZeVJqYlVCZzJYS0t1bUxpVUlNQ1k5em82MElmN3Uzd0ZUaE9kcTV6S0wyd2hXTXhYdVhwLUVaLV8wSFFxWDZvaGxEWTdKM2Ntc1VuRkpkWG51Vg?oc=5"
+  },
+  {
     "fingerprint": "be42b4992c65c987",
     "title": "乌克兰称首枚国产FP-7弹道导弹取得突破",
     "summary": "乌克兰总统泽连斯基宣布，乌方首款自主生产的FP-7弹道导弹取得成功。该消息显示乌克兰正推进弹道导弹国产化，可能提升其远程打击与威慑能力。不过，射程、制导、产能、部署状态及是否已投入实战等关键技术信息尚未公开，仍需进一步核实。",
@@ -232,14 +241,5 @@
     "discoveredAt": "2026-12-21T12:15:32.133820+00:00",
     "severity": "严重人员伤亡事故",
     "link": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "fingerprint": "261ced6b9d8e5389",
-    "title": "乌国防部长证实乌军袭击克里米亚大桥",
-    "summary": "乌克兰国防部长证实，乌军已对克里米亚大桥发动袭击。该桥是连接俄罗斯本土与克里米亚的重要交通和军事补给通道，事件具有较高战略与政治敏感性，可能引发俄乌双方新一轮报复行动。目前人员伤亡、桥梁受损程度及交通影响尚未获得多源独立确认。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-21T09:27:17.990376+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VdDB4U0tKRFFTV0NocjY1MU5kS0F0YWFSMkkyTVR0U3UyMEc1Zld0WjRFQ0YwanhZblh3Vk8zUzlacWxRUEN6ZnQxVk5JeHVINzd2TTVnSGNmdVZtN0s3WTVNdFFSTjYzYUtneDhuVDQ?oc=5"
   }
 ]
