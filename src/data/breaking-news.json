@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "979c2eb85ac47e80",
+    "title": "阿富汗称对巴基斯坦发动报复性空袭",
+    "summary": "阿富汗方面称，为回应此前与巴基斯坦有关的军事行动，已发动报复性空袭。该消息意味着两国边境对抗可能升级，但目前缺乏关于空袭时间、具体目标、行动规模及人员伤亡的独立信息，仍需等待双方官方声明和多源报道确认。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-24T05:45:00.308014+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14dWRpYjNMUjgyX2d1anMtcXlPdmRwSk8wV1doSlZwaFZ3WFZINGVERWVRbmxsRnNiUUhHSDBlVHVRUjJMUWdGUXF3eGxabDFjZkNMQlZyRkJXVWxVNGoyV3ZyNV9kWTlT?oc=5"
+  },
+  {
     "fingerprint": "9aba683d4e4b7cf2",
     "title": "沙特拦截导弹和无人机，胡塞称袭击三处能源设施",
     "summary": "在也门首都萨那遭空袭、塔伊兹战事持续之际，胡塞武装宣称对沙特三处能源设施发动袭击。沙特称成功拦截来袭导弹和无人机，但尚无独立信息证实能源设施实际受损或出现人员伤亡。事件显示也门冲突可能再次外溢至沙特境内，并引发区域能源安全担忧。",
@@ -232,14 +241,5 @@
     "discoveredAt": "2026-12-21T06:37:51.801834+00:00",
     "severity": "重大自然灾害",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWhBVGRCV0tmQi1WQjRPYzhWdXFRMzRadkpRcGFWdzR5WEdPNGo2czQ5RW1DRmE3b0JSUkJPUnUtS2x0RVUzNnF3MlduVkZNNnpYemJFRnpzWmNkdEtQSWU1c0Y2bkJPai03aHJud3N1STZwYl9rUzBxT3NkbG1STDVOa3lRX00zel81Zg?oc=5"
-  },
-  {
-    "fingerprint": "d433f6886fb1f94a",
-    "title": "沙特称吉赞近海海上平台遭胡塞武装袭击",
-    "summary": "沙特主导联军称，位于吉赞省近海的一处海上平台遭胡塞武装袭击。通报暂未公布袭击方式、人员伤亡及设施损毁情况，胡塞方面是否承认或公布细节也有待确认。事件发生在红海及其周边安全局势持续紧张背景下，可能推高沙特南部海域、能源设施及区域航运风险。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-21T05:42:27.036039+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1aFJvU2txQ0tOMndUX1VOOUxnTGRna1k3S1llZ3BLNEFsaGRhb3dIZkFBTG0wQ1E3SWIyMFNReWVhR0RJcUJQOTVoZGtPeFlHclRMQU94Nl9wOWNqRGxxUHREOTlvZw?oc=5"
   }
 ]
