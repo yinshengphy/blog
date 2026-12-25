@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "fc128cb662ee43a4",
+    "title": "芬兰称击落疑似俄罗斯武装巡航导弹",
+    "summary": "芬兰称其军方可能击落一枚俄罗斯武装巡航导弹，随后召见俄罗斯驻芬兰大使。芬兰总统表示，暂无证据表明芬兰是被蓄意攻击目标。事件涉及俄方武器疑似进入芬兰方向，虽暂无人员伤亡报告，但可能加剧芬俄紧张及北约北翼安全压力。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-25T15:25:35.719997+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+  },
+  {
     "fingerprint": "1c9f30ebc4585442",
     "title": "刚果（金）首都洪灾致115人死亡，多因墙体坍塌",
     "summary": "刚果（金）首都金沙萨近日遭遇严重洪灾，官方官员称灾害已造成115人死亡，主要死因包括房屋或围墙坍塌等。受持续降雨和排水能力不足影响，城市多地可能出现积水、交通中断及住房受损，具体受灾范围和伤亡数字仍待进一步核实。",
@@ -232,32 +241,5 @@
     "discoveredAt": "2026-12-22T15:45:52.880787+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "fingerprint": "61dd878ef879975a",
-    "title": "塞尔维亚军工厂爆炸事故遇难人数升至20人",
-    "summary": "据新华网客户端报道，塞尔维亚一座军工厂发生爆炸事故，遇难人数已升至20人，属于重大人员伤亡事故。目前公开信息尚未说明具体厂址、爆炸原因、受伤人数及是否存在失联人员，后续需关注塞尔维亚政府和救援部门通报。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-22T11:39:23.032734+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS1pWNGVyUXltbFo3U01iWlJFNW1aOHVCLUtvcGliVURldmtWY05BbWs5aVpSUUo3SC1Mb2JHNk9Udk03SWJlb19GZzFxTFpHSE4wTmdZZS16ZzdaQ0hKXzJ5b1lUSmp3YjNaZ0N0MTRXWWUxcVFWMHdvdUJoSG1CQ0xvUmExOFMzMW5Sa0RZYXNhcm80cVJIN293?oc=5"
-  },
-  {
-    "fingerprint": "8ac2ef27ba20aa23",
-    "title": "厄瓜多尔马纳维省泥石流致20人死亡",
-    "summary": "据新闻线索，厄瓜多尔马纳维省发生泥石流灾害，死亡人数已升至20人。该事件属于造成重大人员伤亡的自然灾害，后续仍需关注搜救进展、失联及受伤人数变化，以及灾害对当地交通、居民安置和基础设施的影响。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-22T08:27:49.993423+00:00",
-    "severity": "重大自然灾害",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUw4Umd3ZnhiUlpYS3JxclBJX1FGQzF0N3ZfTDREaThCMlQtTlk5UGJRdTlzYjBmTGlLVW5LWmhhNDcwOEZjaXNlRjFzRE5rSHZLU2dFem1GN2dwZXVfX0dBVFhTZ1d0TUxDM01YZzVrQXJtVndXeFZ2R2xWamZIUC1jbnA2NGdO?oc=5"
-  },
-  {
-    "fingerprint": "2cfa492eac852be2",
-    "title": "苏丹西南部无人机袭击致43人死亡，冲突加剧",
-    "summary": "据中国新闻网报道，苏丹西南部发生无人机袭击，已造成至少43人死亡。由于目前缺乏袭击地点、实施方、目标及伤者人数等细节，事件仍待苏丹官方或更多独立媒体确认。若消息属实，表明苏丹冲突烈度和无人机使用规模持续上升，可能加剧当地人道主义危机。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-22T02:40:23.474329+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HYWJYel9ZNTMwNXhHNVZ3UVpVV1pVSkZPM0UzTVVHc0RpU0l2dFBpWXJXZ09nTmtQVHctMk5tT3lSanpmUmtXY21WQ2hxcTQtaXFNajVMNXJsV1V1RDBJTFlYbV9xUGNF?oc=5"
   }
 ]
