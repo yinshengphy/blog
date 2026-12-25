@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "65b056d7d1a6669f",
+    "title": "乌克兰首都基辅传出爆炸声，疑与空袭有关",
+    "summary": "央广网援引相关消息称，乌克兰首都基辅出现爆炸声。事件可能与当地防空行动或空袭有关，但目前缺乏爆炸位置、袭击方式及损失情况等细节，乌克兰官方尚未发布完整通报，后续需关注防空警报、当地政府及多家国际媒体消息。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-25T23:09:30.842248+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fVGxDM1pMZ1dvMDVFYlpEUERyeU1PNVRudERDanVlS05vXzQwbEhqMlFsdUV5Mi1VWkdRTFM2b016ZlZLeWo5T0xQUGpnaFBqMnNIY1k0OThuX1NjeVFGdUJXVDVBLWtMYjNiVGI5SEUzU3VqOVE?oc=5"
+  },
+  {
     "fingerprint": "fc128cb662ee43a4",
     "title": "芬兰称击落疑似俄罗斯武装巡航导弹",
     "summary": "芬兰称其军方可能击落一枚俄罗斯武装巡航导弹，随后召见俄罗斯驻芬兰大使。芬兰总统表示，暂无证据表明芬兰是被蓄意攻击目标。事件涉及俄方武器疑似进入芬兰方向，虽暂无人员伤亡报告，但可能加剧芬俄紧张及北约北翼安全压力。",
@@ -196,50 +205,5 @@
     "discoveredAt": "2026-12-23T00:31:45.279097+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
-  },
-  {
-    "fingerprint": "d43f2ec5903039b4",
-    "title": "乌克兰称国产新型弹道导弹首次成功击中俄方目标",
-    "summary": "BBC报道称，乌克兰总统泽连斯基宣布，乌方自主研发的新型弹道导弹首次成功命中俄罗斯目标。乌方尚未公开目标位置、导弹型号、射程及损失详情，俄方也未作权威确认。若消息属实，将标志乌克兰远程精确打击能力出现重要突破，并可能扩大俄乌战场纵深打击范围。",
-    "source": "BBC World News",
-    "discoveredAt": "2026-12-22T20:36:26.968936+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "fingerprint": "64d8c5be894de986",
-    "title": "秘鲁山体滑坡卷走多辆车致至少23人死亡",
-    "summary": "半岛电视台英文报道，秘鲁发生山体滑坡，多辆车辆被卷入河中，至少23人死亡。这是该国两周内遭遇的第二起重大滑坡灾害，初步认为与厄尔尼诺相关强降雨有关。当地救援、失联人员搜寻及灾情核实仍在进行。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-22T20:23:40.665465+00:00",
-    "severity": "特大自然灾害",
-    "link": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss"
-  },
-  {
-    "fingerprint": "43fb7ae8c5a884b8",
-    "title": "胡塞称沙特空袭致18人死亡并发动袭击回应",
-    "summary": "也门胡塞武装指责沙特空袭造成18人死亡，并宣布已发动袭击回应。相关伤亡数字、袭击地点及胡塞反击目标目前主要来自胡塞方面表述，尚待沙特官方及国际媒体进一步核实。若消息属实，或导致也门冲突及红海地区紧张局势升级。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-22T16:37:24.417003+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV00xcGNoOXJqRkw5b0N3R1NZUVhhN3I2YWpkWWczcnFSTFpkNHdUTmlIS3NaOWREU0p4b19MVjUyWXpXVE9iY3dxMG9pMVlNUEF6MEN2ZWE2MGUwSmNxZGFrS2ZyS2VyRkNTaDBiZGNfYVVVY3Z2OHhzbkFaYmViZ1FkcWQ0TDNVc0ZBZ1ZYYTE2VXc1RUwtYjJn?oc=5"
-  },
-  {
-    "fingerprint": "7030bd7c0e36d7ce",
-    "title": "印度煤矿爆炸致36人死亡、58人失踪，家属抗议救援延误",
-    "summary": "印度一处煤矿发生爆炸，政府确认目前有58人失踪、36具遗体被发现。遇难和失踪人员家属因救援延误与政府发生冲突，事故再次引发社会要求停止私营部门参与煤矿开采、强化安全监管的呼声。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-22T16:11:49.331952+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss"
-  },
-  {
-    "fingerprint": "253977991ec8dd55",
-    "title": "俄乌加大桥梁袭击力度 乌称成功发射国产弹道导弹",
-    "summary": "BBC报道称，俄乌在首次圣诞停火前加大对桥梁的袭击，相关行动或意在切断对方后勤与兵力调动。乌克兰同时宣布成功发射新型国产弹道导弹，显示其远程打击能力持续提升。具体袭击地点、损毁程度及伤亡情况仍待俄乌官方或多方信源进一步确认。",
-    "source": "BBC World News",
-    "discoveredAt": "2026-12-22T15:45:52.880787+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
   }
 ]
