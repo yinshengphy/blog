@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "e8bb3dca55687220",
+    "title": "圣诞停火结束后俄军袭击基辅致1死13伤",
+    "summary": "美国之音报道称，圣诞停火结束后，俄军以导弹和无人机袭击乌克兰首都基辅，造成至少1人死亡、13人受伤。袭击或波及关键基础设施。该事件显示俄乌冲突在短暂停火后迅速恢复高强度远程打击，基辅及乌克兰能源设施面临持续风险。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-26T20:46:48.208381+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0twUTZfUVQ0cTFrbUlTM2ZVMEdyOHFFWVRESW9XZ3QtQnZIS3Y5Q0NVZmFqNGtnOUs1cEFuM053bXpWODluLWZ6RURKemlfOWg3bnM3V244Z0Zjb0RLMmVXQjFzbzNXZXo4U0NabFUzUmtibzhHLXZZZUIyeTBzbzlFUTdKcHE3NGJvREk1Y3pDaEFwZmpUcWxqeEU0X1F4UnZoaDVMck1vRXd4M2tHVGpIR3XSAbcBQVVfeXFMTlQwcjViUXItZmpIN0lfVTA5WFBNQXFWODZXbEpmdzk4U3BRRjZqZkJxVEpnWVA2UXEzMkxUczY1R1dqRmhQNWgyNXNPWmdWa3JUaTBZWXNha3FNdklLejEySWctRnh3TmtNczVSNVBRaWRITFo2WjJwWnJkNkIweWZSaTh1SVdqTi1zMlozWllQMEtGbTM2cVRpNlZFYWZlX0Z2aXpOXzh6MmtYRnJPdmZiRms2VnRz?oc=5"
+  },
+  {
     "fingerprint": "9bed6accdea25337",
     "title": "乌克兰指责俄罗斯向基辅电站发射朝鲜导弹",
     "summary": "乌克兰称俄罗斯向基辅电力设施发射朝鲜导弹，并警告俄方正在储备武器，可能于年底前发动新一轮大规模导弹袭击。相关指控及导弹来源仍待官方和多方独立核实，暂无明确伤亡报告。",
@@ -214,14 +223,5 @@
     "discoveredAt": "2026-12-24T02:14:20.536099+00:00",
     "severity": "严重人员伤亡事故",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MVmxITmtQLVowQ3BmZUI4ZFE1Y3V2cENQYi1xRjJJQnExZEJoeG9zdTRaY0g2dHdCTndFRkduS3lOS0JzRm1VNk0yY09Fcl9WdC1mQ2tfM1dUbUR3MWRDYmlmWlFFSVRM?oc=5"
-  },
-  {
-    "fingerprint": "a71b3632a53b4bcd",
-    "title": "秘鲁南部圣加班山体滑坡致34人死亡逾百人受伤",
-    "summary": "秘鲁南部普诺大区圣加班发生山体滑坡，已造成至少34人死亡、100多人受伤。这是秘鲁一周内发生的第二起致命滑坡事件，灾区救援、道路通行和后续搜救情况仍在确认中。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-23T20:00:57.813439+00:00",
-    "severity": "特大自然灾害",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss"
   }
 ]
