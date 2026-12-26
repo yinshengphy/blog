@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "e5de4f81b2ccb3a0",
+    "title": "芬兰指责俄罗斯再次侵犯领空并调查事件",
+    "summary": "芬兰国防部长指责俄罗斯发生新的疑似领空侵犯事件。该消息发布在芬兰数日前击落一枚疑似导弹之后，芬方已展开调查并强调高度重视。当前尚无人员伤亡和损失报告，侵入目标、持续时间及是否确由俄方实施仍待进一步核实，但事件可能推高芬俄边境及北欧空域的军事紧张度。",
+    "source": "BBC World News",
+    "discoveredAt": "2026-12-26T14:08:36.481892+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "fingerprint": "3fbfd87b5be80442",
     "title": "伊朗称霍尔木兹海峡以西两艘油轮发生爆炸",
     "summary": "伊朗通报称，霍尔木兹海峡以西海域发生两起油轮爆炸事件，但尚缺乏关于涉事船只、爆炸原因、人员伤亡及是否涉及袭击的独立信息。事件发生在全球重要能源运输通道附近，可能引发航运风险上升和地区安全局势进一步紧张。",
@@ -223,14 +232,5 @@
     "discoveredAt": "2026-12-23T17:05:18.466137+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "fingerprint": "6cb45b4207feda9c",
-    "title": "乌克兰首都基辅发生爆炸，市长称遭导弹袭击",
-    "summary": "据上观援引相关消息，乌克兰首都基辅发生爆炸，市长称遭导弹袭击。当前尚无明确伤亡、建筑受损及袭击范围信息，事件仍待乌克兰中央政府、军方及多家国际媒体进一步核实。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-23T13:48:16.628164+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPQUZ3cFF5bzhpSHZVd3pxd3lrN2NMZDcwYUF1ZzZRUVRvakUxQkttdjd0U3BWaU5VU29rWkkwMXVIbk8yYTQzZkZDbnl1bHdQSDQ1anNuMTh3Zw?oc=5"
   }
 ]
