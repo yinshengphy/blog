@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "ff28accba9394944",
+    "title": "刚果（金）埃博拉疫情死亡人数已突破7000人",
+    "summary": "半岛电视台报道称，刚果（金）埃博拉疫情累计死亡人数已突破7000人，病死率超过50%。世界卫生组织警告，东部地区持续武装冲突严重妨碍疫情监测、接触者追踪、隔离和医疗救治，可能进一步扩大公共卫生危机。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-26T11:59:36.858856+00:00",
+    "severity": "重大公共卫生事件",
+    "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
+  },
+  {
     "fingerprint": "dfc4db15298b46d1",
     "title": "胡塞武装称沙特军方对也门两座港口发动空袭",
     "summary": "胡塞武装旗下媒体称，沙特军方对也门两座港口发动空袭，目前尚不清楚具体港口、袭击规模及人员伤亡情况。相关消息仅来自冲突一方，尚未获沙特、也门官方或国际主流媒体独立确认，需警惕信息战和旧闻重传。",
@@ -205,14 +214,5 @@
     "discoveredAt": "2026-12-23T13:48:16.628164+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPQUZ3cFF5bzhpSHZVd3pxd3lrN2NMZDcwYUF1ZzZRUVRvakUxQkttdjd0U3BWaU5VU29rWkkwMXVIbk8yYTQzZkZDbnl1bHdQSDQ1anNuMTh3Zw?oc=5"
-  },
-  {
-    "fingerprint": "c4607fd78e931c51",
-    "title": "巴基斯坦空袭阿富汗境内目标 阿方称有平民伤亡",
-    "summary": "巴基斯坦 reportedly 对阿富汗境内目标发动空袭，称打击恐怖分子；阿方指认袭击造成平民伤亡。当前具体地点、伤亡规模及行动目标仍待进一步核实，事件或推动巴阿关系和边境安全局势进一步恶化。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-23T10:08:54.706906+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RSXhsWXphREp4RzJ6anhWdUM3SGhOZV91RmxtUWNIMmZQd1U5dUFSZzFvdHdlbUpVWVBwb2d1OVRwZ1AyUGd2MlhSVnhfcnhpVFgxTmcyQUdyaWVjUE1xNk5CS3RSeXpz?oc=5"
   }
 ]
