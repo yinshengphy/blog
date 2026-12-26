@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "8373be200f54d946",
+    "title": "也门战事升级，利雅得遭导弹残骸袭击致两名女性死亡",
+    "summary": "半岛电视台报道，也门战斗重新升级期间，导弹残骸落入沙特首都利雅得，造成两名女性死亡。这是利雅得自去年10月以来首次出现冲突相关死亡事件，表明也门战事影响范围扩大，沙特本土安全风险及地区升级担忧同步上升。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-26T18:10:07.335050+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+  },
+  {
     "fingerprint": "e5de4f81b2ccb3a0",
     "title": "芬兰指责俄罗斯再次侵犯领空并调查事件",
     "summary": "芬兰国防部长指责俄罗斯发生新的疑似领空侵犯事件。该消息发布在芬兰数日前击落一枚疑似导弹之后，芬方已展开调查并强调高度重视。当前尚无人员伤亡和损失报告，侵入目标、持续时间及是否确由俄方实施仍待进一步核实，但事件可能推高芬俄边境及北欧空域的军事紧张度。",
@@ -205,32 +214,5 @@
     "discoveredAt": "2026-12-23T20:00:57.813439+00:00",
     "severity": "特大自然灾害",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss"
-  },
-  {
-    "fingerprint": "4685228d54c418fd",
-    "title": "俄军空袭基辅致5人死亡，乌首都再遭导弹袭击",
-    "summary": "据京报网援引相关消息，乌克兰首都基辅遭到空袭，已造成至少5人死亡。该事件与数小时前基辅发生爆炸、遭导弹袭击的报道相关，但伤亡数字出现扩大，表明袭击影响较为严重。具体袭击方式、受伤人数及设施损毁情况仍待乌克兰官方和国际主流媒体进一步核实。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-23T17:40:49.853425+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RV2l2bEwwelRidHNjLWlocUUyQW05YUZYQXJxbnlZbm0zbnlMd1M2ak1lZnJzcW1BYk9GeEp6YVlDMkxqSmpEZjMtU1FKcHNRdDk5eFVaNE93aDZtdzVCWHotYldFZkpQYWxZS0J0dVRtUQ?oc=5"
-  },
-  {
-    "fingerprint": "eddffc5cb2663af7",
-    "title": "山西新绛一化工厂爆炸已致至少2人死亡",
-    "summary": "新华网报道，山西省运城市新绛县一化工厂发生爆炸，目前至少造成2人死亡。事故现场处置和人员搜救工作正在进行，是否有更多人员伤亡、爆炸具体原因及对周边环境和生产设施的影响，仍等待进一步官方通报。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-23T17:11:55.090675+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pU2dlRkJhVDdIeVc0Vlk4aDdLSm8zVEw4NG42c2ltS2hMMTh5cFNubFFNY09ld3dPUjFJVlpwMFpOUU1aTXgydmhoYnVhWkhoOEVWaktaUzJMdDR1Z1BFam42ZjZ2ZnZoVjVOZmg5UVpJeUpsWW5idFNWbENjalU?oc=5"
-  },
-  {
-    "fingerprint": "b49ee642f9a2a6b3",
-    "title": "芬兰称击落一架越境不明无人目标",
-    "summary": "芬兰方面表示，一不明无人目标越过俄芬东部边境后遭击落，目标可能为无人机或导弹。官员暂未认定其是否由俄罗斯发射。事件虽未报告伤亡，但涉及北约成员国边境空域遭侵入，可能加剧芬兰与俄罗斯之间的安全紧张局势。",
-    "source": "BBC World News",
-    "discoveredAt": "2026-12-23T17:05:18.466137+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
   }
 ]
