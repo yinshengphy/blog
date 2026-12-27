@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "4088bdfd5262b7a5",
+    "title": "以军公布南部叙利亚致命空袭画面并称击毙一人",
+    "summary": "以色列军方周日公布一段空袭画面，称其战机在叙利亚南部发动打击并击毙一名人员。以军未公开目标身份及行动具体地点，伤亡情况也有待进一步核实。此次行动显示以色列仍在叙利亚境内维持军事打击态势，可能引发相关武装或叙方反应，增加地区冲突外溢风险。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-27T04:32:04.133205+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
+  },
+  {
     "fingerprint": "e8bb3dca55687220",
     "title": "圣诞停火结束后俄军袭击基辅致1死13伤",
     "summary": "美国之音报道称，圣诞停火结束后，俄军以导弹和无人机袭击乌克兰首都基辅，造成至少1人死亡、13人受伤。袭击或波及关键基础设施。该事件显示俄乌冲突在短暂停火后迅速恢复高强度远程打击，基辅及乌克兰能源设施面临持续风险。",
@@ -214,14 +223,5 @@
     "discoveredAt": "2026-12-24T04:53:26.358762+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
-  },
-  {
-    "fingerprint": "e7064b6cebd3a6cf",
-    "title": "山西新绛化工厂爆炸致5人失联1人轻伤",
-    "summary": "山西省运城市新绛县一化工厂发生爆炸事故，最新情况显示已有5人失联、1人轻伤。此前消息称事故至少造成2人死亡，当前伤亡统计可能仍在核实更新。有关部门已开展现场搜救、风险排查和事故调查，具体爆炸原因及最终伤亡情况尚未公布。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-24T02:14:20.536099+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MVmxITmtQLVowQ3BmZUI4ZFE1Y3V2cENQYi1xRjJJQnExZEJoeG9zdTRaY0g2dHdCTndFRkduS3lOS0JzRm1VNk0yY09Fcl9WdC1mQ2tfM1dUbUR3MWRDYmlmWlFFSVRM?oc=5"
   }
 ]
