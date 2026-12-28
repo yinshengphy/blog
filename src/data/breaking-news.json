@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "c6fe5a9c1b7ae3ff",
+    "title": "俄军袭击乌克兰致8死，普京承认导弹误入芬兰",
+    "summary": "半岛电视台报道，俄罗斯新一轮袭击导致乌克兰至少8人死亡。俄罗斯总统普京向芬兰总统确认，一枚巡航导弹上周曾进入芬兰领空，并称属于“非故意”事件。事件叠加俄乌战场伤亡与北约成员国空域遭侵入，显著增加地区安全紧张及误判升级风险，但相关细节仍待芬兰、乌克兰及北约官方进一步核实。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-28T18:34:55.480059+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+  },
+  {
     "fingerprint": "daa551ff2b2509a2",
     "title": "美国加州圣华金县锡克教寺庙枪击致六人受伤",
     "summary": "据半岛电视台英文报道，美国加利福尼亚州圣华金县一处锡克教寺庙发生枪击，造成六人受伤。警方处置、枪手是否被捕、案件动机以及伤者具体伤势目前均未获官方完整说明，事件可能引发当地宗教场所安保升级。",
@@ -223,14 +232,5 @@
     "discoveredAt": "2026-12-25T23:09:30.842248+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fVGxDM1pMZ1dvMDVFYlpEUERyeU1PNVRudERDanVlS05vXzQwbEhqMlFsdUV5Mi1VWkdRTFM2b016ZlZLeWo5T0xQUGpnaFBqMnNIY1k0OThuX1NjeVFGdUJXVDVBLWtMYjNiVGI5SEUzU3VqOVE?oc=5"
-  },
-  {
-    "fingerprint": "fc128cb662ee43a4",
-    "title": "芬兰称击落疑似俄罗斯武装巡航导弹",
-    "summary": "芬兰称其军方可能击落一枚俄罗斯武装巡航导弹，随后召见俄罗斯驻芬兰大使。芬兰总统表示，暂无证据表明芬兰是被蓄意攻击目标。事件涉及俄方武器疑似进入芬兰方向，虽暂无人员伤亡报告，但可能加剧芬俄紧张及北约北翼安全压力。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-25T15:25:35.719997+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
   }
 ]
