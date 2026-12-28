@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "8e432b2edce23678",
+    "title": "伊朗称击落美国无人机 霍尔木兹海峡两艘油轮起火",
+    "summary": "伊朗方面称其击落美国无人机，且两艘油轮在霍尔木兹海峡触雷后起火，相关说法尚待美国及其他权威渠道确认。与此同时，黎巴嫩贝鲁特海伊马迪传出爆炸，正值真主党支持者抗议期间。事件涉及美伊军事对抗、关键能源航道安全及黎巴嫩局势，可能引发地区冲突和国际油价波动。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-28T00:59:03.953787+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss"
+  },
+  {
     "fingerprint": "a819401c24b41af8",
     "title": "胡塞称沙特空袭也门多地致11人死亡",
     "summary": "据胡塞武装媒体消息，沙特对也门多地实施空袭，造成至少11人死亡。新华网客户端对该消息进行转述，但目前主要依据胡塞方面信息，沙特官方尚未确认，遇袭地点、伤亡构成及空袭背景仍待进一步核实。事件发生在胡塞近期发射导弹和无人机之后，或显示也门冲突出现新一轮相互打击升级。",
@@ -187,14 +196,5 @@
     "discoveredAt": "2026-12-25T15:25:35.719997+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
-  },
-  {
-    "fingerprint": "1c9f30ebc4585442",
-    "title": "刚果（金）首都洪灾致115人死亡，多因墙体坍塌",
-    "summary": "刚果（金）首都金沙萨近日遭遇严重洪灾，官方官员称灾害已造成115人死亡，主要死因包括房屋或围墙坍塌等。受持续降雨和排水能力不足影响，城市多地可能出现积水、交通中断及住房受损，具体受灾范围和伤亡数字仍待进一步核实。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-25T00:24:22.161591+00:00",
-    "severity": "特大自然灾害",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OQnQ0a0lwTXVpck1XTHRCNnBJcjMxaUlZZTRmZWtWY2pXRVFTNzdaeXB4SU92YmV4bXpaczh0aEVmY3JoeU5aeTRqaGU2OTBWVG03dHhTYzRVT0lwVElkM1YxSFlIYnlCdl9jdXFnSlo5bHc?oc=5"
   }
 ]
