@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "d6011077ea8e8f12",
+    "title": "美国加州锡克教寺庙遭针对性枪击致1死5伤",
+    "summary": "美国加利福尼亚州圣华金县弗伦奇营一处锡克教寺庙发生针对性枪击，造成1人死亡、5人受伤。当地 authorities 已将事件定性为孤立案件，暂无迹象表明存在持续威胁。该案是在此前同一寺庙枪击伤人事件基础上的最新伤亡确认，死亡人数的出现显著提升事件严重性。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-28T23:32:22.177388+00:00",
+    "severity": "严重人员伤亡事故",
+    "link": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss"
+  },
+  {
     "fingerprint": "c6fe5a9c1b7ae3ff",
     "title": "俄军袭击乌克兰致8死，普京承认导弹误入芬兰",
     "summary": "半岛电视台报道，俄罗斯新一轮袭击导致乌克兰至少8人死亡。俄罗斯总统普京向芬兰总统确认，一枚巡航导弹上周曾进入芬兰领空，并称属于“非故意”事件。事件叠加俄乌战场伤亡与北约成员国空域遭侵入，显著增加地区安全紧张及误判升级风险，但相关细节仍待芬兰、乌克兰及北约官方进一步核实。",
@@ -223,14 +232,5 @@
     "discoveredAt": "2026-12-26T03:44:02.343770+00:00",
     "severity": "特大自然灾害",
     "link": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss"
-  },
-  {
-    "fingerprint": "65b056d7d1a6669f",
-    "title": "乌克兰首都基辅传出爆炸声，疑与空袭有关",
-    "summary": "央广网援引相关消息称，乌克兰首都基辅出现爆炸声。事件可能与当地防空行动或空袭有关，但目前缺乏爆炸位置、袭击方式及损失情况等细节，乌克兰官方尚未发布完整通报，后续需关注防空警报、当地政府及多家国际媒体消息。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-25T23:09:30.842248+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fVGxDM1pMZ1dvMDVFYlpEUERyeU1PNVRudERDanVlS05vXzQwbEhqMlFsdUV5Mi1VWkdRTFM2b016ZlZLeWo5T0xQUGpnaFBqMnNIY1k0OThuX1NjeVFGdUJXVDVBLWtMYjNiVGI5SEUzU3VqOVE?oc=5"
   }
 ]
