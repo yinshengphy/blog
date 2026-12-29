@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "12a55bb38975c9d2",
+    "title": "尼日利亚机场附近一架飞机坠毁致四人死亡",
+    "summary": "英国广播公司援引尼日利亚方面消息称，一架飞机周一在该国一处机场附近坠毁，四人遇难，其中包括一名乌克兰飞行员；救援人员发现一名幸存者。涉事机场、飞机机型、航班性质及事故原因目前尚未完全公布，后续需等待尼日利亚航空与安全部门进一步通报。",
+    "source": "BBC World News",
+    "discoveredAt": "2026-12-29T08:48:41.770457+00:00",
+    "severity": "严重人员伤亡事故",
+    "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
     "fingerprint": "4103fbcc1eb8be2a",
     "title": "联合国警告苏丹埃塞边境战事令人震惊数千人逃离",
     "summary": "联合国就苏丹靠近埃塞俄比亚边境地区的激烈战斗发出警告，称当地出现令人担忧的伤亡报告，数千人被迫逃离。当前具体伤亡数字和战斗责任方尚未完全明确，但局势可能进一步恶化苏丹人道危机，并增加难民跨境流动及地区冲突外溢风险。",
@@ -214,14 +223,5 @@
     "discoveredAt": "2026-12-26T11:59:36.858856+00:00",
     "severity": "重大公共卫生事件",
     "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
-  },
-  {
-    "fingerprint": "dfc4db15298b46d1",
-    "title": "胡塞武装称沙特军方对也门两座港口发动空袭",
-    "summary": "胡塞武装旗下媒体称，沙特军方对也门两座港口发动空袭，目前尚不清楚具体港口、袭击规模及人员伤亡情况。相关消息仅来自冲突一方，尚未获沙特、也门官方或国际主流媒体独立确认，需警惕信息战和旧闻重传。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-26T05:52:57.783717+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oT0dGc1oyWEtCOGw1emRGV3ZJS0hFRmFtTmNCWHhGOUtiZVNqUjdtbnFxeDFmMVdVR2tNdi01NGJwVDVnOTI4WExndVFJOTlKQlpjYTRGWVgzVWJKQzdLWWhwV2IxQQ?oc=5"
   }
 ]
