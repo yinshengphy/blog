@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "6bf0dbef0e9232b4",
+    "title": "胡塞称袭击沙特能源设施并警告红海港口",
+    "summary": "胡塞武装宣称对沙特能源设施发动袭击，并警告红海港口面临进一步行动；沙特领导的联军回应称已打击也门境内胡塞弹道导弹和无人机制造设施。双方说法尚待官方及多源核实，事件显示也门冲突正向沙特能源与红海航运节点扩大。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-30T02:51:19.174514+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
+  },
+  {
     "fingerprint": "3ea87e663732f869",
     "title": "阿富汗官员称巴基斯坦新一轮空袭致12人死亡，多为妇女儿童",
     "summary": "美联社报道，阿富汗官员称巴基斯坦新一轮空袭造成12人死亡，死者多数为妇女和儿童。相关伤亡情况及空袭具体地点尚待更多独立信源和官方通报确认。事件涉及两国边境军事冲突，可能推动紧张局势升级。",
@@ -196,32 +205,5 @@
     "discoveredAt": "2026-12-27T04:32:04.133205+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
-  },
-  {
-    "fingerprint": "e8bb3dca55687220",
-    "title": "圣诞停火结束后俄军袭击基辅致1死13伤",
-    "summary": "美国之音报道称，圣诞停火结束后，俄军以导弹和无人机袭击乌克兰首都基辅，造成至少1人死亡、13人受伤。袭击或波及关键基础设施。该事件显示俄乌冲突在短暂停火后迅速恢复高强度远程打击，基辅及乌克兰能源设施面临持续风险。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-26T20:46:48.208381+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0twUTZfUVQ0cTFrbUlTM2ZVMEdyOHFFWVRESW9XZ3QtQnZIS3Y5Q0NVZmFqNGtnOUs1cEFuM053bXpWODluLWZ6RURKemlfOWg3bnM3V244Z0Zjb0RLMmVXQjFzbzNXZXo4U0NabFUzUmtibzhHLXZZZUIyeTBzbzlFUTdKcHE3NGJvREk1Y3pDaEFwZmpUcWxqeEU0X1F4UnZoaDVMck1vRXd4M2tHVGpIR3XSAbcBQVVfeXFMTlQwcjViUXItZmpIN0lfVTA5WFBNQXFWODZXbEpmdzk4U3BRRjZqZkJxVEpnWVA2UXEzMkxUczY1R1dqRmhQNWgyNXNPWmdWa3JUaTBZWXNha3FNdklLejEySWctRnh3TmtNczVSNVBRaWRITFo2WjJwWnJkNkIweWZSaTh1SVdqTi1zMlozWllQMEtGbTM2cVRpNlZFYWZlX0Z2aXpOXzh6MmtYRnJPdmZiRms2VnRz?oc=5"
-  },
-  {
-    "fingerprint": "9bed6accdea25337",
-    "title": "乌克兰指责俄罗斯向基辅电站发射朝鲜导弹",
-    "summary": "乌克兰称俄罗斯向基辅电力设施发射朝鲜导弹，并警告俄方正在储备武器，可能于年底前发动新一轮大规模导弹袭击。相关指控及导弹来源仍待官方和多方独立核实，暂无明确伤亡报告。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-26T19:11:08.671198+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
-  },
-  {
-    "fingerprint": "8373be200f54d946",
-    "title": "也门战事升级，利雅得遭导弹残骸袭击致两名女性死亡",
-    "summary": "半岛电视台报道，也门战斗重新升级期间，导弹残骸落入沙特首都利雅得，造成两名女性死亡。这是利雅得自去年10月以来首次出现冲突相关死亡事件，表明也门战事影响范围扩大，沙特本土安全风险及地区升级担忧同步上升。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-26T18:10:07.335050+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
   }
 ]
