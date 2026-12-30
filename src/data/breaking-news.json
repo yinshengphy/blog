@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "12e7a379ff70fdc1",
+    "title": "土耳其称俄制凯旋防空导弹系统已离境",
+    "summary": "半岛电视台报道称，土耳其称俄制S-400防空系统已经离境，安卡拉计划通过转移系统所有权，消除美国此前因其采购俄制装备而暂停F-35项目的主要障碍。该动向可能推动土耳其重返F-35项目，也将对俄土关系、北约防空体系及地区军力平衡产生重要影响，但土方正式公告和具体接收方尚待确认。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-30T09:13:53.503442+00:00",
+    "severity": "顶级政经与科技震荡",
+    "link": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss"
+  },
+  {
     "fingerprint": "f6a680390c7bed85",
     "title": "卫星图像称美军空袭致古巴至少8栋建筑受损",
     "summary": "美国媒体根据卫星图像报道称，美军空袭造成古巴至少8栋建筑受损。现有信息尚未明确受袭地点、袭击时间、建筑性质及人员伤亡情况，古巴政府和美国官方也未作权威确认。若消息属实，将构成美古关系的重大军事升级，并可能引发地区安全与外交连锁反应。",
@@ -205,14 +214,5 @@
     "discoveredAt": "2026-12-27T11:24:12.486264+00:00",
     "severity": "严重人员伤亡事故",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYk1zOXBjMms3bnRtbThiYlVacG1tdDQ1YjEwUDZEeW9DY2d4ZTc5WmZROWNOeFBmYW5tRUNxX1NjSWlkNEJLN2tHZzVCZTQydXpSVmx4TGtiUjQ0bWRGY0ZQWVpCQVVWZWRBcGZrb2VKSld1YVRRRVBSUEdPYk0tMXE2TkN0RkdxQjRwTGRhQXN2RjF0U0Y4eEFB?oc=5"
-  },
-  {
-    "fingerprint": "4088bdfd5262b7a5",
-    "title": "以军公布南部叙利亚致命空袭画面并称击毙一人",
-    "summary": "以色列军方周日公布一段空袭画面，称其战机在叙利亚南部发动打击并击毙一名人员。以军未公开目标身份及行动具体地点，伤亡情况也有待进一步核实。此次行动显示以色列仍在叙利亚境内维持军事打击态势，可能引发相关武装或叙方反应，增加地区冲突外溢风险。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-27T04:32:04.133205+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
   }
 ]
