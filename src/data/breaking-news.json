@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "707d1a4dd03cdebc",
+    "title": "半岛电视台摄影记者在苏丹无人机袭击中身亡",
+    "summary": "半岛电视台报道，其摄影记者埃尔泰布·哈桑在苏丹一次无人机袭击中受伤，同事试图将其转移时又遭第二次袭击，最终不幸身亡。事件显示苏丹冲突地区无人机攻击持续，并对新闻采集及伤员救援构成严重威胁，袭击地点和责任方尚待进一步确认。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2026-12-31T02:30:19.380834+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss"
+  },
+  {
     "fingerprint": "7f2631d55686fc77",
     "title": "俄乌交换700名战俘之际俄军发动停火前大规模空袭",
     "summary": "俄乌在持续冲突背景下再次交换约700名战俘，但俄罗斯在停火前对乌克兰发动大规模空袭。该事件显示双方军事行动尚未明显降温，空袭造成的人员伤亡、能源及其他基础设施损失仍待核实，也可能对停火安排和后续谈判形成冲击。",
@@ -169,14 +178,5 @@
     "discoveredAt": "2026-12-28T08:43:15.647913+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss"
-  },
-  {
-    "fingerprint": "bcc336046dd00a0f",
-    "title": "泽连斯基称乌克兰首次仅用国产导弹打击俄罗斯",
-    "summary": "BBC报道称，泽连斯基宣布乌克兰已在年底前完成国产弹道导弹实战部署目标，并称近期对俄行动仅使用乌方自行生产的弹道与巡航导弹。打击目标、规模及战果尚未公开核实，但该进展具有重要军事与战略意义。",
-    "source": "BBC World News",
-    "discoveredAt": "2026-12-28T02:28:21.147526+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
   }
 ]
