@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "7f2631d55686fc77",
+    "title": "俄乌交换700名战俘之际俄军发动停火前大规模空袭",
+    "summary": "俄乌在持续冲突背景下再次交换约700名战俘，但俄罗斯在停火前对乌克兰发动大规模空袭。该事件显示双方军事行动尚未明显降温，空袭造成的人员伤亡、能源及其他基础设施损失仍待核实，也可能对停火安排和后续谈判形成冲击。",
+    "source": "Google News Top",
+    "discoveredAt": "2026-12-31T01:00:28.918133+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNazVnMWx3c0NSbXZxeFJ0VE94QjlTeWtrZzBlTEl1TW0wNFhwdmxFWWUyZ2JUeFhRRU0xMWtQMEZBVjhZTmZEQi16a25pNVNXbGhrVGYwNmE1OUVpRUdpSFRfemJDS1RJR1RMSUhaWEdEbDZpN29OendTZmQ2ek9MRHZEMEVkOS1jZE9HUnR5NHVvLVNlRTkyMlRGR3pid25Da2pEbG90RnU5dS1TbFZKNDVpa09FMUFKU3VxRU8wUWN3V0laNUpCVFowM2loam5SMW9QUEZKOVNrNTVEQklYekZXSldxN3g2OFlXY2htdTAyV2tocHcyUlZhSm5fVjhQa0NEbHpBYndPUWE2Z2hNVFgxS0xWRXRUNi1udUFIT2pTSlhJNFozNUNwNXFLUzVXSUtmX2h6YU94RFM4M0N5ZjVaM2JnTmZPSHZXMVRDZmlfcXlo?oc=5"
+  },
+  {
     "fingerprint": "45589847f10bb9a3",
     "title": "俄军袭击致乌克兰克里维里赫大停电 数百矿工受困",
     "summary": "据法国国际广播电台报道，俄军对乌克兰中部克里维里赫发动袭击，引发大范围停电，导致数百名矿工被困地下。停电可能影响矿井通风、升降和通信系统，救援行动及人员伤亡情况仍待乌方官方进一步通报。",
@@ -169,59 +178,5 @@
     "discoveredAt": "2026-12-28T02:28:21.147526+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "fingerprint": "8e432b2edce23678",
-    "title": "伊朗称击落美国无人机 霍尔木兹海峡两艘油轮起火",
-    "summary": "伊朗方面称其击落美国无人机，且两艘油轮在霍尔木兹海峡触雷后起火，相关说法尚待美国及其他权威渠道确认。与此同时，黎巴嫩贝鲁特海伊马迪传出爆炸，正值真主党支持者抗议期间。事件涉及美伊军事对抗、关键能源航道安全及黎巴嫩局势，可能引发地区冲突和国际油价波动。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-28T00:59:03.953787+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss"
-  },
-  {
-    "fingerprint": "a819401c24b41af8",
-    "title": "胡塞称沙特空袭也门多地致11人死亡",
-    "summary": "据胡塞武装媒体消息，沙特对也门多地实施空袭，造成至少11人死亡。新华网客户端对该消息进行转述，但目前主要依据胡塞方面信息，沙特官方尚未确认，遇袭地点、伤亡构成及空袭背景仍待进一步核实。事件发生在胡塞近期发射导弹和无人机之后，或显示也门冲突出现新一轮相互打击升级。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-27T23:26:24.372121+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQlhDSTlVQmF0cnliWS1xbVpXbWRBX0gxZE1xZXB1NlRtVEN1RkM2amlBdXZqempSamxyTUNxU0wtNUp6U1BHQm9TeGVETEZjMjl1ZThhYmlScEg4U3Yydkp6TlBVbURucHFlM0hObDJuUC1DdjNiVkx3bjZSWTN2THBGRjdFeU5DZWhaMDNndmdGbmZ4UUNVYUh3?oc=5"
-  },
-  {
-    "fingerprint": "024a084a01b2e598",
-    "title": "胡塞武装向也门塔伊兹发射14枚弹道导弹及无人机",
-    "summary": "半岛电视台报道，胡塞武装向也门塔伊兹方向发射14枚弹道导弹及无人机。该市长期处于围困和冲突状态，近期战斗持续升级。当地官员要求强化对平民及重要设施的保护，但截至目前尚无可靠伤亡或损毁数据，具体拦截和落点情况仍待核实。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-27T20:47:48.110410+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss"
-  },
-  {
-    "fingerprint": "b642610f4c4bed3b",
-    "title": "塞尔维亚总统选举投票结束，竞选受致命工厂爆炸阴影笼罩",
-    "summary": "BBC报道，塞尔维亚总统选举投票已经结束。此次选举是在武契奇被罢免数周后举行，政治过渡意味突出。竞选活动同时受到本月早些时候工厂爆炸事件影响，该事故造成20人死亡、约1800人受伤。选举结果及后续权力交接仍待公布。",
-    "source": "BBC World News",
-    "discoveredAt": "2026-12-27T20:19:15.926613+00:00",
-    "severity": "顶级政经与科技震荡",
-    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "fingerprint": "cfdb2894076288df",
-    "title": "俄军袭击乌克兰致至少12人死亡 乌称打击俄导弹部件工厂",
-    "summary": "俄罗斯继续对乌克兰多地发动无人机和航空炸弹袭击，已造成至少12人死亡。乌克兰方面同时宣布袭击俄罗斯一座导弹部件工厂。事件显示俄乌远程打击仍在持续，且冲突已同时波及双方军事工业目标，后续报复行动及伤亡规模仍待确认。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-27T16:39:27.695467+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
-  },
-  {
-    "fingerprint": "64e6c8e74e4fa8bf",
-    "title": "真主党证实参谋长死于以色列空袭并誓言继续作战",
-    "summary": "真主党证实其参谋长于周六在以色列空袭中丧生，并重申继续对抗以色列。该事件涉及真主党核心军事领导层，具有较高升级风险，可能推动黎以边境交火加剧及报复性袭击扩大，具体遇袭地点、附带伤亡和后续军事行动仍待进一步核实。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-27T16:07:06.246371+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxPVTF6djhwTXJjTU9xSlpzay1LdEYwNGtfd3J4N09fRkFodEl1V3JXT0duVEJubmVtcDNXbFl1WDd5aGFaZENHVE9lZVNSTWlHN2VfTFN2WkJ1Ni1WY3lydlRwWnd0UE96aWsxZGUxTENLaEg5c1l2WFBoY1NNNktlMEpVaUpHTnA4UWJjWXpPeWNaTEQ1RzF4Nk9GdmdyQ3NvZEVibkw5SW90TnFla0tOOXpqUFBibkJackUwUHNFWGxUc0hxR3VvcHNzVi1xZHREem1iMWdGOXh3dkkxd2ZLQU43SmkxMTE4T2VyaDA4ZldsTXIteHVDbFlTdmtpZk94S0Qxbko1S0h2YXZ4clpYQ0lmZEtieWU2a3QtTWUwcENoVDhyeUpObVVFYWFyWFhLQzFZazF4RFJnNGdXb0VObWJnNHBqYzZFcW9od1ZYTER1UjhRakZ2QXBQem1VeHA5QnVuelFISThlc0xPM3FYVXFsdFpHUl81cUxHVTRxa3dHZHZZdlhtMThiRElPNHJTOWxHVnctQnI?oc=5"
   }
 ]
