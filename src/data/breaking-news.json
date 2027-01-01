@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "5ad2a5598d87cac9",
+    "title": "伊朗称霍尔木兹海峡附近发生四起油轮爆炸",
+    "summary": "伊朗称霍尔木兹海峡附近发生四起油轮爆炸事件，但现有信息主要来自伊朗方面，爆炸地点、涉事船只、伤亡情况及事故原因尚未获多方独立证实。若涉及袭击或航道安全受损，可能冲击全球能源运输并加剧地区冲突风险。",
+    "source": "Google News Top",
+    "discoveredAt": "2027-01-01T00:54:38.601923+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81QmZPcGV4bHBRcTBwa1VTUDZIb2xFWVNiSUZHZDlGWll1bWJrSUEzMENlTjNvRHNNUXpKN3JNbG41a2gzNXNoMGpwbkJNWjA?oc=5"
+  },
+  {
     "fingerprint": "215c903853e01d90",
     "title": "沙特拦截胡塞弹道导弹也门政府军发动48次空袭",
     "summary": "据中国新闻网援引相关消息报道，沙特拦截了一枚从也门方向发射的弹道导弹，也门政府军随后或同期对胡塞武装目标实施48次空袭。报道尚未披露导弹落点、空袭具体位置及人员伤亡，相关信息仍需沙特、也门政府或胡塞方面进一步确认。事件反映也门战事仍具较高烈度，并对沙特边境及红海地区安全构成潜在影响。",
@@ -160,32 +169,5 @@
     "discoveredAt": "2026-12-29T05:26:57.589785+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "fingerprint": "d6011077ea8e8f12",
-    "title": "美国加州锡克教寺庙遭针对性枪击致1死5伤",
-    "summary": "美国加利福尼亚州圣华金县弗伦奇营一处锡克教寺庙发生针对性枪击，造成1人死亡、5人受伤。当地 authorities 已将事件定性为孤立案件，暂无迹象表明存在持续威胁。该案是在此前同一寺庙枪击伤人事件基础上的最新伤亡确认，死亡人数的出现显著提升事件严重性。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-28T23:32:22.177388+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss"
-  },
-  {
-    "fingerprint": "c6fe5a9c1b7ae3ff",
-    "title": "俄军袭击乌克兰致8死，普京承认导弹误入芬兰",
-    "summary": "半岛电视台报道，俄罗斯新一轮袭击导致乌克兰至少8人死亡。俄罗斯总统普京向芬兰总统确认，一枚巡航导弹上周曾进入芬兰领空，并称属于“非故意”事件。事件叠加俄乌战场伤亡与北约成员国空域遭侵入，显著增加地区安全紧张及误判升级风险，但相关细节仍待芬兰、乌克兰及北约官方进一步核实。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-28T18:34:55.480059+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
-  },
-  {
-    "fingerprint": "daa551ff2b2509a2",
-    "title": "美国加州圣华金县锡克教寺庙枪击致六人受伤",
-    "summary": "据半岛电视台英文报道，美国加利福尼亚州圣华金县一处锡克教寺庙发生枪击，造成六人受伤。警方处置、枪手是否被捕、案件动机以及伤者具体伤势目前均未获官方完整说明，事件可能引发当地宗教场所安保升级。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-28T14:40:54.377697+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss"
   }
 ]
