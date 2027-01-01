@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "7884b94bc8eff5e1",
+    "title": "胡塞称沙特空袭也门造成10人死亡",
+    "summary": "胡塞武装媒体发布消息称，沙特对也门实施空袭并造成10人死亡。目前该说法仅来自胡塞方面，尚无沙特官方或国际主流媒体独立确认。事件若属实，将构成沙特—胡塞冲突的新一轮空袭行动，需关注后续报复性袭击及伤亡扩大风险。",
+    "source": "Google News Top",
+    "discoveredAt": "2027-01-01T08:14:32.410828+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT054VkRnQWRPNWtBWERTVTg2Q1JGM2ItV0ZidTMzR3N4bXIxRlJtNzczaWprU0hiakt6SElzZUJFZWx5blNGQW9wNm83M19CUGlMRTg1UV9qMG9ReGRFMDZod245TEJKM0pBZEctRU5BQ0hvLWlJb0pRY2Y5RV9fbFVBdHNDSlpEX2RTSmR6aW4xSGhra3QyaEdR?oc=5"
+  },
+  {
     "fingerprint": "5ad2a5598d87cac9",
     "title": "伊朗称霍尔木兹海峡附近发生四起油轮爆炸",
     "summary": "伊朗称霍尔木兹海峡附近发生四起油轮爆炸事件，但现有信息主要来自伊朗方面，爆炸地点、涉事船只、伤亡情况及事故原因尚未获多方独立证实。若涉及袭击或航道安全受损，可能冲击全球能源运输并加剧地区冲突风险。",
@@ -160,14 +169,5 @@
     "discoveredAt": "2026-12-29T08:48:41.770457+00:00",
     "severity": "严重人员伤亡事故",
     "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "fingerprint": "4103fbcc1eb8be2a",
-    "title": "联合国警告苏丹埃塞边境战事令人震惊数千人逃离",
-    "summary": "联合国就苏丹靠近埃塞俄比亚边境地区的激烈战斗发出警告，称当地出现令人担忧的伤亡报告，数千人被迫逃离。当前具体伤亡数字和战斗责任方尚未完全明确，但局势可能进一步恶化苏丹人道危机，并增加难民跨境流动及地区冲突外溢风险。",
-    "source": "BBC World News",
-    "discoveredAt": "2026-12-29T05:26:57.589785+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
   }
 ]
