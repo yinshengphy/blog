@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "f34c8092b79e0df5",
+    "title": "印尼六省遭新年洪灾和山体滑坡至少5人死亡",
+    "summary": "据半岛电视台报道，印尼新年期间至少六个省份遭遇洪水和山体滑坡，已有至少5人死亡。当前具体受灾地点、失联人数及基础设施损毁情况尚待印尼政府和地方救灾机构进一步通报，灾情仍需持续关注。",
+    "source": "Al Jazeera English",
+    "discoveredAt": "2027-01-01T17:45:09.577934+00:00",
+    "severity": "重大自然灾害",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss"
+  },
+  {
     "fingerprint": "7884b94bc8eff5e1",
     "title": "胡塞称沙特空袭也门造成10人死亡",
     "summary": "胡塞武装媒体发布消息称，沙特对也门实施空袭并造成10人死亡。目前该说法仅来自胡塞方面，尚无沙特官方或国际主流媒体独立确认。事件若属实，将构成沙特—胡塞冲突的新一轮空袭行动，需关注后续报复性袭击及伤亡扩大风险。",
@@ -124,50 +133,5 @@
     "discoveredAt": "2026-12-30T02:51:19.174514+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
-  },
-  {
-    "fingerprint": "3ea87e663732f869",
-    "title": "阿富汗官员称巴基斯坦新一轮空袭致12人死亡，多为妇女儿童",
-    "summary": "美联社报道，阿富汗官员称巴基斯坦新一轮空袭造成12人死亡，死者多数为妇女和儿童。相关伤亡情况及空袭具体地点尚待更多独立信源和官方通报确认。事件涉及两国边境军事冲突，可能推动紧张局势升级。",
-    "source": "AP News World",
-    "discoveredAt": "2026-12-29T15:37:09.921878+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://apnews.com/article/afghanistan-pakistan-kabul-airstrikes-dd9fcdd4d49f620ac556dcf2e74ca467"
-  },
-  {
-    "fingerprint": "92416115694cb780",
-    "title": "胡塞称沙特空袭也门穆哈港致至少30人死亡",
-    "summary": "胡塞武装发布消息称，沙特对也门红海港口城市穆哈实施空袭，已造成至少30人死亡。目前该说法主要来自冲突一方，尚缺乏沙特官方、也门地方部门或国际主流媒体的独立确认。事件若被证实，可能显著推高红海地区紧张局势及外溢风险。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-29T14:54:18.218172+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVEx3YzlRZDRvNC1mQzMybjNOTGJ3MHFzSTlkS1l4eHpjMGlDTlIwNkxWV28xNTA2SjQwczQ3RFVPOXEtOEdHZ1Vyb3lwSXYybVE3VG11QVlfMUl0YTd1THZSVV9hREpSOUgzUUVmRURJRmxRaVpocDVFVTNtQzBLS19wQzFCMmF4OExieQ?oc=5"
-  },
-  {
-    "fingerprint": "b0fde5ea339e6329",
-    "title": "俄乌拟交换700名战俘，乌克兰严防大规模导弹袭击",
-    "summary": "美联社称，俄乌正准备进行涉及约700名战俘的交换，显示双方仍保留有限接触渠道。与此同时，乌克兰方面警告并加强戒备，担忧俄罗斯发动大规模导弹袭击。袭击规模、具体时间及战俘交换安排尚待官方进一步确认。",
-    "source": "AP News World",
-    "discoveredAt": "2026-12-29T12:00:01.329217+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://apnews.com/article/russia-ukraine-war-prisoners-swap-0623d819e8b66487020f87b498a89173"
-  },
-  {
-    "fingerprint": "74d481b14b68d1d1",
-    "title": "特朗普威胁追加袭击，古巴称“这里无人投降”",
-    "summary": "《卫报》报道，美国日前对古巴首都哈瓦那实施空袭，特朗普并威胁发动更多攻击。古巴领导人迪亚斯-卡内尔回应称“这里无人投降”。联合国安理会计划举行紧急会议。由于目前缺乏古巴政府、美国官方及多方独立信源确认，袭击规模、伤亡和后续军事行动仍待核实。",
-    "source": "The Guardian World",
-    "discoveredAt": "2026-12-29T11:14:04.736084+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks"
-  },
-  {
-    "fingerprint": "12a55bb38975c9d2",
-    "title": "尼日利亚机场附近一架飞机坠毁致四人死亡",
-    "summary": "英国广播公司援引尼日利亚方面消息称，一架飞机周一在该国一处机场附近坠毁，四人遇难，其中包括一名乌克兰飞行员；救援人员发现一名幸存者。涉事机场、飞机机型、航班性质及事故原因目前尚未完全公布，后续需等待尼日利亚航空与安全部门进一步通报。",
-    "source": "BBC World News",
-    "discoveredAt": "2026-12-29T08:48:41.770457+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
   }
 ]
