@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "cdbb3ca1200ce903",
+    "title": "伊朗首都德黑兰传出爆炸声，局势持续升温",
+    "summary": "中国新闻网报道称，伊朗首都德黑兰传出爆炸声。鉴于伊朗与以色列、美国之间近期持续发生军事冲突，爆炸可能与空袭或防空行动有关，但目前尚不能确认具体原因、发生地点及伤亡情况，需等待伊朗官方和更多独立媒体核实。",
+    "source": "Google News Top",
+    "discoveredAt": "2027-01-02T03:43:59.803357+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41RHZKVHBXT050SHluZ1J5QUdLWmVxMDlhT0hBcVlxMWhqWFBqRV9NTUhMR0tVWEtRbDFlOUY5ZXBaR0EwbXFIcTN2VV9sRUp0RDdleEFBNXRaV2xPR3NHd0lMd3U5Yy0zQmxRWDJpamo?oc=5"
+  },
+  {
     "fingerprint": "6f5f95b58fe22fdf",
     "title": "伊朗前最高国家安全委员会秘书贾利利据报遇袭身亡",
     "summary": "搜狐报道称，伊朗前最高国家安全委员会秘书、强硬派政治人物赛义德·贾利利在美以空袭中身亡。该消息目前缺乏伊朗官方及国际主流媒体交叉确认，遇袭地点、时间和具体经过均不明。若最终证实，将成为本轮美以打击伊朗行动中的重大政治与安全事件，可能进一步推高地区冲突升级风险。",
@@ -223,14 +232,5 @@
     "discoveredAt": "2026-12-30T09:13:53.503442+00:00",
     "severity": "顶级政经与科技震荡",
     "link": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss"
-  },
-  {
-    "fingerprint": "f6a680390c7bed85",
-    "title": "卫星图像称美军空袭致古巴至少8栋建筑受损",
-    "summary": "美国媒体根据卫星图像报道称，美军空袭造成古巴至少8栋建筑受损。现有信息尚未明确受袭地点、袭击时间、建筑性质及人员伤亡情况，古巴政府和美国官方也未作权威确认。若消息属实，将构成美古关系的重大军事升级，并可能引发地区安全与外交连锁反应。",
-    "source": "Google News Top",
-    "discoveredAt": "2026-12-30T03:29:48.275492+00:00",
-    "severity": "重大国家安全/战争冲突",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05b21leFhENlpMSzdEUXc1bktWdTlkZEVCbFFmT3hiN042NnE4cUZHTmhRMlNCSnhweWJ1eDYzLVRfTm1BMnJieEo0eVROcXFjNW93NDlxc1lFdnRnbWhscFlDcmNfTEJWdjZxblIwTDk5dU5Sb0dXZTg3REtMSlk?oc=5"
   }
 ]
