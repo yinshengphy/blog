@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "3d1460b5897e9202",
+    "title": "伊朗第二大城市麦什赫德发生至少三起爆炸",
+    "summary": "伊朗官媒报告称，第二大城市麦什赫德发生至少三起爆炸。该市位于伊朗东北部，具有重要人口、交通和宗教地位。现阶段尚不清楚爆炸是空袭、导弹拦截还是其他事故所致，人员伤亡、袭击目标及是否与当前伊朗冲突直接相关，均有待官方进一步通报和多源核实。",
+    "source": "Google News Top",
+    "discoveredAt": "2027-01-02T09:23:43.629498+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPMGd0ZFVvWU5LWFBNZWdjN29rQnpnYWhiSG5JRExXT1QxR0dXckVBMEFVbDJIYk5BVTFuUVhrTGpEOWhnd01qVGFoa2tkRTdWUXJOS2RtMFlNd1IyZUxEMnc0Z01PTW1ockNfcVRIT2RmTzd1UG9oeW82MERzdWsxaTRWVVdOTENKVm4xMTE2dllMWS1PT1dLUmhpT29NaHI3U1d4X3hSZUJZY19yaHo5MzhEQllxcWkxa1hWVFp0dW1Wb004Y05Vc1pZSmJnbW1sdkpybmpSY1dkVXVBSE9sTVEyS1JQSU90eTk0MXpjRGNNVFVUUlg0RzJIcWNfMVdZZm9xdmtFbkZFM1VHUF9mS3Itd3B5M2FmdmJUbndGak52X2d4V1E1U2ZjWGIybWRqZk1rYTB1WkJLYXNlV2t3cXdTMXVhdzBYOHpCQzRxWDR6anc?oc=5"
+  },
+  {
     "fingerprint": "ed47d9cb6d5d82d1",
     "title": "以媒称伊朗武装部队总参谋部副部长遭袭身亡",
     "summary": "以色列媒体称，伊朗武装部队总参谋部副部长在近期袭击中身亡。该消息目前由媒体报道，尚未见伊朗官方确认，遇袭时间、地点及具体身份仍待核实。若属实，将是伊朗高层军事指挥人员遭袭身亡的重大事件，可能引发伊朗进一步报复行动，推动海湾及中东地区紧张局势升级。",
@@ -277,14 +286,5 @@
     "discoveredAt": "2026-12-30T10:43:21.376031+00:00",
     "severity": "严重人员伤亡事故",
     "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "fingerprint": "12e7a379ff70fdc1",
-    "title": "土耳其称俄制凯旋防空导弹系统已离境",
-    "summary": "半岛电视台报道称，土耳其称俄制S-400防空系统已经离境，安卡拉计划通过转移系统所有权，消除美国此前因其采购俄制装备而暂停F-35项目的主要障碍。该动向可能推动土耳其重返F-35项目，也将对俄土关系、北约防空体系及地区军力平衡产生重要影响，但土方正式公告和具体接收方尚待确认。",
-    "source": "Al Jazeera English",
-    "discoveredAt": "2026-12-30T09:13:53.503442+00:00",
-    "severity": "顶级政经与科技震荡",
-    "link": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss"
   }
 ]
