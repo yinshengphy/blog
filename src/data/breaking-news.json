@@ -1,5 +1,14 @@
 [
   {
+    "fingerprint": "6329f0344f1d5335",
+    "title": "伊拉克卡尔巴拉再遭空袭一名记者死亡多人受伤",
+    "summary": "据搜狐网援引相关报道，伊拉克南部卡尔巴拉再次遭到空袭，已造成一名记者死亡、多人受伤。事件发生在伊拉克境内接连出现军事设施及外交目标遭袭的背景下，可能表明地区冲突外溢风险持续上升。目前袭击方、目标、伤亡总数及是否与此前事件有关，仍待伊拉克官方和国际媒体进一步确认。",
+    "source": "Google News Top",
+    "discoveredAt": "2027-01-02T12:15:09.184583+00:00",
+    "severity": "重大国家安全/战争冲突",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0pfcW05bERzcGlrWFFBNDZjcHZ3MUVXTTdVT3FOUzRtOVB5bXRNZklQNUo4SFNfblRnX3BPaWp6NHZlaEZRM1Vlc0VyUk9wOFBzVW8zTzlzVjFVS2RYLWdUdHp2SWV5X1ktdVhDTy1PSXRxcVJMLWR5b3JQSkpPTjlPWUNyVERu?oc=5"
+  },
+  {
     "fingerprint": "a3880ecab95e1aa1",
     "title": "伊朗首都德黑兰传出爆炸声，具体原因尚待核实",
     "summary": "伊朗首都德黑兰传出爆炸声，相关消息已由中国侨网报道，但目前缺乏伊朗官方或多家主流媒体的进一步确认。爆炸具体地点、发生原因及是否涉及空袭、导弹或防空行动均不明，暂无人员伤亡和设施损毁信息。鉴于伊朗近期多地接连传出爆炸及遭袭消息，该事件需持续关注官方通报和多源交叉验证。",
@@ -286,14 +295,5 @@
     "discoveredAt": "2026-12-30T12:41:44.265763+00:00",
     "severity": "重大国家安全/战争冲突",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1VnZjNlbUFvYkZIRTZHNnZvMkZBOXdVdkpLejEyZE5sREJTdXY0b3k3OF83X3A1dEZJZEV5c0tCUXkySV9lS3RTSDRJWkI1Nm1rb19pSTNNYmVYbFJJTzROVi1UeXQ2OTgyMTU4b0p6TFRscGN6ak9nQWZOeDQteEtmV3R1eVF1TjU0NjlQR3dPRmdaa1E4dnpR?oc=5"
-  },
-  {
-    "fingerprint": "4addcf597aaa6bf7",
-    "title": "尼日利亚坠机幸存副驾驶在医院死亡",
-    "summary": "BBC报道称，尼日利亚一架飞机坠毁后，曾幸存并被送医的副驾驶最终死亡。至此，事故涉及的5名机组人员全部遇难。调查人员正在确定坠机原因，事故地点、航班信息及是否有其他人员伤亡仍待官方进一步通报。",
-    "source": "BBC World News",
-    "discoveredAt": "2026-12-30T10:43:21.376031+00:00",
-    "severity": "严重人员伤亡事故",
-    "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss"
   }
 ]
